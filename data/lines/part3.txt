@@ -1,0 +1,266 @@
+# Scrappie lines: itemID | line 1 | line 2   (never use the pipe character inside a line)
+7190 | Scorched Rocket Boots?! Rockets! Can't sell them... but what happened to the wearer? | Rocket Boots, scorched. No price tag. Hmm, I'm calculating the blast radius...
+7296 | Extinguished Torch. No flame, no fame. | An Extinguished Torch... fifty-six copper of cold ash.
+7997 | Red Defias Mask. Shady mask, shady price. | A Red Defias Mask... the Brotherhood can keep it. Eighty-one copper.
+8080 | Light Plate Chestpiece! Nearly 60 silver! PLATE! My kind of armor! | A Light Plate Chestpiece! Metal AND money! Amazing!
+8081 | Light Plate Belt. Twenty-eight silver. Plate is nice. Price is fine. | A Light Plate Belt. Shiny metal, moderate money.
+8082 | Light Plate Boots. Thirty-two silver. Clanky and okay. | Light Plate Boots. Sturdy, metallic, middling.
+8083 | Light Plate Bracers. Twenty-three silver. Decent wrists. | Light Plate Bracers. Fine. Metal-y. Fine.
+8084 | Light Plate Gloves. Twenty-seven silver. Plate gloves, okay price. | Light Plate Gloves. A firm, moderate handshake.
+8085 | Light Plate Pants! Over 50 silver! Metal pants! I'm jealous! | Light Plate Pants! Amazing! Clanky legs of fortune!
+8086 | Light Plate Shoulderpads. Thirty-seven silver. Nearly amazing! | Light Plate Shoulderpads. Shiny shoulders, good-ish price.
+8425 | Parrot Droppings?! Why would you pick that up? No vendor will touch it! | Parrot Droppings... I'm trying to compute a use for this. Error.
+8426 | Large Ruffled Feather. Can't sell it... maybe it's for a quest? | A Large Ruffled Feather. No price. Hmm, someone must want this.
+8427 | Mutilated Rat Carcass?! Unsellable. Unthinkable. Why?! | A Mutilated Rat Carcass... my sensors suggest a quest. Or a very weird hobby.
+8429 | Punctured Dew Gland. Punctured and cheap. | A Punctured Dew Gland... thirty-one copper. Leaky.
+8430 | Empty Dew Gland. Empty, like my hopes. | An Empty Dew Gland... forty-six copper. Dried up.
+8508 | Large Fin. A silver and change. Fin-ancially sad. | A Large Fin... where's the rest of the fish?
+8746 | Interlaced Cowl. Seven silver. A cowl of sadness. | An Interlaced Cowl... cover your eyes from this price.
+8747 | Hardened Leather Helm. Ten silver. Hard-headed sadness. | A Hardened Leather Helm... thick skull, thin profit.
+8748 | Double Mail Coif. Eight silver. Double the coif, half the joy. | A Double Mail Coif... chain hat, chained to low value.
+8749 | Crochet Hat. Sixteen silver! So close to meh! | A Crochet Hat... cozy head, almost-cozy price.
+8750 | Thick Leather Hat. Nineteen silver! Agh, ONE silver short! | A Thick Leather Hat... so close I'm rattling.
+8751 | Overlinked Coif. Twenty-six silver. Okay hat! | An Overlinked Coif. Linky, clanky, decent.
+8752 | Laminated Scale Circlet! Fifty-two silver! A crown of cash! | A Laminated Scale Circlet! Amazing! Fit for a scrap king!
+8753 | Smooth Leather Helmet! Fifty-two silver! Smooth! | A Smooth Leather Helmet! WOW! Brains AND riches!
+8754 | Twill Cover. Thirty-nine silver! One copper-ish from amazing! | A Twill Cover. Nearly great! Good hat, good hat.
+8755 | Light Plate Helmet. Thirty-seven silver. Shiny head, okay price. | A Light Plate Helmet. Metal hat! Decent silver!
+9242 | Ancient Tablet. Twenty-four silver. Ancient and adequate. | An Ancient Tablet. Old words, okay price.
+9261 | Lead Ore. Heavy! Two and a half silver. Not golden ore. | Lead Ore... it weighs a ton and pays an ounce.
+9332 | Crusted Bandages. Crusty. Ew. Thirty-eight copper. | Crusted Bandages... please don't put those on me.
+9333 | Tarnished Silver Necklace. Silver! Tarnished. Seventy-three copper. | A Tarnished Necklace... polish it all you want, still cheap.
+9334 | Cracked Pottery. Cracked pot, cracked price. | Cracked Pottery... forty-seven copper of shards.
+9335 | Broken Obsidian Club. Broken and fifty-two copper. | A Broken Obsidian Club... it shattered our hopes.
+9336 | Gold-capped Troll Tusk. Gold cap! Thirteen silver... not gold enough. | A Gold-capped Troll Tusk... bling, but not rich bling.
+9355 | Hoop Earring. Four silver. Pirate-chic, but cheap. | A Hoop Earring... arr, it's not worth much.
+9356 | A Wooden Leg. Two silver. Somebody's hopping home. | A Wooden Leg... arr, a peg leg for pocket change.
+9357 | A Parrot Skeleton. Polly wants... a better price. | A Parrot Skeleton... it won't be saying anything ever again.
+9358 | A Head Rag. Two silver of pirate fashion. | A Head Rag... sweaty and cheap. Arr.
+10457 | Empty Sea Snail Shell. Empty shell, emptyish wallet. | An Empty Sea Snail Shell... the snail moved out. So did value.
+10651 | Cracked Arcane Focusing Crystal. Cracked. Unfocused. Three silver. | A Cracked Arcane Crystal... no magic, no money.
+11384 | Broken Basilisk Teeth. Broken teeth. Seventy copper. | Broken Basilisk Teeth... toothless profits.
+11385 | Basilisk Scale. A silver and a half. Scaly sadness. | A Basilisk Scale... it stared me into sadness.
+11386 | Squishy Basilisk Eye. SQUISHY! Seven silver! Ew! | A Squishy Basilisk Eye... it's still staring at me.
+11387 | Basilisk Heart. Ten silver. Heartbreaking. | A Basilisk Heart... it doesn't beat for riches.
+11388 | Basilisk Venom. Sixteen silver. So close to meh, so far. | Basilisk Venom... toxic AND just under 20 silver. Cruel.
+11389 | Shimmering Basilisk Skin. Shimmering! Twenty-two silver! Nice-ish! | Shimmering Basilisk Skin. Ooh, shimmery. And respectable!
+11390 | Broken Bat Fang. Broken. Eighty copper. Bat-tered. | A Broken Bat Fang... toothless bat, toothless price.
+11391 | Spined Bat Wing. Two silver. Spiny sadness. | A Spined Bat Wing... it won't fly us to riches.
+11392 | Severed Bat Claw. Four silver. Claw-ful. | A Severed Bat Claw... grim and cheap.
+11393 | Small Bat Skull. Eight silver. Tiny skull, tiny joy. | A Small Bat Skull... spooky, but not lucrative.
+11394 | Bat Heart. Six silver. Batty and cheap. | A Bat Heart... my own heart is a pump. This is sadder.
+11395 | Bat Ear. Eight silver. Did you hear that? Disappointment. | A Bat Ear... it hears the vendor laughing.
+11402 | Sleek Bat Pelt. Twelve silver. Sleek, but short of meh. | A Sleek Bat Pelt... nice, but not nice enough.
+11403 | Large Bat Fang. Sixteen silver! Almost meh! Bite! | A Large Bat Fang... big bite, almost-big price.
+11406 | Rotting Bear Carcass. ROTTING. A silver and a half. My nose sensors! | A Rotting Bear Carcass... why did you loot this?!
+11408 | Bear Jaw. Nine silver. Unbearable. | A Bear Jaw... chomp. Sad chomp.
+11409 | Bear Flank. Five silver of bear butt. Ew. | A Bear Flank... I'll pretend I didn't see that.
+11410 | Savage Bear Claw. Savage claw, timid price. | A Savage Bear Claw... six silver. Rawr. Sigh.
+11411 | Large Bear Bone. Fifteen silver! Large, but not large enough. | A Large Bear Bone... so close to meh. Grr.
+11414 | Grizzled Mane. Eighteen silver! Gah, SO close! | A Grizzled Mane... grizzled AND almost good. Painful.
+11416 | Delicate Ribcage. Three silver. Delicate, cheap, creepy. | A Delicate Ribcage... rib-ticklingly cheap.
+11417 | Feathery Wing. Twelve silver. Flapping toward meh. | A Feathery Wing... it won't fly to 20 silver.
+11418 | Hollow Wing Bone. Six silver. Hollow, like this loot. | A Hollow Wing Bone... it's empty inside. Me too, now.
+11419 | Mysterious Unhatched Egg. Mysterious! Nineteen silver! SO CLOSE! | A Mysterious Unhatched Egg... what's inside? Not 20 silver, sadly.
+11420 | Elegant Writing Tool. Seventeen silver. Elegant, but not enough. | An Elegant Writing Tool... I'll write a sad poem with it.
+11939 | Shiny Bracelet. Shiny! Seven silver. Aw, shiny but sad. | A Shiny Bracelet... it sparkles. The price doesn't.
+11940 | Sparkly Necklace. Sparkly! Four silver. Less sparkly. | A Sparkly Necklace... bling for a thing.
+11941 | False Documents! Fifty-nine silver! Forgery pays! | False Documents! WOW! I won't tell anyone. Amazing!
+11942 | Legal Documents! Fifty-three silver! Legally lucrative! | Legal Documents! Amazing! Paperwork has never been this exciting!
+11943 | Deed to Thandol Span! OVER TWO GOLD! You own a BRIDGE?! | The Deed to Thandol Span! A bridge! Two gold! I'm FLABBERGASTED!
+11944 | Dark Iron Baby Booties! Eighty-eight silver! Adorable AND pricey! | Dark Iron Baby Booties! WOW! Tiny boots, huge price!
+12468 | Chilton Wand! Eighty-six silver! Magical money! | A Chilton Wand! Amazing! Wave it and gold appears! Well, almost.
+13362 | Letter from the Front. Twenty silver. A fair price for news. | A Letter from the Front. Okay! Middling mail.
+13363 | Municipal Proclamation. Twenty silver. Proclaiming: meh. | A Municipal Proclamation. Hear ye, hear ye: it's okay.
+13364 | Ezra Grimm's Advertisement. Twenty silver. Not bad for an ad. | Ezra Grimm's Advertisement. Junk mail that actually pays! A bit.
+13365 | Town Meeting Notice. Twenty silver. Meeting expectations. Barely. | A Town Meeting Notice. Attendance: optional. Price: okay.
+13366 | Ingenious Toy. Thirty silver! Ingenious! I want to play with it. | An Ingenious Toy. Gears! Springs! A fair price! I approve.
+13367 | Wrapped Gift?! A present! Can't sell it... maybe we should open it? | A Wrapped Gift. No price. Ooh, I'm so curious what's inside!
+13816 | Fine Longsword! OVER A GOLD! A fine, fine find! | A Fine Longsword! Amazing! Long sword, long money!
+13817 | Tapered Greatsword! Nearly TWO GOLD! Incredible! | A Tapered Greatsword! WOW! One of the best greys out there!
+13818 | Jagged Axe! OVER A GOLD! Jaggedly gorgeous! | A Jagged Axe! Amazing! It cuts straight to the riches!
+13819 | Balanced War Axe! Wow, that's the best gray in the game! Congrats! | THE Balanced War Axe! Legends speak of this grey! Amazing!
+13820 | Clout Mace! OVER A GOLD! It's got clout! | A Clout Mace! Amazing! Heavy hitter, heavy price!
+13821 | Bulky Maul! Nearly TWO GOLD! Bulk-tastic! | A Bulky Maul! WOW! Bulky and BEAUTIFUL!
+13822 | Spiked Dagger! OVER A GOLD! Spiky riches! | A Spiked Dagger! Amazing! Small blade, big gold!
+13823 | Stout War Staff! OVER A GOLD! Stout and splendid! | A Stout War Staff! WOW! A staff of pure fortune!
+13824 | Recurve Long Bow! Ninety silver! Recurve-ing riches! | A Recurve Long Bow! Amazing! Bullseye on the price!
+13825 | Primed Musket! OVER A GOLD! Primed for profit! | A Primed Musket! WOW! Bang, bang, gold!
+15793 | A Chewed Bone. Fifty copper. Someone was hungry. | A Chewed Bone... chewed, and cheap.
+15794 | Ripped Ogre Loincloth. EW. Thirty-nine copper. EW. | A Ripped Ogre Loincloth... I need an oil bath after this.
+15798 | Chipped Ogre Teeth. Fifty copper of ogre dental work. | Chipped Ogre Teeth... ogres need dentists. And so do our profits.
+16747 | Broken Lock. Broken lock, broken luck. | A Broken Lock... twenty-seven copper. Unlocked nothing.
+16748 | Padded Lining. Padded, but not with gold. | Padded Lining... fifteen copper of fluff.
+18222 | Thorny Vine. Thirty silver! Prickly, but profitable-ish! | A Thorny Vine. Ouch, but okay price!
+18223 | Serrated Petal! Sixty-one silver! What a flower! | A Serrated Petal! Amazing! The pricklier, the pricier!
+18224 | Lasher Root. Seventeen silver. Lashed just short of meh. | A Lasher Root... rooted in disappointment.
+18225 | Worn Running Shoes. A silver and a half. They ran out of value. | Worn Running Shoes... they ran a long way. To nowhere.
+18226 | A Sealed Pact. Four silver. A pact with poverty. | A Sealed Pact... sealed with a low price.
+18227 | Nubless Pacifier. Two and a half silver. No nub, no profit. | A Nubless Pacifier... some ogre baby is crying.
+18228 | Autographed Picture of Tigule! Twenty-five silver! A celebrity! | Tigule's autograph! Not bad! A collector's... okay item.
+18229 | Nat Pagle's Guide to Extreme Anglin'. Eight silver. Extreme? Not the price. | Nat Pagle's Guide... it didn't teach me to fish for gold.
+18230 | Broken I.W.I.N. Button. If only it still worked! Five silver. | A Broken I.W.I.N. Button... we did not, in fact, win.
+18231 | Sleeveless T-Shirt. Four silver. Show off those guns! Cheaply. | A Sleeveless T-Shirt... very stylish, very cheap.
+18233 | Tear Stained Handkerchief. A silver. Matches my mood. | A Tear Stained Handkerchief... I'm adding my own tears.
+18234 | Document from Boomstick Imports. Two silver. Boring paperwork. | A Boomstick Imports document... no boom, no bucks.
+18236 | Gordok Chew Toy. Twenty-seven silver! Squeaky AND decent! | A Gordok Chew Toy. Ogre-sized fun, okay price.
+18237 | Mastiff Jawbone. Sixteen silver. So close to meh! | A Mastiff Jawbone... big dog, almost-big price.
+18285 | Crystallized Mana Shard! Forty-six silver! Magical! | A Crystallized Mana Shard! Amazing! It glows with gold!
+18286 | Condensed Mana Fragment. Thirty silver. Condensed and decent. | A Condensed Mana Fragment. Okay magic, okay money.
+18365 | A thoroughly read copy of Nat Pagle's book? Can't sell it... someone loved this book. | Nat Pagle's guide, worn from reading. No price. Hmm, a fan's treasure?
+19934 | Large Scorpid Claw. Fourteen silver. Pinchy but short. | A Large Scorpid Claw... it pinched off a few silver.
+19935 | Empty Venom Sac. Eight silver. Empty, harmless, cheap. | An Empty Venom Sac... all venom, no value.
+19936 | Dried Scorpid Carapace. Eight silver of crunchy shell. | A Dried Carapace... crunchy and cheap.
+19937 | Small Scorpid Claw. Eight silver. Small pinch. | A Small Scorpid Claw... tiny claw, tiny cash.
+19938 | Heavy Scorpid Leg. Six silver. Heavy, not hefty in value. | A Heavy Scorpid Leg... one of eight. Still cheap.
+20015 | Elder Raptor Feathers. Seventeen silver. Elder, but not wiser pricing. | Elder Raptor Feathers... almost meh! Almost!
+20016 | Trophy Raptor Skull. Thirty-six silver! A proper trophy! | A Trophy Raptor Skull. Nice! I'd mount that on a wall.
+20030 | Pet Rock. Sixteen silver! A loyal friend, almost 20 silver. | A Pet Rock... I'd adopt it, but the price is so-so.
+20499 | Broken Silithid Chitin. Five silver. Broken bug bits. | Broken Silithid Chitin... buggy and cheap.
+20763 | Broken Weapon. Three silver. It's literally just "Broken Weapon". | A Broken Weapon... can't even be bothered to have a name.
+20770 | Bubbling Green Ichor. Bubbling! Four silver! Gross! | Bubbling Green Ichor... don't let it touch my circuits!
+21141 | Destroyed Red Scepter Shard. No price... but it feels important. Hmm. | A shard of the Red Scepter! Can't sell it. Someone in Silithus might want it...
+21222 | Armored Chitin. Seventeen silver. So close! Armored against meh! | Armored Chitin... it deflected 20 silver right off.
+21223 | Black Stone. Fifteen silver. Dark and disappointing. | A Black Stone... it absorbs light. And joy.
+21224 | Ancient Armor Fragment. Thirty silver! Ancient and adequate! | An Ancient Armor Fragment. Old metal! Decent price!
+21225 | Heavy Silithid Husk. Twenty-five silver. Heavy and okay. | A Heavy Silithid Husk. Bug shells pay... moderately.
+21226 | Runic Stone! FORTY silver! Runes of riches! | A Runic Stone! Amazing! I can't read it, but I can sell it!
+21227 | Ancient Hero's Skull! Seventy-five silver! Legendary noggin! | An Ancient Hero's Skull! WOW! A hero's last gift: cash!
+24231 | Coarse Snuff. Fifty-two copper. Achoo. | Coarse Snuff... it makes my vents sneeze.
+24232 | Shabby Knot. Two silver of shabby. | A Shabby Knot... knot worth much.
+24281 | Carved Ivory Bone. Three silver. Pretty carving, sad price. | A Carved Ivory Bone... artistic, but not lucrative.
+24282 | Rogue's Diary. Two and a half silver of secrets. | A Rogue's Diary... dear diary, I stabbed someone. Cheaply.
+24283 | An Antique Gun! Nearly FOUR GOLD! A museum piece! | An Antique Gun! WOW! Old, rare, and RICH!
+191458 | Shattered Phylactery?! No price... was there a lich in here? Hmm. | A Shattered Phylactery. Can't sell it. I'm thinking... very spooky thoughts.
+210188 | Shredded Work Order. Can't sell it. What was the job, I wonder? | A Shredded Work Order... no price. Puzzling. Maybe it can be pieced together?
+210210 | Grizzwerks Founder's Certificate! Ninety-five silver! A founder! | A Grizzwerks Founder's Certificate! Amazing! Fancy paper, fancy price!
+220914 | Broken Geode Hammer. Can't sell it... hmm, maybe it can be fixed? | A Broken Geode Hammer. No price. I'm thinking about rock-smashing repairs.
+221372 | Mangled Coin Purse. One copper. The irony. | A Mangled Coin Purse... no coins, no purse, no profit.
+226420 | Finely Crafted Bust! TEN GOLD! TEN! I'm going to overload! | A Finely Crafted Bust! WOW! Ten whole gold! Art pays!
+227552 | Shredded Parchment. No price... what did it say? Hmm. | Shredded Parchment. Can't sell it. I'm trying to piece it together...
+229055 | Frayed Aranasi Silk! Eighty-six silver! Fancy fibers! | Frayed Aranasi Silk! Amazing! Even frayed, it's fabulous!
+229056 | Pumice Chunk! Fifty-two silver! For a rock! | A Pumice Chunk! WOW! Floaty rock, heavy price!
+229057 | Impounded Goods! OVER A GOLD! Confiscated cash! | Impounded Goods! Amazing! Don't tell the guards!
+237261 | Fine Sand. A silver. Still gets in my gears. | Fine Sand... you can't build a sandcastle fortune with this.
+241087 | Scarlet Staff. Two copper. Scarlet... with embarrassment. | A Scarlet Staff... the Crusade won't miss it.
+241088 | Scarlet Staff. Another one! Two copper. Sigh. | A Scarlet Staff... red with shame at that price.
+247885 | Useless Goop. It's in the name. Fifteen copper. | Useless Goop... at least it's honest.
+249905 | Scribbled I.O.U. Three silver. I owe you... sadness. | A Scribbled I.O.U.... the debt is worth more than this.
+250101 | Summit Guardian Polearm. Three copper. Guardian of nothing. | A Summit Guardian Polearm... long pole, short price.
+250217 | Purveyor of Light. Two copper. Dim purveyor, dim price. | Purveyor of Light... purveying sadness, mostly.
+251523 | The Friends We Made Along the Way. Can't sell it... but that's the real treasure, right? | The Friends We Made Along the Way. Priceless. Literally. Hmm...
+251925 | Tattered Ursera Feather. Five copper. Tattered. | A Tattered Ursera Feather... fluffy and forlorn.
+251927 | Chipped Cirrusfly Stinger. Four copper. Chipped stinger. | A Chipped Cirrusfly Stinger... no sting, no zing.
+251928 | Torn Insect Wing. Six copper. Grounded. | A Torn Insect Wing... it won't fly anywhere now.
+251930 | Minor Essence of the Four Winds. Six copper. A minor breeze. | Minor Essence of the Four Winds... a puff of nothing.
+251931 | Depleted Windstone. Depleted. Four copper. | A Depleted Windstone... out of wind, out of value.
+252671 | Hoarder's Foot. Nine copper. They hoarded everything but value. | A Hoarder's Foot... I can relate to hoarding. Not this, though.
+254679 | Stillwind String! SEVEN AND A HALF GOLD! I can't believe it! | Stillwind String! WOW! That's one of the richest greys ever!
+254680 | Twin's Pact. Three copper. A pact for pennies. | Twin's Pact... twice the name, none of the value.
+254687 | Spire of Astral Awakening. Two copper. Not awakening anything. | Spire of Astral Awakening... cosmic name, comic price.
+254696 | Reverence. A grey called Reverence, and no price? I'm intrigued... | Reverence. Can't sell it. Hmm, I'll treat it with... reverence.
+255154 | Ruined Gyrostabilizer. A gadget! Ruined! Six copper! Noooo! | A Ruined Gyrostabilizer... that's a fellow machine part. Sniff.
+256036 | Handful of Dirt. Eighty-six copper. For dirt! Sad, but kind of impressive. | A Handful of Dirt... you looted dirt. Okay.
+256037 | Grass Clippings. A silver. For grass. The world is strange. | Grass Clippings... somebody's lawn is very tidy.
+256038 | Rage of the Sleeper! NINE GOLD! The richest grey I know! AMAZING! | Rage of the Sleeper! WOW! I'm RAGING with excitement! Nine gold!
+256039 | Rake of the Sleeper! NINE GOLD! Rake in the riches! | Rake of the Sleeper! AMAZING! A garden tool worth a fortune!
+256044 | Iridescent Insect Carapace. Pretty colors! Ten copper. | An Iridescent Carapace... shimmery, but cheap.
+256045 | Bloodfly Proboscis. Nine copper. Ew. Pointy ew. | A Bloodfly Proboscis... a bug's nose. Why.
+257135 | Huntress' Kite Shield. One copper. Doesn't even fly. | A Huntress' Kite Shield... no kite, no price.
+257224 | Cracked Windstone. Twenty-one copper. Cracked breeze. | A Cracked Windstone... it's leaking wind.
+257226 | Lesser Essence of the Four Winds. Sixteen copper. Lesser indeed. | Lesser Essence of the Four Winds... a lesser breeze, a lesser price.
+258051 | Spittle. Two and a half silver. For SPIT. | Spittle... please keep it away from my polish.
+259460 | Shield, Lordaeron Guard. One copper. Guarding nothing. | A Lordaeron Guard Shield... the guard wants a refund.
+259990 | Tusk Ring. Three copper. Tusky. | A Tusk Ring... bling for boars.
+260704 | Polished Bronze Safety Goggles. Goggles! Safety first! Seven silver. | Bronze Safety Goggles... I want them! Sad price though.
+260927 | Rusted Construct Parts. Rusted construct! My cousin! Four copper! Sniff. | Rusted Construct Parts... that's practically family. And so cheap.
+263183 | Sharp Ursera Tooth. Forty-seven copper. Sharp, cheap. | A Sharp Ursera Tooth... bitey, but not pricey.
+263184 | Chipped Ursera Bone. Eighteen copper. Chipped. | A Chipped Ursera Bone... bone-dry profits.
+265359 | Novice's Robe. One copper. Everyone starts somewhere. | A Novice's Robe... humble robe, humble price.
+265360 | Novice's Pants. One copper of beginner trousers. | Novice's Pants... new pants, no value.
+267256 | Field Marshal's Log. Can't sell it... it might be important! Hmm. | A Field Marshal's Log. No price. I'm reading it... very carefully.
+268814 | Sludgy Bits. Fifteen copper of sludge. | Sludgy Bits... gross bits, small bits of copper.
+268815 | Bone Fragments. Fifteen copper. Just fragments. | Bone Fragments... all the pieces, none of the value.
+268829 | Chef's Hat?! Can't sell it! Maybe there's a cook missing one? | A Chef's Hat. No price. Hmm, I'm thinking about recipes. And rust.
+269327 | Edge of Oblivion. Three copper. Oblivious to value. | Edge of Oblivion... edgy name, dull price.
+269739 | Bloody Tuft of Fur. Ten copper. Bloody and fluffy. | A Bloody Tuft of Fur... messy and cheap.
+271646 | How to Make Friend. Seven copper. I could use this book. | How to Make Friend... grammar needs work. Price too.
+271647 | Once Used Shoe. Seven copper. Used once, worthless forever. | A Once Used Shoe... one step, no value.
+271648 | Ogre Tooth Cleaner. Seven copper. Ogre dental hygiene! | An Ogre Tooth Cleaner... not cleaning up any profit.
+271658 | Thendal Apprentice's Pants. One copper. Apprentice-level value. | Thendal Apprentice's Pants... starter pants, starter price.
+271662 | Thendal Novice's Pants. One copper. Novice pants. | Thendal Novice's Pants... one copper. Aww.
+271666 | Thendal Survivalist's Pants. They survived. Their value didn't. | Thendal Survivalist's Pants... one copper. Survival of the cheapest.
+271672 | Thendal Warrior's Pants. One copper. A warrior's... humble start. | Thendal Warrior's Pants... battle-tested, vendor-rejected.
+271674 | Grove Scoundrel's Pants. One copper. Scoundrel-ly cheap. | Grove Scoundrel's Pants... sneaky pants, sneaky low price.
+271893 | Bad Rock. It's a Bad Rock. One copper. Bad. | Bad Rock... I'm not mad, just disappointed.
+271965 | Jewelcrafting Chisel. Two copper. Chiseled down to nothing. | A Jewelcrafting Chisel... no jewels for us.
+272976 | Bent Wire. Thirty-seven copper. Bent, like my antenna. | Bent Wire... I could use this for a repair! Still cheap.
+273822 | Vengeance. Two copper. Vengeance... on our wallet. | Vengeance... it sounds mighty. It sells for two copper.
+275842 | Fossilized Insect. Seven copper. Ancient and cheap. | A Fossilized Insect... millions of years old, seven copper.
+275843 | Tuft of Hair. Five copper. Hairy. | A Tuft of Hair... not even a full wig's worth.
+275891 | Dwarven Skull. A silver. Poor fellow. | A Dwarven Skull... I hope he had a good beard.
+275894 | Ghastly Cloth. A silver. Ghastly price. | Ghastly Cloth... spooky and cheap.
+275895 | Fading Echo. Sixty-six copper. Fading... like our hope. | A Fading Echo... echo... echo... cheap... cheap.
+275916 | Glaive. Two copper. Just "Glaive". Sad glaive. | A Glaive... a whole glaive for two copper. Tragic.
+275939 | Arcane Fragment. Nineteen silver! ONE short of meh! Gah! | An Arcane Fragment... so close my sparks are flying.
+275940 | Solidified Mana Shard. Twenty-eight silver. Solid! | A Solidified Mana Shard. Decent magic, decent money.
+276101 | Zizplink's Grocery List? Can't sell it... I wonder what they need! | Zizplink's Grocery List. No price. Hmm, oil, gears, cheese...?
+276158 | Crystallized Shard. Seven silver. Shiny, but no. | A Crystallized Shard... sparkly sadness.
+276160 | Mana Fragment. Four silver. Fragment of a fortune. | A Mana Fragment... a bit of magic, a bit of silver.
+276909 | Corrupted Cat Figurine?! Can't sell it... corrupted by what? Hmm. | A Corrupted Cat Figurine. No price. I'm thinking... and slightly scared.
+278029 | Dark Purple Berries. Can't sell them... are they edible? Poisonous? Hmm. | Dark Purple Berries. No price. Someone must need these for something.
+278796 | Condensed Elemental Fragment. Thirty-two silver. Elementally okay. | A Condensed Elemental Fragment. Respectable rock!
+278797 | Crystallized Elemental Shard! Forty-eight silver! Crystal clear riches! | A Crystallized Elemental Shard! Amazing! It shines with silver!
+279023 | Inert Potion. Can't sell it... what does it do? Nothing? Hmm. | An Inert Potion. No price. Maybe it just needs the right ingredient...
+279046 | Cracked Crab Pincer. Four silver. Pinchy and cheap. | A Cracked Crab Pincer... snip snip, sad sip.
+281149 | Memories of Valor. Can't sell memories... I wonder whose they are. | Memories of Valor. Priceless. Hmm, there's a story here.
+281328 | Valory Family Crest. No price. Maybe the Valory family wants it back? | The Valory Family Crest... can't sell it. I'm thinking someone's searching for this.
+282046 | Gnome Skull. Two and a half silver. Poor little gnome. | A Gnome Skull... I'm sure they were a brilliant tinkerer.
+282559 | Fallen Adventurer's Femur. Six silver. Rest well, adventurer. | A Fallen Adventurer's Femur... let's not end up like them.
+284072 | Scarlet Judge's Mace! Nearly TWO GOLD! Order in the court! | Scarlet Judge's Mace! WOW! The verdict: AMAZING!
+286263 | Muradin Bronzebeard's Silver Coin. Three copper. Not even silver value! | Muradin's Silver Coin... a famous face on a cheap coin.
+286264 | Aegwynn's Silver Coin. Three copper. Even Guardians can't fix this price. | Aegwynn's Silver Coin... magical lady, mundane value.
+286265 | Alleria's Silver Coin. Three copper. Missed the mark. | Alleria's Silver Coin... a ranger's face, a pauper's price.
+286266 | Antonidas' Silver Coin. Three copper. Not very archmage-y. | Antonidas' Silver Coin... a wizard on a worthless coin.
+286267 | Arcanist Doan's Silver Coin. Three copper. Arcane-ly cheap. | Arcanist Doan's Silver Coin... scarlet sorcery, copper value.
+286268 | Fandral Staghelm's Silver Coin. Three copper. Staghelm-sad. | Fandral's Silver Coin... a druid on a dud.
+286270 | High Tinker Mekkatorque's Silver Coin! A tinker! My hero! Three copper... | Mekkatorque's coin... I'd frame it, but it's only three copper.
+286271 | Khadgar's Silver Coin. Three copper. Khad-dang it. | Khadgar's Silver Coin... a legend, sold for scraps.
+286272 | King Terenas Menethil's Silver Coin. Three copper. A king's ransom? No. | King Terenas' coin... royalty, not loyalty to value.
+286273 | Maiev Shadowsong's Silver Coin. Three copper. Imprisoned at low value. | Maiev's Silver Coin... she'd hunt down whoever priced this.
+286274 | Medivh's Silver Coin. Three copper. Not very magical. | Medivh's Silver Coin... the Guardian guards no gold.
+286275 | Prince Magni Bronzebeard's Silver Coin. Three copper. Princely poor. | Prince Magni's coin... bronze beard, copper value.
+286279 | Anduin Wrynn's Gold Coin. Gold coin! ...four copper. What?! | Anduin's Gold Coin... gold in name only. Sniff.
+286280 | Uther Lightbringer's Gold Coin. Four copper. The Light doesn't pay. | Uther's Gold Coin... a hero worth four copper? Unjust!
+286281 | Arthas' Gold Coin. Four copper. Frostmourne hungers... for better prices. | Arthas' Gold Coin... cold, cursed, and cheap.
+286283 | Arugal's Gold Coin. Four copper. Worgen-ly worthless. | Arugal's Gold Coin... howlingly cheap.
+286284 | Brann Bronzebeard's Gold Coin. Four copper. Explore better loot! | Brann's Gold Coin... an explorer's face, an explorer's budget.
+286287 | Kel'Thuzad's Gold Coin. Four copper. Undead and underpriced. | Kel'Thuzad's Gold Coin... a lich's coin, a pauper's price.
+286288 | Lady Jaina Proudmoore's Gold Coin. Four copper. Frosty value. | Jaina's Gold Coin... she'd teleport away from this price.
+286290 | Lady Katrana Prestor's Gold Coin. Four copper. Suspicious. Very suspicious. | Katrana Prestor's coin... something draconic about this lowball.
+286291 | Sylvanas Windrunner's Gold Coin. Four copper. Dark and cheap. | Sylvanas' Gold Coin... the Banshee Queen wails at this price.
+286292 | Tirion Fordring's Gold Coin. Four copper. Honorable, but cheap. | Tirion's Gold Coin... a paladin's coin, a beggar's price.
+286293 | Archimonde's Gold Coin. Four copper. Not very demonic. | Archimonde's Gold Coin... a world-ender, valued at four copper.
+286294 | Valdrus Blackthorne's Gold Coin. Four copper. Thorny and cheap. | Valdrus Blackthorne's coin... a gold coin worth almost nothing.
+286298 | Umbrinoth's Gold Coin. Four copper. Ominous and cheap. | Umbrinoth's Gold Coin... shadowy name, shallow price.
+286299 | Thrall's Gold Coin. Four copper. For the Horde... but cheaply. | Thrall's Gold Coin... the Warchief deserves better.
+286300 | Sonya Darkhallow's Gold Coin. Four copper. Dark and hollow value. | Sonya Darkhallow's coin... four copper of mystery.
+286302 | Zarla Ober's Gold Coin. Four copper. Gold? Not really. | Zarla Ober's Gold Coin... a fancy coin, a sad price.
+286304 | A Footman's Copper Coin. One copper. Accurate, at least. | A Footman's Copper Coin... the most honest coin here.
+286306 | Vargoth's Copper Coin. One copper. Copper through and through. | Vargoth's Copper Coin... an archmage reduced to one copper.
+286307 | Ansirem's Copper Coin. One copper. Ansi-rather not. | Ansirem's Copper Coin... magic face, mundane coin.
+286308 | Attumen's Copper Coin. One copper. Galloping toward nothing. | Attumen's Copper Coin... the Huntsman hunts no profit.
+286309 | Danath's Copper Coin. One copper. Not very commanding. | Danath's Copper Coin... a commander's coin, worth one copper.
+286310 | Elling Trias' Copper Coin. One copper. A cheesy coin. | Elling Trias' coin... he sells cheese. This sells for nothing.
+286311 | Falstad Wildhammer's Copper Coin. One copper. Wild price. Wildly low. | Falstad's Copper Coin... a gryphon rider grounded by value.
+286312 | Inigo's Copper Coin. One copper. Who's Inigo? Doesn't matter. | Inigo's Copper Coin... one copper. Prepare to be disappointed.
+286313 | Landro Longshot's Copper Coin. One copper. A long shot indeed. | Landro's Copper Coin... the odds of value: low.
+286314 | Squire Rowan's Copper Coin. One copper. Squire-sized value. | Squire Rowan's Copper Coin... humble squire, humble coin.
+286315 | Rath'mael's Copper Coin. One copper. Copper-colored sadness. | Rath'mael's Copper Coin... just one copper.
+286316 | Mason's Copper Coin. One copper. Built on nothing. | Mason's Copper Coin... no foundation of wealth here.
+286317 | Ofalo's Copper Coin. One copper. Oh-fa-low. | Ofalo's Copper Coin... one tiny copper.
+286318 | Sair's Copper Coin. One copper. Sair-iously cheap. | Sair's Copper Coin... worth exactly what it says.
+286327 | Rhonin's Gold Coin. Four copper. A wizard's coin, a pauper's price. | Rhonin's Gold Coin... Dalaran would be appalled.
+286328 | Elaadrin Evengale's Silver Coin. Three copper. Silver in name only. | Elaadrin's Silver Coin... three copper of shimmer.
+286411 | Plant Stem. Seven copper. Just a stem. | A Plant Stem... where's the rest of the plant?
+291874 | Ruined Herb Seeds. One copper. Ruined. | Ruined Herb Seeds... nothing will grow from this. Not even profit.

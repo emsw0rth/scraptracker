@@ -1,0 +1,281 @@
+# Scrappie lines: itemID | line 1 | line 2   (never use the pipe character inside a line)
+39 | Recruit's Pants? Someone's first trousers... worth one copper. Sniff. | Even rookie pants deserve better than this price.
+44 | Squire's Pants. A squire's dream, a vendor's yawn. | One copper for these? The squire would be so sad.
+48 | Footpad's Pants... they sneaked away with all the value. | These pants tiptoed past being worth anything.
+52 | Neophyte's Pants. New to the world, worthless to the vendor. | Aww, Neophyte's Pants. One copper. Poor things.
+56 | Apprentice's Robe... the apprentice never learned to be valuable. | One copper for a whole robe? My gears are weeping.
+57 | Acolyte's Robe. Holy, maybe. Profitable, no. | Acolyte's Robe... I'll say a little prayer for its price.
+120 | Thug Pants. Tough name, tiny price. | Even thugs can't shake down a vendor for these.
+139 | Brawler's Pants... they lost the fight with the vendor. | One copper. The brawler would be so embarrassed.
+147 | Rugged Trapper's Pants. Rugged, ragged, and nearly worthless. | Trapped in the one-copper zone. Sad pants.
+153 | Primitive Kilt... primitive price too. | A kilt! Breezy. Also basically worthless. Sigh.
+537 | Dull Frenzy Scale. Very dull. Not very frenzied. | A Dull Frenzy Scale... dull in every way, honestly.
+555 | Rough Vulture Feathers. Eight copper of ruffled sadness. | Vulture feathers... the vulture got the better deal.
+556 | Buzzard Beak. It pecked its way to a whole silver. Almost. | A Buzzard Beak... not much bite in that price.
+755 | Melted Candle. Its glory days are long gone. | A Melted Candle. Burned out, like my hopes.
+770 | Pointy Crocolisk Tooth. Pointy! Pity about the price. | A croc tooth... it bites, but not into my wallet.
+771 | Chipped Boar Tusk. Chipped tusk, chipped value. | Chipped Boar Tusk... the boar's having a bad day too.
+777 | Prowler Teeth. They prowled away from any real value. | Prowler Teeth... toothless pricing, I'm afraid.
+779 | Shiny Seashell! Shiny... but not shiny gold. | A Shiny Seashell. I can hear the sound of low prices in it.
+813 | Broken Cog! A fellow machine part... gone too soon. | A Broken Cog. That's basically my cousin. Sniff.
+878 | Fist-sized Spinneret. Gross, sticky, and cheap. | A Fist-sized Spinneret... I wish it spun gold.
+887 | Pound of Flesh. A pound of flesh for a few copper. Harsh. | Pound of Flesh... the merchant drives a hard bargain.
+893 | Dire Wolf Fang. Dire indeed, if you check the price. | A Dire Wolf Fang. Fierce wolf, feeble value.
+1074 | Hard Spider Leg Tip. Pointy, crunchy, cheap. | Spider leg tip... just the tip of disappointment.
+1175 | A Gold Tooth! Gold! ...worth 28 copper. Wait, what? | A Gold Tooth that isn't worth gold. Betrayal!
+1212 | Gnoll Spittle. Ew. And cheap. Double ew. | Gnoll Spittle... please wipe your hands before touching me.
+1222 | Broken Tooth. Nobody's smiling about this one. | A Broken Tooth. Ouch for the owner, ouch for our profit.
+1364 | Ragged Leather Vest. Ragged is being generous. | This vest has seen better days. And better prices.
+1366 | Ragged Leather Pants. Two copper of tattered dreams. | Ragged pants... more holes than value.
+1367 | Ragged Leather Boots. They walked a long way to be worth nothing. | Ragged boots. My feet hurt just looking at them.
+1368 | Ragged Leather Gloves. Hand-me-downs of the saddest kind. | Two copper gloves... I'd give them a hand, but no.
+1369 | Ragged Leather Belt. Holding up nothing, worth almost nothing. | A Ragged Belt. Tighten it around our expectations.
+1370 | Ragged Leather Bracers. Wrist-ful thinking. | Ragged bracers... my wrists sympathize.
+1372 | Ragged Cloak. Not even a superhero would wear this. | A Ragged Cloak. It cloaks its value very well.
+1374 | Frayed Shoes. Three copper of sore feet. | Frayed Shoes... frayed nerves at the vendor.
+1376 | Frayed Cloak. It's coming apart, and so am I. | A Frayed Cloak. Four copper. Fraying my patience.
+1377 | Frayed Gloves. One copper. Not even a high five. | Frayed Gloves... they couldn't grasp any value.
+1378 | Frayed Pants. Holey moley, these are cheap. | Frayed Pants. One copper. Breezy and sad.
+1380 | Frayed Robe. Unravelling, both literally and financially. | A Frayed Robe... four copper of loose threads.
+1395 | Apprentice's Pants. The apprentice skipped pricing class. | One copper pants. The apprentice deserved better.
+1396 | Acolyte's Pants. Humble pants for a humble price. | Acolyte's Pants... worth one prayer and one copper.
+1411 | Withered Staff. Withered wood, withered profit. | A Withered Staff. It needs watering. And a price boost.
+1412 | Crude Bastard Sword. Crude is right. | That sword's so crude, the vendor might refuse it.
+1413 | Feeble Sword. Feeble swing, feeble price. | A Feeble Sword... it can barely cut a copper in half.
+1414 | Cracked Sledge. It cracked under pressure. Like the price. | A Cracked Sledge. Can't even hammer out a deal.
+1415 | Carpenter's Mallet. Couldn't build us a fortune. | A Carpenter's Mallet... nailed it. Not.
+1416 | Rusty Hatchet. Rust! My favorite! But it's still cheap. | A Rusty Hatchet. We share a skincare routine.
+1417 | Beaten Battle Axe. It lost the battle. And its value. | Beaten Battle Axe... beaten by the vendor, too.
+1418 | Worn Leather Belt. Worn out and paid out. | A Worn Belt. Nine copper. Notch it up, I guess.
+1419 | Worn Leather Boots. Worn down to almost nothing. | These boots walked right past being valuable.
+1420 | Worn Leather Bracers. Worn, torn, and forlorn. | Bracers so worn even I feel bad for them.
+1421 | Worn Hide Cloak. Hides nothing, sells for little. | A Worn Hide Cloak... it couldn't hide the cheap price.
+1422 | Worn Leather Gloves. Six copper. My claw is unimpressed. | Worn gloves. Give them back to whoever wore them out.
+1423 | Worn Leather Pants. Worn, in all the wrong places. | Worn pants, worn price. Sigh.
+1425 | Worn Leather Vest. Vested interest: none. | A Worn Vest... 37 copper of old leather smell.
+1427 | Patchwork Shoes. More patch than shoe. | Patchwork Shoes... patching up our losses, slowly.
+1429 | Patchwork Cloak. Seven copper. It's a quilt of sadness. | A Patchwork Cloak. Patched together, falling apart.
+1430 | Patchwork Gloves. Can't patch up this price. | Patchwork Gloves... a little pocket change, at best.
+1431 | Patchwork Pants. Pieces of pants. Pieces of copper. | Patchwork Pants. Stitched with disappointment.
+1433 | Patchwork Armor. Armor? It wouldn't stop a sneeze. | Patchwork Armor... fourteen copper of false hope.
+1464 | Buzzard Talon. Sharp talon, dull price. | A Buzzard Talon... the buzzard won this round.
+1476 | Snapped Spider Limb. Snap! There goes the value. | A Snapped Spider Limb. Six copper. Eight legs of sadness.
+1485 | Pitchfork! Ooh, farm tools! ...only 14 silver though. | A Pitchfork. Pointy, sturdy, still under 20 silver. Sigh.
+1495 | Calico Shoes. Pretty pattern, poor price. | Calico Shoes... cute, but cheap.
+1497 | Calico Cloak. Flowery, flimsy, and frugal. | A Calico Cloak. My gears wanted more.
+1498 | Calico Gloves. Soft on the hands, soft on the wallet. | Calico Gloves... not exactly a grab.
+1499 | Calico Pants. Floral pants, flimsy profit. | Calico Pants. The vendor will barely notice.
+1501 | Calico Tunic. A fashion statement worth 80 copper. | Calico Tunic... the pattern's nicer than the price.
+1502 | Warped Leather Belt. Warped, like my sense of profit. | A Warped Belt. It bends, the price breaks.
+1503 | Warped Leather Boots. Wonky boots, wonky price. | Warped Boots... they walk in circles. Like our earnings.
+1504 | Warped Leather Bracers. Twisted leather, twisted luck. | Warped Bracers. Thirty-two copper. Ouch.
+1505 | Warped Cloak. The cloak's warped, my mood is too. | A Warped Cloak... it bends, but never pays.
+1506 | Warped Leather Gloves. Warped grip on value. | Warped Gloves. Can't quite get a hold of any gold.
+1507 | Warped Leather Pants. Bendy pants, puny price. | Warped Pants... over a silver! Still sad, though.
+1509 | Warped Leather Vest. Warped and cheap. A classic combo. | A Warped Vest. My sensors say: meh-minus.
+1510 | Heavy Hammer. Heavy to carry, light on value. | A Heavy Hammer. Lots of weight, little gold.
+1511 | Commoner's Sword. Very common. Very cheap. | A Commoner's Sword... nothing uncommon about this price.
+1512 | Crude Battle Axe. Crude axe, crude reward. | Crude Battle Axe... it chopped our hopes in half.
+1513 | Old Greatsword. Old, yes. Great, no. | An Old Greatsword... great size, small price.
+1514 | Rusty Warhammer. Beautiful rust! Ugly price. | A Rusty Warhammer. Rust buddies! Still cheap, though.
+1515 | Rough Wooden Staff. Rough wood, rough sale. | A Rough Wooden Staff. Splinters included, value not.
+1516 | Worn Hatchet. Worn down to a couple of silver. | A Worn Hatchet... it's had a long, tiring career.
+1520 | Troll Sweat. Ew, ew, ew. And it's barely worth anything. | Troll Sweat... I need an oil bath after this one.
+1630 | Broken Electro-lantern! A fellow gadget... broken. Sniff. | A Broken Electro-lantern. No spark, no profit.
+1686 | Bristly Whisker. Bristly, prickly, not quite pricey. | A Bristly Whisker. Seven silver. Close, but no gear.
+1687 | Retractable Claw. Retract that price, please. | A Retractable Claw... we have something in common! Still cheap.
+1688 | Long Soft Tail. Soft, long, and eight silver. Hmm. | A Long Soft Tail... cute, but not 20-silver cute.
+1696 | Curved Raptor Talon. Curved, sharp, and short of silver. | A Raptor Talon. It clawed its way to six silver.
+1697 | Keen Raptor Tooth. Keen tooth, not-so-keen price. | Keen Raptor Tooth... I'm not keen on four silver.
+1701 | Curved Basilisk Claw. Curvy, but the price is flat. | A Basilisk Claw... it stares, I sigh.
+1702 | Intact Basilisk Spine. Intact! The price, sadly, isn't. | A Basilisk Spine... spineless value.
+1706 | Azuredeep Shards. Pretty blue, puny value. | Azuredeep Shards... they shatter my hopes.
+1730 | Worn Mail Belt. Rattly and nearly worthless. | A Worn Mail Belt. Clink, clink, cheap.
+1731 | Worn Mail Boots. Clanky, worn, cheap. | Worn Mail Boots... they'll clank all the way to the vendor.
+1732 | Worn Mail Bracers. Chainmail, chain-sad. | Worn Mail Bracers. Seventy-three copper. Oh well.
+1733 | Worn Cloak. Just... worn. | A Worn Cloak. Eighty-eight copper of meh-minus.
+1734 | Worn Mail Gloves. These won't grab any gold. | Worn Mail Gloves... thirty-nine copper. Sigh.
+1735 | Worn Mail Pants. Clanky pants, cheap pants. | Worn Mail Pants. Rattling with disappointment.
+1737 | Worn Mail Vest. A vest full of tiny worn rings. | Worn Mail Vest... worth just over a silver.
+1738 | Laced Mail Belt. Laced with sadness. | A Laced Mail Belt... the laces are nicer than the price.
+1739 | Laced Mail Boots. Laced up, priced down. | Laced Mail Boots... two silver of tied-up dreams.
+1740 | Laced Mail Bracers. Not even a silver. Untie me from this. | Laced Mail Bracers... laced with low value.
+1741 | Laced Cloak. Fancy lace, frugal price. | A Laced Cloak. One silver. Lace-y returns.
+1742 | Laced Mail Gloves. Laced, mailed, and cheap. | Laced Mail Gloves... handle with low expectations.
+1743 | Laced Mail Pants. Nearly three silver. Laced with "almost". | Laced Mail Pants... rattly and modest.
+1744 | Laced Mail Shoulderpads. Shoulders up, price down. | Laced Shoulderpads... I shrug at this price.
+1745 | Laced Mail Vest. Laced vest, low interest. | A Laced Mail Vest. Two silver of loose links.
+1746 | Linked Chain Belt. Linked chain, unlinked from riches. | A Linked Chain Belt... three silver, chained to mediocrity.
+1747 | Linked Chain Boots. Clanky boots, three silver. | Linked Chain Boots. A weak link in our fortune.
+1748 | Linked Chain Bracers. Linked to a low price. | Linked Chain Bracers... the chain of disappointment continues.
+1749 | Linked Chain Cloak. A chainmail cloak? Odd. Cheap, too. | A Linked Chain Cloak... four silver. Clink.
+1750 | Linked Chain Gloves. Chain gloves, low change. | Linked Chain Gloves... nearly three silver. Nearly.
+1751 | Linked Chain Pants. Almost seven silver. Still a sad clank. | Linked Chain Pants... heavy pants, light purse.
+1752 | Linked Chain Shoulderpads. Shoulder the disappointment. | Linked Shoulderpads... a shrug of a price.
+1753 | Linked Chain Vest. Four silver of clinking links. | A Linked Chain Vest... not a link to riches.
+1754 | Reinforced Chain Belt. Reinforced belt, weak price. | A Reinforced Belt... reinforcing my sadness.
+1755 | Reinforced Chain Boots. Sturdy boots, flimsy profit. | Reinforced Boots... six silver of stompy disappointment.
+1756 | Reinforced Chain Bracers. Reinforced, but not enforced value. | Reinforced Bracers... four silver. Sigh.
+1757 | Reinforced Chain Cloak. Seven silver. Reinforced... with sadness. | A Reinforced Cloak... sturdy, but not rich.
+1758 | Reinforced Chain Gloves. Strong grip, weak payout. | Reinforced Gloves... five silver. Not great.
+1759 | Reinforced Chain Pants. Reinforced pants, still under 20 silver. | Reinforced Pants... tough, but cheap.
+1760 | Reinforced Chain Shoulderpads. Six silver of shrugs. | Reinforced Shoulderpads... my shoulders droop.
+1761 | Reinforced Chain Vest. Almost nine silver! Still sad, though. | A Reinforced Vest... it can't protect us from low prices.
+1764 | Canvas Shoes. Painted with disappointment. | Canvas Shoes... just over a silver.
+1766 | Canvas Cloak. A blank canvas of value. | A Canvas Cloak... no masterpiece here.
+1767 | Canvas Gloves. One silver. Not a work of art. | Canvas Gloves... a little sketchy, value-wise.
+1768 | Canvas Pants. Two silver. A rough draft of riches. | Canvas Pants... no gold paint on these.
+1769 | Canvas Shoulderpads. Shoulder canvas. Sad picture. | Canvas Shoulderpads... a silver and change.
+1770 | Canvas Vest. A blank vest, a blank wallet. | Canvas Vest... just a silver and a bit.
+1772 | Brocade Shoes. Fancy name, plain price. | Brocade Shoes... two silver of fancy-ish footwear.
+1774 | Brocade Cloak. Sounds fancy. Isn't. | A Brocade Cloak... nearly three silver. Hmph.
+1775 | Brocade Gloves. Fancy fabric, flimsy profit. | Brocade Gloves... two silver. Not brocad-tastic.
+1776 | Brocade Pants. A bit fancy, a bit cheap. | Brocade Pants... two and a half silver. Sigh.
+1777 | Brocade Shoulderpads. Fancy shoulders, frumpy price. | Brocade Shoulderpads... two silver of fluff.
+1778 | Brocade Vest. Three silver of fancy-ish cloth. | A Brocade Vest... not quite high fashion money.
+1780 | Cross-stitched Sandals. Nearly five silver. Cross my circuits. | Cross-stitched Sandals... stitched with modest hopes.
+1782 | Cross-stitched Cloak. Five silver. I'm cross. | A Cross-stitched Cloak... cross-stitched, cross-priced.
+1783 | Cross-stitched Gloves. Two silver. Cross that off the wish list. | Cross-stitched Gloves... stitchy and cheap.
+1784 | Cross-stitched Pants. Five silver of careful stitching. | Cross-stitched Pants... the stitches deserve more.
+1785 | Cross-stitched Shoulderpads. Shoulder stitches, small riches. | Cross-stitched Shoulderpads... four silver. Hmph.
+1786 | Cross-stitched Vest. Nearly seven silver, still sad. | A Cross-stitched Vest... crossed fingers didn't help.
+1787 | Patched Leather Belt. Patched, cheap, holding on. | A Patched Belt... it barely holds itself together.
+1788 | Patched Leather Boots. Patched boots, patched profit. | Patched Leather Boots... not quite two silver.
+1789 | Patched Leather Bracers. Patches on patches. | Patched Bracers... a silver and some lint.
+1790 | Patched Cloak. More patch than cloak. | A Patched Cloak... ninety-three copper of thread.
+1791 | Patched Leather Gloves. Patched up and priced down. | Patched Gloves... under a silver. Sniff.
+1792 | Patched Leather Pants. Two silver of patches. | Patched Pants... the patches are the best part.
+1793 | Patched Leather Shoulderpads. Patched shoulders, slim price. | Patched Shoulderpads... a shrug and two silver.
+1794 | Patched Leather Jerkin. Jerkin? Barely workin'. | A Patched Jerkin... nearly three silver. Meh-minus.
+1795 | Rawhide Belt. Raw deal, really. | A Rawhide Belt... two silver of chewy leather.
+1796 | Rawhide Boots. Four silver. Raw and unrewarding. | Rawhide Boots... stompy, but cheap.
+1797 | Rawhide Bracers. Raw wrists, raw deal. | Rawhide Bracers... a silver and a half.
+1798 | Rawhide Cloak. Nearly three silver of raw leather. | A Rawhide Cloak... it's not done cooking, value-wise.
+1799 | Rawhide Gloves. Raw gloves, low dough. | Rawhide Gloves... two silver. Sigh.
+1800 | Rawhide Pants. Raw pants, nearly five silver. | Rawhide Pants... chafing and cheap.
+1801 | Rawhide Shoulderpads. Shoulders of rawhide, pockets of lint. | Rawhide Shoulderpads... four silver. Hm.
+1802 | Rawhide Tunic. Raw tunic, raw disappointment. | A Rawhide Tunic... three silver. Not tasty.
+1803 | Tough Leather Belt. Tough belt, tough luck. | A Tough Leather Belt... four silver. Tough crowd.
+1804 | Tough Leather Boots. Tough boots, soft price. | Tough Boots... nearly five silver. Toughen up, vendor!
+1805 | Tough Leather Bracers. Tough, but not valuable. | Tough Bracers... three silver of rugged nothing.
+1806 | Tough Cloak. Tough cloak, tough break. | A Tough Cloak... four silver. Tough to love.
+1807 | Tough Leather Gloves. Tough grip, weak sale. | Tough Gloves... nearly four silver. Hmph.
+1808 | Tough Leather Pants. Eight silver! Tough... but still sad. | Tough Pants... strong stitches, weak payday.
+1809 | Tough Leather Shoulderpads. Tough shoulders, soft wallet. | Tough Shoulderpads... four silver of shrugs.
+1810 | Tough Leather Armor. Six silver. Tough armor, tender price. | Tough Leather Armor... it can't defend our profits.
+1811 | Blunt Claymore. Blunt sword, blunt truth: it's cheap. | A Blunt Claymore... it couldn't cut a deal.
+1812 | Short-handled Battle Axe. Short handle, short money. | A Short-handled Axe... the price came up short too.
+1813 | Chipped Quarterstaff. Five silver. It's chipped. Like my hopes. | Chipped Quarterstaff... a quarter of a good find.
+1814 | Battered Mallet. Battered and bargain-bin. | A Battered Mallet... six silver of bruises.
+1815 | Ornamental Mace. Pretty to look at, poor to sell. | An Ornamental Mace... decoration, not compensation.
+1816 | Unbalanced Axe. Wobbly axe, wobbly price. | An Unbalanced Axe... the scales tip toward cheap.
+1817 | Stock Shortsword. Stock price: low. | A Stock Shortsword... fresh out of value.
+1818 | Standard Claymore. Twelve silver! Standard... sadness. | A Standard Claymore... standard issue, standard price.
+1819 | Gouging Pick. Gouging, but not price-gouging. | A Gouging Pick... seven silver. Pick better next time!
+1820 | Wooden Maul. Wood you believe it? Nine silver. | A Wooden Maul... heavy wood, light payout.
+1821 | Warped Blade. Almost ten silver. Warped hope. | A Warped Blade... bent sword, bent dreams.
+1822 | Cedar Walking Stick. Smells nice! Sells meh. | A Cedar Walking Stick... ten silver of nice wood.
+1823 | Bludgeoning Cudgel. Bludgeons everything but the price. | A Bludgeoning Cudgel... seven silver. Bonk.
+1824 | Shiny War Axe! Shiny! ...Only eleven silver. Aw. | A Shiny War Axe. I love the shine. Not the price.
+1825 | Bulky Bludgeon. Fifteen silver! So close to meh! | A Bulky Bludgeon... bulky, but not quite 20 silver.
+1826 | Rock Maul. Seventeen silver! Almost there! Almost... | A Rock Maul... rock solid, wallet soft. So close!
+1827 | Meat Cleaver. Twelve silver. Chopped short of meh. | A Meat Cleaver... it cleaved the price in half.
+1828 | Stone War Axe. Sixteen silver! Not quite stone-cold meh. | A Stone War Axe... heavy stone, light value.
+1829 | Short Cutlass. Fifteen silver. Short of 20, sadly. | A Short Cutlass... cut short of a good price.
+1830 | Long Bastard Sword. Seventeen silver! Long, but not long enough. | Long Bastard Sword... SO close to 20 silver. Agh!
+1831 | Oaken War Staff. Almost eighteen silver! Argh, so near! | An Oaken War Staff... strong oak, almost-good price.
+2056 | The Velvet Hammer. Soft name, soft price. | The Velvet Hammer... it hits softly. Like the price.
+2085 | Chunk of Flesh. Squishy. Smelly. Fifteen copper. | A Chunk of Flesh... I'm a robot, I don't want this.
+2138 | Sharpened Letter Opener. Sharp! Cheap! | A Letter Opener... it opened a tiny price.
+2154 | The Story of Morgan Ladimore... can't sell it. Maybe we should read it? | A book about Morgan Ladimore. Hmm... sounds like a sad story.
+2210 | Battered Buckler. Three copper. Battered indeed. | A Battered Buckler... it couldn't block this price.
+2211 | Bent Large Shield. Bent and broke. | A Bent Large Shield... seven copper. Ouch.
+2212 | Cracked Buckler. Cracked shield, cracked hope. | A Cracked Buckler... sixteen copper of splinters.
+2213 | Worn Large Shield. Large shield, small value. | A Worn Large Shield... it shields us from riches.
+2214 | Wooden Buckler. Wooden shield, wooden price. | A Wooden Buckler... a silver and change.
+2215 | Wooden Shield. Not even a silver. Sniff. | A Wooden Shield... splinters and sadness.
+2216 | Simple Buckler. Simple shield, simple price. | A Simple Buckler... two silver. Simple sadness.
+2217 | Rectangular Shield. Corners everywhere, value nowhere. | A Rectangular Shield... two silver. Square deal? No.
+2219 | Small Round Shield. Small, round, low. | A Small Round Shield... four silver of roundness.
+2220 | Box Shield. A box! I love boxes. Not this price. | A Box Shield... five silver. Boxy and cheap.
+2221 | Targe Shield. Nine silver. Target missed. | A Targe Shield... it missed the 20 silver mark.
+2222 | Tower Shield. Ten silver. A tower of meh-minus. | A Tower Shield... tall shield, short price.
+2295 | Large Boar Tusk. Large tusk, little price. | A Large Boar Tusk... seventy copper. Boar-ing.
+2590 | Forest Spider Webbing. Five copper of sticky. | Spider Webbing... it caught nothing valuable.
+2591 | Dirty Trogg Cloth. Dirty, smelly, five copper. | Dirty Trogg Cloth... please don't wipe me with it.
+2608 | Threshadon Ambergris. Fancy word, cheap goo. | Threshadon Ambergris... it smells like low prices.
+2635 | Loose Chain Belt. Loose chain, loose change. | A Loose Chain Belt... sixteen copper. Rattle rattle.
+2642 | Loose Chain Boots. Loose, clanky, cheap. | Loose Chain Boots... thirty-three copper. Sigh.
+2643 | Loose Chain Bracers. Loose links, lost value. | Loose Chain Bracers... they fall apart, like my hopes.
+2644 | Loose Chain Cloak. Eleven copper of loose links. | A Loose Chain Cloak... it rattles sadly.
+2645 | Loose Chain Gloves. Loose gloves, loose change. | Loose Chain Gloves... eleven copper. Ugh.
+2646 | Loose Chain Pants. Pants that won't stay together. | Loose Chain Pants... thirty-one copper of rattling.
+2648 | Loose Chain Vest. A vest of loose ends. | A Loose Chain Vest... fifty-eight copper. Meh-minus.
+2649 | Flimsy Chain Belt. One copper. Flimsiest thing ever. | A Flimsy Chain Belt... it can barely hold a copper.
+2650 | Flimsy Chain Boots. Flimsy boots, three copper. | Flimsy Chain Boots... they'd fall apart on a stroll.
+2651 | Flimsy Chain Bracers. Flimsy and sad. | Flimsy Bracers... three copper. Truly flimsy.
+2652 | Flimsy Chain Cloak. Seven copper of flimsy. | A Flimsy Chain Cloak... it flaps sadly.
+2653 | Flimsy Chain Gloves. Three copper. Flimsy grip. | Flimsy Chain Gloves... can't hold onto value.
+2654 | Flimsy Chain Pants. Two copper pants. Two! | Flimsy Chain Pants... flimsy is generous.
+2656 | Flimsy Chain Vest. Nine copper. Flimsy, flimsy. | A Flimsy Chain Vest... it jingles with sadness.
+2763 | Fisherman Knife. It cut fish, not profits. | A Fisherman Knife... two silver. Fishy price.
+2764 | Small Dagger. Small blade, small gain. | A Small Dagger... four silver. Pokey but cheap.
+2765 | Hunting Knife. Eight silver. Still hunting for value. | A Hunting Knife... the hunt for gold continues.
+2766 | Deft Stiletto. Fifteen silver! Deft, but not quite meh. | A Deft Stiletto... sharp, almost valuable. Almost!
+2773 | Cracked Shortbow. Cracked bow, cracked dreams. | A Cracked Shortbow... it shoots low prices.
+2774 | Rust-covered Blunderbuss. Rust-covered! Beautiful! Cheap. | A rusty blunderbuss... a blunder of a price.
+2777 | Feeble Shortbow. Feeble bow, feeble value. | A Feeble Shortbow... it can't even shoot to 2 silver.
+2778 | Cheap Blunderbuss. It's in the name. Cheap. | A Cheap Blunderbuss... at least it's honest.
+2780 | Light Hunting Bow. Light bow, light purse. | A Light Hunting Bow... three silver. Light indeed.
+2781 | Dirty Blunderbuss. Dirty and cheap. | A Dirty Blunderbuss... three silver of grime.
+2782 | Mishandled Recurve Bow. Mishandled... like this price. | A Mishandled Bow... seven silver. Recurve-ing sadness.
+2783 | Shoddy Blunderbuss. Shoddy gun, shoddy price. | A Shoddy Blunderbuss... five silver. Boom. Bust.
+2785 | Stiff Recurve Bow. Ten silver. Stiff competition for "sad". | A Stiff Recurve Bow... stiff bow, flimsy price.
+2786 | Oiled Blunderbuss. Oiled! I appreciate oil. Not this price. | An Oiled Blunderbuss... eleven silver. Well-oiled sadness.
+2940 | Bloody Bear Paw. Bloody, gross, cheap. | A Bloody Bear Paw... forty-three copper. Ew.
+3010 | Fine Sand. Fine? It's barely fine. | Fine Sand... gets into all my gears. One silver.
+3167 | Thick Spider Hair. Thick hair, thin price. | Thick Spider Hair... spiders need a better barber.
+3168 | Chipped Scale. Five copper. Chipped. Sad. | A Chipped Scale... it tips toward worthless.
+3169 | Chipped Bear Tooth. Eighteen copper. Bear-ly anything. | A Chipped Bear Tooth... poor bear, poor us.
+3170 | Large Bear Tooth. Large tooth, little coin. | A Large Bear Tooth... forty-seven copper. Grr.
+3171 | Broken Boar Tusk. Broken. Six copper. Sigh. | A Broken Boar Tusk... boar-ing and broken.
+3175 | Ruined Dragonhide. A dragon! Ruined. One silver. | Ruined Dragonhide... the dragon deserved better.
+3176 | Small Claw. Small claw, small coin. | A Small Claw... I have a claw too. Mine's worth more.
+3177 | Tiny Fang. Tiny fang, tiny price. | A Tiny Fang... fifty copper of nibbles.
+3179 | Cracked Dragon Molting. Dragon stuff! Cracked. Cheap. | A Cracked Dragon Molting... a silver and a quarter.
+3180 | Flecked Raptor Scale. Flecked and feeble. | A Raptor Scale... a silver and change.
+3181 | Partially Digested Meat. WHY. Why would you pick this up. | Partially Digested Meat... my sensors are screaming.
+3299 | Fractured Canine. Fractured tooth, fractured profit. | A Fractured Canine... forty-eight copper. Woof.
+3300 | Rabbit's Foot. Lucky? Not for our wallet. | A Rabbit's Foot... nine copper. Not so lucky.
+3301 | Sharp Canine. Sharp tooth, dull price. | A Sharp Canine... one silver of chompers.
+3363 | Frayed Belt. One copper. Frayed and forlorn. | A Frayed Belt... it can't hold anything up.
+3365 | Frayed Bracers. Three copper of threads. | Frayed Bracers... they're unravelling before my eyes.
+3370 | Patchwork Belt. Ten copper of patches. | A Patchwork Belt... it's mostly patch.
+3373 | Patchwork Bracers. Fourteen copper. Patchy. | Patchwork Bracers... stitched-together sadness.
+3374 | Calico Belt. Cute pattern, cheap belt. | A Calico Belt... forty-five copper of flowers.
+3375 | Calico Bracers. Thirty copper. Calico-lamity. | Calico Bracers... flowery and flimsy.
+3376 | Canvas Belt. Eighty-six copper. Blank canvas. | A Canvas Belt... not a masterpiece.
+3377 | Canvas Bracers. Ninety-nine copper. SO close to a silver! | Canvas Bracers... one copper short of a silver. Typical.
+3378 | Brocade Belt. Fancy-ish. Cheap-ish. Mostly cheap. | A Brocade Belt... a silver and a bit.
+3379 | Brocade Bracers. Fancy fabric, frugal value. | Brocade Bracers... a silver and a half.
+3380 | Cross-stitched Belt. Three silver. Cross-stitched sadness. | A Cross-stitched Belt... stitches can't save it.
+3381 | Cross-stitched Bracers. Three silver. Cross my gears. | Cross-stitched Bracers... crossed off my wishlist.
+3399 | Vulture Talon. The vulture's the winner here. | A Vulture Talon... eighty-one copper. Scavenged sadness.
+3401 | Rough Crocolisk Scale. Rough scale, rough price. | A Rough Croc Scale... eighty-one copper of snap.
+3402 | Soft Patch of Fur. Soft and cuddly! Six silver. Aw. | A Soft Patch of Fur... I'd keep it as a pillow.
+3403 | Ivory Boar Tusk. Ivory! Fancy! Three silver... not fancy. | An Ivory Boar Tusk... fancier tusk, still cheap.
+3669 | Gelatinous Goo. Gooey! Gross! Two silver! | Gelatinous Goo... it's dripping on my gears.
+3670 | Large Slimy Bone. Slimy. Large. Cheap. | A Large Slimy Bone... seventy copper of ick.
+3671 | Lifeless Skull. Lifeless skull, lifeless price. | A Lifeless Skull... two silver. Spooky and cheap.
+3673 | Broken Arrow. Broken arrow, missed target. | A Broken Arrow... forty-five copper. Missed!
+3674 | Decomposed Boot. Decomposed! Ew! Ninety-five copper! | A Decomposed Boot... where's the other foot?
+3675 | Burnt Out Torch. Burnt out. Like my hopes. | A Burnt Out Torch... no flame, no fame.
+3676 | Slimy Ichor. Slime! On my hands! One silver! | Slimy Ichor... squishy and cheap.
+3702 | Bear Gall Bladder. Gross organ, five silver. Ugh. | A Bear Gall Bladder... the bear's having a terrible day.
+3722 | Familiar Hide. Familiar? Never seen such a low price. | A Familiar Hide... two silver. Strangely familiar sadness.
+3723 | Familiar Fang. Familiar fang, familiar disappointment. | A Familiar Fang... sixty-eight copper.
+3724 | Familiar Claw. Claw-ful price, honestly. | A Familiar Claw... eighty-one copper.
+3725 | Familiar Horn. Familiar horn, no fanfare. | A Familiar Horn... a silver and a bit.
+3766 | Gryphon Feather Quill. Fancy quill, thirty copper. | A Gryphon Feather Quill... write a complaint with it.
+3767 | Fine Parchment. Fine parchment, poor price. | Fine Parchment... twenty-three copper. Not so fine.
+3769 | Broken Wand. Broken magic, broken price. | A Broken Wand... no spells, no silver.
