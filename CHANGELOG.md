@@ -5,6 +5,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-30
+
 ### Added
 - `/scrap bot flip` mirrors Scrappie horizontally so he faces the other way. The setting is saved per character.
 
@@ -29,5 +31,6 @@ First public release.
 - **Bundled vendor prices** for 907 junk items, so values show up the moment you loot, even before the game has the item cached.
 - All data and settings are saved per character.
 
-[Unreleased]: https://github.com/emsw0rth/scraptracker/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/emsw0rth/scraptracker/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/emsw0rth/scraptracker/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/emsw0rth/scraptracker/releases/tag/v0.2.0
