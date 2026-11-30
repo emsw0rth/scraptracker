@@ -97,3 +97,7 @@ Addons can't go online, so the wowhead data is bundled with the addon:
 | `tools/deploy.ps1` | copies the addon into the game's AddOns folder |
 
 The build scripts need Python 3. Run them from the repo root, or use `deploy.ps1 -Build` to run all three and deploy.
+
+## License
+
+ScrapTracker is free software, released under the [GNU General Public License v3.0](LICENSE). You can share and modify it, as long as you release your changes under the same license.
