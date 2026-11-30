@@ -95,8 +95,13 @@ Addons can't go online, so the wowhead data is bundled with the addon:
 | `tools/build_lines.py` | `data/lines/*.txt` → `Lines.lua` and the review page |
 | `tools/convert_images.py` | `assets/images/*.png` → `ScrapTracker/Media/*.tga` (needs Pillow) |
 | `tools/deploy.ps1` | copies the addon into the game's AddOns folder |
+| `tools/package.py` | zips the addon as `dist/ScrapTracker-<version>.zip` for uploading |
 
 The build scripts need Python 3. Run them from the repo root, or use `deploy.ps1 -Build` to run all three and deploy.
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. When releasing, move the **Unreleased** notes under a new version heading, bump `## Version:` in `ScrapTracker.toc` to match, then run `python tools/package.py`.
 
 ## License
 
