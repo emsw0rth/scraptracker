@@ -73,16 +73,27 @@ local function EmotionForPrice(price)
 end
 ns.EmotionForPrice = EmotionForPrice
 
+-- Show a face, mirrored if the player flipped Scrappie (/scrap bot flip).
+-- The texture coordinates are re-applied on every change so the flip always sticks.
+local function SetFace(face)
+    scrappie.face:SetTexture(TEXTURES[face] or TEXTURES.idle)
+    if db().flipped then
+        scrappie.face:SetTexCoord(1, 0, 0, 1)
+    else
+        scrappie.face:SetTexCoord(0, 1, 0, 1)
+    end
+end
+
 local function SetEmotion(emotion)
     currentEmotion = TEXTURES[emotion] and emotion or "idle"
-    scrappie.face:SetTexture(TEXTURES[currentEmotion])
+    SetFace(currentEmotion)
     emotionToken = emotionToken + 1
     if currentEmotion ~= "idle" then
         local token = emotionToken
         C_Timer.After(EMOTION_SECONDS, function()
             if token == emotionToken then
                 currentEmotion = "idle"
-                scrappie.face:SetTexture(TEXTURES.idle)
+                SetFace("idle")
             end
         end)
     end
@@ -100,14 +111,14 @@ local function Blink(blinksLeft)
         return
     end
     local token = emotionToken
-    scrappie.face:SetTexture(TEXTURES.blink)
+    SetFace("blink")
     C_Timer.After(BLINK_SECONDS, function()
         -- Only open the eyes if no reaction started while they were closed.
         if token ~= emotionToken then
             ScheduleBlink()
             return
         end
-        scrappie.face:SetTexture(TEXTURES.idle)
+        SetFace("idle")
         if blinksLeft > 1 then
             C_Timer.After(BLINK_SECONDS, function()
                 Blink(blinksLeft - 1)
@@ -342,6 +353,7 @@ function ns.InitScrappie()
     end
     ApplyLayout()
     ApplyLock()
+    SetFace(currentEmotion) -- applies a saved flip
     scrappie:SetShown(db().shown)
 end
 
@@ -371,6 +383,10 @@ function ns.ScrappieCommand(arg)
         settings.size = DEFAULT_SIZE
         ApplyLayout()
         Print("Scrappie is back in his spot.")
+    elseif cmd == "flip" then
+        settings.flipped = not settings.flipped
+        SetFace(currentEmotion)
+        Print("Scrappie is now facing " .. (settings.flipped and "the other way." or "his usual way."))
     elseif cmd == "test" then
         local itemID = tonumber(rest) or 13819 -- Balanced War Axe
         local name, _, _, _, _, _, _, _, _, _, sellPrice = GetItemInfo(itemID)

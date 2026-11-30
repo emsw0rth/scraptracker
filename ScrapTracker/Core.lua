@@ -16,7 +16,7 @@ local POOR_COLOR = "|cff9d9d9d"
 --   items   = { [itemID] = { count = n, name = "...", link = "...", icon = "...", price = copper } },
 --   minimap = { angle = degrees, hide = bool },
 --   sort    = { key = "total", ascending = false },
---   scrappie = { shown, locked, quiet, size, point = { point, relPoint, x, y } },
+--   scrappie = { shown, locked, quiet, flipped, size, point = { point, relPoint, x, y } },
 -- }
 local function InitDB()
     ScrapTrackerDB = ScrapTrackerDB or {}
@@ -213,6 +213,7 @@ local HELP = {
     "  /scrap bot - show or hide Scrappie",
     "  /scrap bot lock - lock or unlock Scrappie's position and size",
     "  /scrap bot quiet - turn Scrappie's speech bubbles off or on",
+    "  /scrap bot flip - mirror Scrappie so he faces the other way",
     "  /scrap bot reset - put Scrappie back in the middle at default size",
     "  /scrap bot test <itemID> - make Scrappie react as if you looted that item",
 }

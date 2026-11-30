@@ -29,7 +29,7 @@ After deploying:
 - **Window:** lists each junk item with its count, vendor price each, and total value. Click a column header to sort, and click it again to reverse the order. Shift-click a row to link the item in chat. **Reset** clears the list after asking.
 
 ### Scrappie
-- **Moving:** drag him to move him, and drag his bottom-right corner to resize him (64–320 px). Lock him with `/scrap bot lock`. A locked Scrappie lets clicks pass through to the game world.
+- **Moving:** drag him to move him, and drag his bottom-right corner to resize him (64–320 px). Lock him with `/scrap bot lock`, and mirror him with `/scrap bot flip`. A locked Scrappie lets clicks pass through to the game world.
 - **Reactions:** when you loot junk, he changes face for about 3 seconds and says a line about the item in a speech bubble:
 
   | Face | When |
@@ -53,6 +53,7 @@ After deploying:
 | `/scrap bot` | show or hide Scrappie |
 | `/scrap bot lock` | lock or unlock Scrappie's position and size |
 | `/scrap bot quiet` | turn speech bubbles off or on |
+| `/scrap bot flip` | mirror Scrappie so he faces the other way (handy when he sits on the left side of the screen) |
 | `/scrap bot reset` | move Scrappie back to his default spot and size |
 | `/scrap bot test <itemID>` | make Scrappie react as if you looted that item (defaults to Balanced War Axe, 13819) |
 | `/scrap help` | list the commands in game |

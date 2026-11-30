@@ -5,6 +5,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Added
+- `/scrap bot flip` mirrors Scrappie horizontally so he faces the other way. The setting is saved per character.
+
 ## [0.2.0] - 2026-11-30
 
 First public release.
