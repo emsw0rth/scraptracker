@@ -1,37 +1,37 @@
 # Scrappie lines: itemID | line 1 | line 2   (never use the pipe character inside a line)
-7190 | Scorched Rocket Boots?! Rockets! Can't sell them... but what happened to the wearer? | Rocket Boots, scorched. No price tag. Hmm, I'm calculating the blast radius...
+7190 | Scorched Rocket Boots... no rockets, no price. So sad. | Rocket Boots, scorched and unsellable. My poor mechanical heart.
 7296 | Extinguished Torch. No flame, no fame. | An Extinguished Torch... fifty-six copper of cold ash.
 7997 | Red Defias Mask. Shady mask, shady price. | A Red Defias Mask... the Brotherhood can keep it. Eighty-one copper.
 8080 | Light Plate Chestpiece! Nearly 60 silver! PLATE! My kind of armor! | A Light Plate Chestpiece! Metal AND money! Amazing!
-8081 | Light Plate Belt. Twenty-eight silver. Plate is nice. Price is fine. | A Light Plate Belt. Shiny metal, moderate money.
-8082 | Light Plate Boots. Thirty-two silver. Clanky and okay. | Light Plate Boots. Sturdy, metallic, middling.
+8081 | Light Plate Belt! Twenty-eight silver! Plate! Thumbs up! | A Light Plate Belt. Shiny metal, nice money!
+8082 | Light Plate Boots! Thirty-two silver! Thumbs up! | Light Plate Boots. Stompy, metallic, valuable!
 8083 | Light Plate Bracers. Twenty-three silver. Decent wrists. | Light Plate Bracers. Fine. Metal-y. Fine.
-8084 | Light Plate Gloves. Twenty-seven silver. Plate gloves, okay price. | Light Plate Gloves. A firm, moderate handshake.
+8084 | Light Plate Gloves! Twenty-seven silver! Gimme five! | Light Plate Gloves. A firm, profitable handshake!
 8085 | Light Plate Pants! Over 50 silver! Metal pants! I'm jealous! | Light Plate Pants! Amazing! Clanky legs of fortune!
-8086 | Light Plate Shoulderpads. Thirty-seven silver. Nearly amazing! | Light Plate Shoulderpads. Shiny shoulders, good-ish price.
-8425 | Parrot Droppings?! Why would you pick that up? No vendor will touch it! | Parrot Droppings... I'm trying to compute a use for this. Error.
-8426 | Large Ruffled Feather. Can't sell it... maybe it's for a quest? | A Large Ruffled Feather. No price. Hmm, someone must want this.
-8427 | Mutilated Rat Carcass?! Unsellable. Unthinkable. Why?! | A Mutilated Rat Carcass... my sensors suggest a quest. Or a very weird hobby.
+8086 | Light Plate Shoulderpads! Thirty-seven silver! Thumbs up! | Light Plate Shoulderpads. Shiny shoulders, good price!
+8425 | Parrot Droppings. Unsellable. And gross. Very sad. | Parrot Droppings... why. Why did we pick this up. Sniff.
+8426 | Large Ruffled Feather. Can't sell it. Sniff. | A Large Ruffled Feather... ruffled and worthless.
+8427 | Mutilated Rat Carcass. Unsellable. I'm so sad. And grossed out. | A Mutilated Rat Carcass... no vendor will take it. Sniff.
 8429 | Punctured Dew Gland. Punctured and cheap. | A Punctured Dew Gland... thirty-one copper. Leaky.
 8430 | Empty Dew Gland. Empty, like my hopes. | An Empty Dew Gland... forty-six copper. Dried up.
 8508 | Large Fin. A silver and change. Fin-ancially sad. | A Large Fin... where's the rest of the fish?
-8746 | Interlaced Cowl. Seven silver. A cowl of sadness. | An Interlaced Cowl... cover your eyes from this price.
-8747 | Hardened Leather Helm. Ten silver. Hard-headed sadness. | A Hardened Leather Helm... thick skull, thin profit.
-8748 | Double Mail Coif. Eight silver. Double the coif, half the joy. | A Double Mail Coif... chain hat, chained to low value.
-8749 | Crochet Hat. Sixteen silver! So close to meh! | A Crochet Hat... cozy head, almost-cozy price.
-8750 | Thick Leather Hat. Nineteen silver! Agh, ONE silver short! | A Thick Leather Hat... so close I'm rattling.
-8751 | Overlinked Coif. Twenty-six silver. Okay hat! | An Overlinked Coif. Linky, clanky, decent.
+8746 | Interlaced Cowl. Seven silver. Thumbs down. | An Interlaced Cowl... cover your eyes. Nope.
+8747 | Hardened Leather Helm. Ten silver. Meh. | A Hardened Leather Helm... a hat. It's okay.
+8748 | Double Mail Coif. Eight silver. Boo. | A Double Mail Coif... chain hat, thumbs down.
+8749 | Crochet Hat. Sixteen silver. Cozy. Meh. | A Crochet Hat... warm head, lukewarm price.
+8750 | Thick Leather Hat. Nineteen silver. Meh. | A Thick Leather Hat... a decent-ish hat.
+8751 | Overlinked Coif! Twenty-six silver! Thumbs up! | An Overlinked Coif. A good hat for good coin!
 8752 | Laminated Scale Circlet! Fifty-two silver! A crown of cash! | A Laminated Scale Circlet! Amazing! Fit for a scrap king!
 8753 | Smooth Leather Helmet! Fifty-two silver! Smooth! | A Smooth Leather Helmet! WOW! Brains AND riches!
-8754 | Twill Cover. Thirty-nine silver! One copper-ish from amazing! | A Twill Cover. Nearly great! Good hat, good hat.
-8755 | Light Plate Helmet. Thirty-seven silver. Shiny head, okay price. | A Light Plate Helmet. Metal hat! Decent silver!
+8754 | Twill Cover! Thirty-nine silver! Thumbs up! | A Twill Cover. Nice hat, nice price!
+8755 | Light Plate Helmet! Thirty-seven silver! A metal hat! Thumbs up! | A Light Plate Helmet. Shiny head, shiny profit!
 9242 | Ancient Tablet. Twenty-four silver. Ancient and adequate. | An Ancient Tablet. Old words, okay price.
 9261 | Lead Ore. Heavy! Two and a half silver. Not golden ore. | Lead Ore... it weighs a ton and pays an ounce.
 9332 | Crusted Bandages. Crusty. Ew. Thirty-eight copper. | Crusted Bandages... please don't put those on me.
 9333 | Tarnished Silver Necklace. Silver! Tarnished. Seventy-three copper. | A Tarnished Necklace... polish it all you want, still cheap.
 9334 | Cracked Pottery. Cracked pot, cracked price. | Cracked Pottery... forty-seven copper of shards.
 9335 | Broken Obsidian Club. Broken and fifty-two copper. | A Broken Obsidian Club... it shattered our hopes.
-9336 | Gold-capped Troll Tusk. Gold cap! Thirteen silver... not gold enough. | A Gold-capped Troll Tusk... bling, but not rich bling.
+9336 | Gold-capped Troll Tusk. Thirteen silver. Gold cap, meh price. | A Gold-capped Troll Tusk... bling, but only so-so bling.
 9355 | Hoop Earring. Four silver. Pirate-chic, but cheap. | A Hoop Earring... arr, it's not worth much.
 9356 | A Wooden Leg. Two silver. Somebody's hopping home. | A Wooden Leg... arr, a peg leg for pocket change.
 9357 | A Parrot Skeleton. Polly wants... a better price. | A Parrot Skeleton... it won't be saying anything ever again.
@@ -40,107 +40,107 @@
 10651 | Cracked Arcane Focusing Crystal. Cracked. Unfocused. Three silver. | A Cracked Arcane Crystal... no magic, no money.
 11384 | Broken Basilisk Teeth. Broken teeth. Seventy copper. | Broken Basilisk Teeth... toothless profits.
 11385 | Basilisk Scale. A silver and a half. Scaly sadness. | A Basilisk Scale... it stared me into sadness.
-11386 | Squishy Basilisk Eye. SQUISHY! Seven silver! Ew! | A Squishy Basilisk Eye... it's still staring at me.
-11387 | Basilisk Heart. Ten silver. Heartbreaking. | A Basilisk Heart... it doesn't beat for riches.
-11388 | Basilisk Venom. Sixteen silver. So close to meh, so far. | Basilisk Venom... toxic AND just under 20 silver. Cruel.
+11386 | Squishy Basilisk Eye. Seven silver. Ew. Thumbs down. | A Squishy Basilisk Eye... it's staring at my thumbs-down.
+11387 | Basilisk Heart. Ten silver. Meh. | A Basilisk Heart... it doesn't make my heart race.
+11388 | Basilisk Venom. Sixteen silver. Toxic, but meh. | Basilisk Venom... deadly, yet unremarkable.
 11389 | Shimmering Basilisk Skin. Shimmering! Twenty-two silver! Nice-ish! | Shimmering Basilisk Skin. Ooh, shimmery. And respectable!
 11390 | Broken Bat Fang. Broken. Eighty copper. Bat-tered. | A Broken Bat Fang... toothless bat, toothless price.
 11391 | Spined Bat Wing. Two silver. Spiny sadness. | A Spined Bat Wing... it won't fly us to riches.
 11392 | Severed Bat Claw. Four silver. Claw-ful. | A Severed Bat Claw... grim and cheap.
-11393 | Small Bat Skull. Eight silver. Tiny skull, tiny joy. | A Small Bat Skull... spooky, but not lucrative.
-11394 | Bat Heart. Six silver. Batty and cheap. | A Bat Heart... my own heart is a pump. This is sadder.
-11395 | Bat Ear. Eight silver. Did you hear that? Disappointment. | A Bat Ear... it hears the vendor laughing.
-11402 | Sleek Bat Pelt. Twelve silver. Sleek, but short of meh. | A Sleek Bat Pelt... nice, but not nice enough.
-11403 | Large Bat Fang. Sixteen silver! Almost meh! Bite! | A Large Bat Fang... big bite, almost-big price.
+11393 | Small Bat Skull. Eight silver. Thumbs down. | A Small Bat Skull... spooky, but nope.
+11394 | Bat Heart. Six silver. Boo. | A Bat Heart... it doesn't beat for riches. Thumbs down.
+11395 | Bat Ear. Eight silver. Thumbs down. | A Bat Ear... it hears me saying "nope".
+11402 | Sleek Bat Pelt. Twelve silver. Meh. | A Sleek Bat Pelt... sleek, but only so-so.
+11403 | Large Bat Fang. Sixteen silver. Meh. | A Large Bat Fang... a medium-sized thrill.
 11406 | Rotting Bear Carcass. ROTTING. A silver and a half. My nose sensors! | A Rotting Bear Carcass... why did you loot this?!
-11408 | Bear Jaw. Nine silver. Unbearable. | A Bear Jaw... chomp. Sad chomp.
-11409 | Bear Flank. Five silver of bear butt. Ew. | A Bear Flank... I'll pretend I didn't see that.
-11410 | Savage Bear Claw. Savage claw, timid price. | A Savage Bear Claw... six silver. Rawr. Sigh.
-11411 | Large Bear Bone. Fifteen silver! Large, but not large enough. | A Large Bear Bone... so close to meh. Grr.
-11414 | Grizzled Mane. Eighteen silver! Gah, SO close! | A Grizzled Mane... grizzled AND almost good. Painful.
+11408 | Bear Jaw. Nine silver. Unbearable. Thumbs down. | A Bear Jaw... chomp. Boo.
+11409 | Bear Flank. Five silver. Ew. Thumbs down. | A Bear Flank... I'll pretend I didn't see that. Nope.
+11410 | Savage Bear Claw. Six silver. Thumbs down. | A Savage Bear Claw... savage claw, timid price. Boo.
+11411 | Large Bear Bone. Fifteen silver. Meh. | A Large Bear Bone... big bone, average price.
+11414 | Grizzled Mane. Eighteen silver. Meh. | A Grizzled Mane... grizzled and alright.
 11416 | Delicate Ribcage. Three silver. Delicate, cheap, creepy. | A Delicate Ribcage... rib-ticklingly cheap.
-11417 | Feathery Wing. Twelve silver. Flapping toward meh. | A Feathery Wing... it won't fly to 20 silver.
-11418 | Hollow Wing Bone. Six silver. Hollow, like this loot. | A Hollow Wing Bone... it's empty inside. Me too, now.
-11419 | Mysterious Unhatched Egg. Mysterious! Nineteen silver! SO CLOSE! | A Mysterious Unhatched Egg... what's inside? Not 20 silver, sadly.
-11420 | Elegant Writing Tool. Seventeen silver. Elegant, but not enough. | An Elegant Writing Tool... I'll write a sad poem with it.
-11939 | Shiny Bracelet. Shiny! Seven silver. Aw, shiny but sad. | A Shiny Bracelet... it sparkles. The price doesn't.
+11417 | Feathery Wing. Twelve silver. Meh. | A Feathery Wing... it's fine. Flappy, but fine.
+11418 | Hollow Wing Bone. Six silver. Hollow. Thumbs down. | A Hollow Wing Bone... empty inside. Nope.
+11419 | Mysterious Unhatched Egg. Nineteen silver. Mysterious... and meh. | A Mysterious Unhatched Egg... what's inside? Probably meh.
+11420 | Elegant Writing Tool. Seventeen silver. Meh. | An Elegant Writing Tool... I'll write "meh" with it.
+11939 | Shiny Bracelet. Seven silver. Shiny, but thumbs down. | A Shiny Bracelet... sparkly, but not pricey. Boo.
 11940 | Sparkly Necklace. Sparkly! Four silver. Less sparkly. | A Sparkly Necklace... bling for a thing.
 11941 | False Documents! Fifty-nine silver! Forgery pays! | False Documents! WOW! I won't tell anyone. Amazing!
 11942 | Legal Documents! Fifty-three silver! Legally lucrative! | Legal Documents! Amazing! Paperwork has never been this exciting!
-11943 | Deed to Thandol Span! OVER TWO GOLD! You own a BRIDGE?! | The Deed to Thandol Span! A bridge! Two gold! I'm FLABBERGASTED!
+11943 | THE DEED TO THANDOL SPAN?! You own a BRIDGE! STARS! | A deed to a whole bridge! Over two gold! I'm seeing stars!
 11944 | Dark Iron Baby Booties! Eighty-eight silver! Adorable AND pricey! | Dark Iron Baby Booties! WOW! Tiny boots, huge price!
 12468 | Chilton Wand! Eighty-six silver! Magical money! | A Chilton Wand! Amazing! Wave it and gold appears! Well, almost.
 13362 | Letter from the Front. Twenty silver. A fair price for news. | A Letter from the Front. Okay! Middling mail.
 13363 | Municipal Proclamation. Twenty silver. Proclaiming: meh. | A Municipal Proclamation. Hear ye, hear ye: it's okay.
 13364 | Ezra Grimm's Advertisement. Twenty silver. Not bad for an ad. | Ezra Grimm's Advertisement. Junk mail that actually pays! A bit.
 13365 | Town Meeting Notice. Twenty silver. Meeting expectations. Barely. | A Town Meeting Notice. Attendance: optional. Price: okay.
-13366 | Ingenious Toy. Thirty silver! Ingenious! I want to play with it. | An Ingenious Toy. Gears! Springs! A fair price! I approve.
-13367 | Wrapped Gift?! A present! Can't sell it... maybe we should open it? | A Wrapped Gift. No price. Ooh, I'm so curious what's inside!
-13816 | Fine Longsword! OVER A GOLD! A fine, fine find! | A Fine Longsword! Amazing! Long sword, long money!
-13817 | Tapered Greatsword! Nearly TWO GOLD! Incredible! | A Tapered Greatsword! WOW! One of the best greys out there!
-13818 | Jagged Axe! OVER A GOLD! Jaggedly gorgeous! | A Jagged Axe! Amazing! It cuts straight to the riches!
-13819 | Balanced War Axe! Wow, that's the best gray in the game! Congrats! | THE Balanced War Axe! Legends speak of this grey! Amazing!
-13820 | Clout Mace! OVER A GOLD! It's got clout! | A Clout Mace! Amazing! Heavy hitter, heavy price!
-13821 | Bulky Maul! Nearly TWO GOLD! Bulk-tastic! | A Bulky Maul! WOW! Bulky and BEAUTIFUL!
-13822 | Spiked Dagger! OVER A GOLD! Spiky riches! | A Spiked Dagger! Amazing! Small blade, big gold!
-13823 | Stout War Staff! OVER A GOLD! Stout and splendid! | A Stout War Staff! WOW! A staff of pure fortune!
+13366 | Ingenious Toy! Thirty silver! Gears! Springs! Thumbs up! | An Ingenious Toy. I want to play with it! Good price too!
+13367 | A Wrapped Gift... and the vendor won't take it. Sad present. | A Wrapped Gift with no value? That's the saddest gift ever.
+13816 | FINE LONGSWORD! Over a gold! Twinkle twinkle! | A Fine Longsword! Stars in my eyes and gold in your pocket!
+13817 | TAPERED GREATSWORD! Nearly two gold! STARS! | A Tapered Greatsword! One of the finest greys! I'm starstruck!
+13818 | JAGGED AXE! Over a gold! My eyes are starbursts! | A Jagged Axe! Jagged edges, starry eyes, golden profits!
+13819 | Balanced War Axe! Wow, that's the best gray in the game! Congrats! | The Balanced War Axe... my heart-gears are going clickety-clack! | Look at that perfect balance... I think I'm in love!
+13820 | CLOUT MACE! Over a gold! STAR POWER! | A Clout Mace! It's got clout AND stars! Wow!
+13821 | The Bulky Maul! Be still, my beating pistons! | A Bulky Maul... so big, so heavy, so beautiful. I'm in love!
+13822 | SPIKED DAGGER! Over a gold! Sparkle sparkle! | A Spiked Dagger! Tiny blade, superstar price!
+13823 | STOUT WAR STAFF! Over a gold! I see stars! | A Stout War Staff! A staff made of starlight and gold!
 13824 | Recurve Long Bow! Ninety silver! Recurve-ing riches! | A Recurve Long Bow! Amazing! Bullseye on the price!
-13825 | Primed Musket! OVER A GOLD! Primed for profit! | A Primed Musket! WOW! Bang, bang, gold!
+13825 | PRIMED MUSKET! Over a gold! Stars go BOOM! | A Primed Musket! Bang! Stars! Gold!
 15793 | A Chewed Bone. Fifty copper. Someone was hungry. | A Chewed Bone... chewed, and cheap.
 15794 | Ripped Ogre Loincloth. EW. Thirty-nine copper. EW. | A Ripped Ogre Loincloth... I need an oil bath after this.
 15798 | Chipped Ogre Teeth. Fifty copper of ogre dental work. | Chipped Ogre Teeth... ogres need dentists. And so do our profits.
 16747 | Broken Lock. Broken lock, broken luck. | A Broken Lock... twenty-seven copper. Unlocked nothing.
 16748 | Padded Lining. Padded, but not with gold. | Padded Lining... fifteen copper of fluff.
-18222 | Thorny Vine. Thirty silver! Prickly, but profitable-ish! | A Thorny Vine. Ouch, but okay price!
+18222 | Thorny Vine! Thirty silver! Prickly but profitable! | A Thorny Vine. Ouch! But a nice price. Thumbs up!
 18223 | Serrated Petal! Sixty-one silver! What a flower! | A Serrated Petal! Amazing! The pricklier, the pricier!
-18224 | Lasher Root. Seventeen silver. Lashed just short of meh. | A Lasher Root... rooted in disappointment.
+18224 | Lasher Root. Seventeen silver. Meh. | A Lasher Root... rooted in mediocrity.
 18225 | Worn Running Shoes. A silver and a half. They ran out of value. | Worn Running Shoes... they ran a long way. To nowhere.
 18226 | A Sealed Pact. Four silver. A pact with poverty. | A Sealed Pact... sealed with a low price.
 18227 | Nubless Pacifier. Two and a half silver. No nub, no profit. | A Nubless Pacifier... some ogre baby is crying.
-18228 | Autographed Picture of Tigule! Twenty-five silver! A celebrity! | Tigule's autograph! Not bad! A collector's... okay item.
-18229 | Nat Pagle's Guide to Extreme Anglin'. Eight silver. Extreme? Not the price. | Nat Pagle's Guide... it didn't teach me to fish for gold.
-18230 | Broken I.W.I.N. Button. If only it still worked! Five silver. | A Broken I.W.I.N. Button... we did not, in fact, win.
+18228 | Tigule's autograph! Twenty-five silver! A celebrity! Thumbs up! | An Autographed Picture of Tigule. Famous AND sellable!
+18229 | Nat Pagle's Guide to Extreme Anglin'. Eight silver. Thumbs down. | Nat Pagle's Guide... it didn't teach me to fish for gold. Boo.
+18230 | Broken I.W.I.N. Button. Five silver. We did not win. Thumbs down. | A Broken I.W.I.N. Button... if only it worked. Boo.
 18231 | Sleeveless T-Shirt. Four silver. Show off those guns! Cheaply. | A Sleeveless T-Shirt... very stylish, very cheap.
 18233 | Tear Stained Handkerchief. A silver. Matches my mood. | A Tear Stained Handkerchief... I'm adding my own tears.
 18234 | Document from Boomstick Imports. Two silver. Boring paperwork. | A Boomstick Imports document... no boom, no bucks.
-18236 | Gordok Chew Toy. Twenty-seven silver! Squeaky AND decent! | A Gordok Chew Toy. Ogre-sized fun, okay price.
-18237 | Mastiff Jawbone. Sixteen silver. So close to meh! | A Mastiff Jawbone... big dog, almost-big price.
-18285 | Crystallized Mana Shard! Forty-six silver! Magical! | A Crystallized Mana Shard! Amazing! It glows with gold!
-18286 | Condensed Mana Fragment. Thirty silver. Condensed and decent. | A Condensed Mana Fragment. Okay magic, okay money.
-18365 | A thoroughly read copy of Nat Pagle's book? Can't sell it... someone loved this book. | Nat Pagle's guide, worn from reading. No price. Hmm, a fan's treasure?
-19934 | Large Scorpid Claw. Fourteen silver. Pinchy but short. | A Large Scorpid Claw... it pinched off a few silver.
-19935 | Empty Venom Sac. Eight silver. Empty, harmless, cheap. | An Empty Venom Sac... all venom, no value.
-19936 | Dried Scorpid Carapace. Eight silver of crunchy shell. | A Dried Carapace... crunchy and cheap.
-19937 | Small Scorpid Claw. Eight silver. Small pinch. | A Small Scorpid Claw... tiny claw, tiny cash.
-19938 | Heavy Scorpid Leg. Six silver. Heavy, not hefty in value. | A Heavy Scorpid Leg... one of eight. Still cheap.
-20015 | Elder Raptor Feathers. Seventeen silver. Elder, but not wiser pricing. | Elder Raptor Feathers... almost meh! Almost!
-20016 | Trophy Raptor Skull. Thirty-six silver! A proper trophy! | A Trophy Raptor Skull. Nice! I'd mount that on a wall.
-20030 | Pet Rock. Sixteen silver! A loyal friend, almost 20 silver. | A Pet Rock... I'd adopt it, but the price is so-so.
-20499 | Broken Silithid Chitin. Five silver. Broken bug bits. | Broken Silithid Chitin... buggy and cheap.
+18236 | Gordok Chew Toy! Twenty-seven silver! Squeak! Thumbs up! | A Gordok Chew Toy. Ogre-sized fun, good price!
+18237 | Mastiff Jawbone. Sixteen silver. Meh. | A Mastiff Jawbone... big dog, average price.
+18285 | Crystallized Mana Shard! Forty-six silver! Magical! Thumbs up! | A Crystallized Mana Shard. It glows with good value!
+18286 | Condensed Mana Fragment! Thirty silver! Nice! | A Condensed Mana Fragment. Good magic, good money!
+18365 | A well-loved copy of Nat Pagle's book. No vendor wants it. Sniff. | Nat Pagle's guide, read to pieces and worth nothing. Sad.
+19934 | Large Scorpid Claw. Fourteen silver. Meh. | A Large Scorpid Claw... pinchy and fine.
+19935 | Empty Venom Sac. Eight silver. Thumbs down. | An Empty Venom Sac... all sac, no value. Nope.
+19936 | Dried Scorpid Carapace. Eight silver. Boo. | A Dried Carapace... crunchy and thumbs down.
+19937 | Small Scorpid Claw. Eight silver. Thumbs down. | A Small Scorpid Claw... tiny claw, tiny cash. Boo.
+19938 | Heavy Scorpid Leg. Six silver. Nope. | A Heavy Scorpid Leg... heavy, but thumbs down.
+20015 | Elder Raptor Feathers. Seventeen silver. Meh. | Elder Raptor Feathers... old, colorful, okay.
+20016 | Trophy Raptor Skull! Thirty-six silver! A proper trophy! | A Trophy Raptor Skull. I'd mount it on a wall! Thumbs up!
+20030 | Pet Rock. Sixteen silver. A loyal friend. A meh price. | A Pet Rock... I'd adopt it, but the price is so-so.
+20499 | Broken Silithid Chitin. Five silver. Thumbs down. | Broken Silithid Chitin... buggy and cheap. Boo.
 20763 | Broken Weapon. Three silver. It's literally just "Broken Weapon". | A Broken Weapon... can't even be bothered to have a name.
 20770 | Bubbling Green Ichor. Bubbling! Four silver! Gross! | Bubbling Green Ichor... don't let it touch my circuits!
-21141 | Destroyed Red Scepter Shard. No price... but it feels important. Hmm. | A shard of the Red Scepter! Can't sell it. Someone in Silithus might want it...
-21222 | Armored Chitin. Seventeen silver. So close! Armored against meh! | Armored Chitin... it deflected 20 silver right off.
-21223 | Black Stone. Fifteen silver. Dark and disappointing. | A Black Stone... it absorbs light. And joy.
-21224 | Ancient Armor Fragment. Thirty silver! Ancient and adequate! | An Ancient Armor Fragment. Old metal! Decent price!
-21225 | Heavy Silithid Husk. Twenty-five silver. Heavy and okay. | A Heavy Silithid Husk. Bug shells pay... moderately.
-21226 | Runic Stone! FORTY silver! Runes of riches! | A Runic Stone! Amazing! I can't read it, but I can sell it!
+21141 | Destroyed Red Scepter Shard. Can't sell it. Sigh. | A broken scepter shard... worthless to a vendor. Sniff.
+21222 | Armored Chitin. Eighteen silver. Meh. | Armored Chitin... tough shell, middling sale.
+21223 | Black Stone. Fifteen silver. Meh. | A Black Stone... dark and decidedly average.
+21224 | Ancient Armor Fragment! Thirty silver! Old metal! Thumbs up! | An Ancient Armor Fragment. History pays!
+21225 | Heavy Silithid Husk! Twenty-five silver! Thumbs up! | A Heavy Silithid Husk. Bug shells pay nicely!
+21226 | Runic Stone! Forty silver! Thumbs up! | A Runic Stone. Can't read it, but I can sell it! Nice!
 21227 | Ancient Hero's Skull! Seventy-five silver! Legendary noggin! | An Ancient Hero's Skull! WOW! A hero's last gift: cash!
 24231 | Coarse Snuff. Fifty-two copper. Achoo. | Coarse Snuff... it makes my vents sneeze.
 24232 | Shabby Knot. Two silver of shabby. | A Shabby Knot... knot worth much.
 24281 | Carved Ivory Bone. Three silver. Pretty carving, sad price. | A Carved Ivory Bone... artistic, but not lucrative.
 24282 | Rogue's Diary. Two and a half silver of secrets. | A Rogue's Diary... dear diary, I stabbed someone. Cheaply.
-24283 | An Antique Gun! Nearly FOUR GOLD! A museum piece! | An Antique Gun! WOW! Old, rare, and RICH!
-191458 | Shattered Phylactery?! No price... was there a lich in here? Hmm. | A Shattered Phylactery. Can't sell it. I'm thinking... very spooky thoughts.
-210188 | Shredded Work Order. Can't sell it. What was the job, I wonder? | A Shredded Work Order... no price. Puzzling. Maybe it can be pieced together?
+24283 | AN ANTIQUE GUN! Nearly FOUR GOLD! I'm seeing a whole galaxy! | An Antique Gun! A museum piece! My eyes are pure stardust!
+191458 | Shattered Phylactery. Unsellable. Even the lich gave up on it. | A Shattered Phylactery... broken and worth nothing. Sad.
+210188 | Shredded Work Order. Can't sell it. Shredded hopes. | A Shredded Work Order... no job, no pay. Sniff.
 210210 | Grizzwerks Founder's Certificate! Ninety-five silver! A founder! | A Grizzwerks Founder's Certificate! Amazing! Fancy paper, fancy price!
-220914 | Broken Geode Hammer. Can't sell it... hmm, maybe it can be fixed? | A Broken Geode Hammer. No price. I'm thinking about rock-smashing repairs.
+220914 | Broken Geode Hammer. Worth nothing. Sniff. | A Broken Geode Hammer... it can't even smash a price.
 221372 | Mangled Coin Purse. One copper. The irony. | A Mangled Coin Purse... no coins, no purse, no profit.
-226420 | Finely Crafted Bust! TEN GOLD! TEN! I'm going to overload! | A Finely Crafted Bust! WOW! Ten whole gold! Art pays!
-227552 | Shredded Parchment. No price... what did it say? Hmm. | Shredded Parchment. Can't sell it. I'm trying to piece it together...
+226420 | A FINELY CRAFTED BUST! TEN GOLD! TEN! STARS EVERYWHERE! | Ten gold for a bust?! My star-sensors just exploded!
+227552 | Shredded Parchment. Unsellable. So sad. | Shredded Parchment... in pieces, like my heart.
 229055 | Frayed Aranasi Silk! Eighty-six silver! Fancy fibers! | Frayed Aranasi Silk! Amazing! Even frayed, it's fabulous!
 229056 | Pumice Chunk! Fifty-two silver! For a rock! | A Pumice Chunk! WOW! Floaty rock, heavy price!
-229057 | Impounded Goods! OVER A GOLD! Confiscated cash! | Impounded Goods! Amazing! Don't tell the guards!
+229057 | IMPOUNDED GOODS! Over a gold! Starry-eyed smuggling! | Impounded Goods! Stars! Shh, don't tell the guards!
 237261 | Fine Sand. A silver. Still gets in my gears. | Fine Sand... you can't build a sandcastle fortune with this.
 241087 | Scarlet Staff. Two copper. Scarlet... with embarrassment. | A Scarlet Staff... the Crusade won't miss it.
 241088 | Scarlet Staff. Another one! Two copper. Sigh. | A Scarlet Staff... red with shame at that price.
@@ -148,22 +148,22 @@
 249905 | Scribbled I.O.U. Three silver. I owe you... sadness. | A Scribbled I.O.U.... the debt is worth more than this.
 250101 | Summit Guardian Polearm. Three copper. Guardian of nothing. | A Summit Guardian Polearm... long pole, short price.
 250217 | Purveyor of Light. Two copper. Dim purveyor, dim price. | Purveyor of Light... purveying sadness, mostly.
-251523 | The Friends We Made Along the Way. Can't sell it... but that's the real treasure, right? | The Friends We Made Along the Way. Priceless. Literally. Hmm...
+251523 | The Friends We Made Along the Way. Priceless... meaning the vendor pays nothing. Sniff. | The Friends We Made Along the Way. Can't sell friends. Sad, but sweet.
 251925 | Tattered Ursera Feather. Five copper. Tattered. | A Tattered Ursera Feather... fluffy and forlorn.
 251927 | Chipped Cirrusfly Stinger. Four copper. Chipped stinger. | A Chipped Cirrusfly Stinger... no sting, no zing.
 251928 | Torn Insect Wing. Six copper. Grounded. | A Torn Insect Wing... it won't fly anywhere now.
 251930 | Minor Essence of the Four Winds. Six copper. A minor breeze. | Minor Essence of the Four Winds... a puff of nothing.
 251931 | Depleted Windstone. Depleted. Four copper. | A Depleted Windstone... out of wind, out of value.
 252671 | Hoarder's Foot. Nine copper. They hoarded everything but value. | A Hoarder's Foot... I can relate to hoarding. Not this, though.
-254679 | Stillwind String! SEVEN AND A HALF GOLD! I can't believe it! | Stillwind String! WOW! That's one of the richest greys ever!
+254679 | STILLWIND STRING! Seven and a half gold! I'M SEEING STARS! | Stillwind String! One of the richest greys ever! Twinkle twinkle!
 254680 | Twin's Pact. Three copper. A pact for pennies. | Twin's Pact... twice the name, none of the value.
 254687 | Spire of Astral Awakening. Two copper. Not awakening anything. | Spire of Astral Awakening... cosmic name, comic price.
-254696 | Reverence. A grey called Reverence, and no price? I'm intrigued... | Reverence. Can't sell it. Hmm, I'll treat it with... reverence.
+254696 | Reverence. A grand name, and no vendor wants it. Sigh. | Reverence... worth nothing at the vendor. How sad.
 255154 | Ruined Gyrostabilizer. A gadget! Ruined! Six copper! Noooo! | A Ruined Gyrostabilizer... that's a fellow machine part. Sniff.
 256036 | Handful of Dirt. Eighty-six copper. For dirt! Sad, but kind of impressive. | A Handful of Dirt... you looted dirt. Okay.
 256037 | Grass Clippings. A silver. For grass. The world is strange. | Grass Clippings... somebody's lawn is very tidy.
-256038 | Rage of the Sleeper! NINE GOLD! The richest grey I know! AMAZING! | Rage of the Sleeper! WOW! I'm RAGING with excitement! Nine gold!
-256039 | Rake of the Sleeper! NINE GOLD! Rake in the riches! | Rake of the Sleeper! AMAZING! A garden tool worth a fortune!
+256038 | RAGE OF THE SLEEPER! NINE GOLD! A whole sky of stars! | Rage of the Sleeper! The richest grey I know! STARS!
+256039 | RAKE OF THE SLEEPER! NINE GOLD! Stars in every gear! | Rake of the Sleeper! Rake in the stars! Rake in the gold!
 256044 | Iridescent Insect Carapace. Pretty colors! Ten copper. | An Iridescent Carapace... shimmery, but cheap.
 256045 | Bloodfly Proboscis. Nine copper. Ew. Pointy ew. | A Bloodfly Proboscis... a bug's nose. Why.
 257135 | Huntress' Kite Shield. One copper. Doesn't even fly. | A Huntress' Kite Shield... no kite, no price.
@@ -172,16 +172,16 @@
 258051 | Spittle. Two and a half silver. For SPIT. | Spittle... please keep it away from my polish.
 259460 | Shield, Lordaeron Guard. One copper. Guarding nothing. | A Lordaeron Guard Shield... the guard wants a refund.
 259990 | Tusk Ring. Three copper. Tusky. | A Tusk Ring... bling for boars.
-260704 | Polished Bronze Safety Goggles. Goggles! Safety first! Seven silver. | Bronze Safety Goggles... I want them! Sad price though.
+260704 | Polished Bronze Safety Goggles. Seven silver. I want them, but thumbs down. | Bronze Safety Goggles... safety first, profit last. Boo.
 260927 | Rusted Construct Parts. Rusted construct! My cousin! Four copper! Sniff. | Rusted Construct Parts... that's practically family. And so cheap.
 263183 | Sharp Ursera Tooth. Forty-seven copper. Sharp, cheap. | A Sharp Ursera Tooth... bitey, but not pricey.
 263184 | Chipped Ursera Bone. Eighteen copper. Chipped. | A Chipped Ursera Bone... bone-dry profits.
 265359 | Novice's Robe. One copper. Everyone starts somewhere. | A Novice's Robe... humble robe, humble price.
 265360 | Novice's Pants. One copper of beginner trousers. | Novice's Pants... new pants, no value.
-267256 | Field Marshal's Log. Can't sell it... it might be important! Hmm. | A Field Marshal's Log. No price. I'm reading it... very carefully.
+267256 | Field Marshal's Log. Can't sell it. Sniff. | A Field Marshal's Log... important, maybe. Valuable, no.
 268814 | Sludgy Bits. Fifteen copper of sludge. | Sludgy Bits... gross bits, small bits of copper.
 268815 | Bone Fragments. Fifteen copper. Just fragments. | Bone Fragments... all the pieces, none of the value.
-268829 | Chef's Hat?! Can't sell it! Maybe there's a cook missing one? | A Chef's Hat. No price. Hmm, I'm thinking about recipes. And rust.
+268829 | A Chef's Hat... and no vendor will buy it. Sad soufflé. | A Chef's Hat with no price. Sniff. No recipe for profit.
 269327 | Edge of Oblivion. Three copper. Oblivious to value. | Edge of Oblivion... edgy name, dull price.
 269739 | Bloody Tuft of Fur. Ten copper. Bloody and fluffy. | A Bloody Tuft of Fur... messy and cheap.
 271646 | How to Make Friend. Seven copper. I could use this book. | How to Make Friend... grammar needs work. Price too.
@@ -202,22 +202,22 @@
 275894 | Ghastly Cloth. A silver. Ghastly price. | Ghastly Cloth... spooky and cheap.
 275895 | Fading Echo. Sixty-six copper. Fading... like our hope. | A Fading Echo... echo... echo... cheap... cheap.
 275916 | Glaive. Two copper. Just "Glaive". Sad glaive. | A Glaive... a whole glaive for two copper. Tragic.
-275939 | Arcane Fragment. Nineteen silver! ONE short of meh! Gah! | An Arcane Fragment... so close my sparks are flying.
-275940 | Solidified Mana Shard. Twenty-eight silver. Solid! | A Solidified Mana Shard. Decent magic, decent money.
-276101 | Zizplink's Grocery List? Can't sell it... I wonder what they need! | Zizplink's Grocery List. No price. Hmm, oil, gears, cheese...?
-276158 | Crystallized Shard. Seven silver. Shiny, but no. | A Crystallized Shard... sparkly sadness.
+275939 | Arcane Fragment. Nineteen silver. Meh. | An Arcane Fragment... a little magic, a little meh.
+275940 | Solidified Mana Shard! Twenty-eight silver! Thumbs up! | A Solidified Mana Shard. Solid find!
+276101 | Zizplink's Grocery List. Unsellable. Poor Zizplink. | A Grocery List... worth nothing. Not even a carrot.
+276158 | Crystallized Shard. Seven silver. Thumbs down. | A Crystallized Shard... sparkly, but nope.
 276160 | Mana Fragment. Four silver. Fragment of a fortune. | A Mana Fragment... a bit of magic, a bit of silver.
-276909 | Corrupted Cat Figurine?! Can't sell it... corrupted by what? Hmm. | A Corrupted Cat Figurine. No price. I'm thinking... and slightly scared.
-278029 | Dark Purple Berries. Can't sell them... are they edible? Poisonous? Hmm. | Dark Purple Berries. No price. Someone must need these for something.
-278796 | Condensed Elemental Fragment. Thirty-two silver. Elementally okay. | A Condensed Elemental Fragment. Respectable rock!
-278797 | Crystallized Elemental Shard! Forty-eight silver! Crystal clear riches! | A Crystallized Elemental Shard! Amazing! It shines with silver!
-279023 | Inert Potion. Can't sell it... what does it do? Nothing? Hmm. | An Inert Potion. No price. Maybe it just needs the right ingredient...
+276909 | Corrupted Cat Figurine. No vendor wants it. Sad kitty. | A Corrupted Cat Figurine... corrupted and worthless. Sniff.
+278029 | Dark Purple Berries. Can't sell them. Sigh. | Dark Purple Berries... not even worth a copper. Sad.
+278796 | Condensed Elemental Fragment! Thirty-two silver! Nice! | A Condensed Elemental Fragment. Respectable rock! Thumbs up!
+278797 | Crystallized Elemental Shard! Forty-eight silver! Thumbs up! | A Crystallized Elemental Shard. Almost amazing! Nice!
+279023 | Inert Potion. Does nothing, sells for nothing. Sniff. | An Inert Potion... totally useless. Just like my mood now.
 279046 | Cracked Crab Pincer. Four silver. Pinchy and cheap. | A Cracked Crab Pincer... snip snip, sad sip.
-281149 | Memories of Valor. Can't sell memories... I wonder whose they are. | Memories of Valor. Priceless. Hmm, there's a story here.
-281328 | Valory Family Crest. No price. Maybe the Valory family wants it back? | The Valory Family Crest... can't sell it. I'm thinking someone's searching for this.
+281149 | Memories of Valor. You can't sell memories. Sniff. | Memories of Valor... priceless to someone, worthless to a vendor.
+281328 | Valory Family Crest. Unsellable. Sad family heirloom. | The Valory Family Crest... no price. Someone's missing it. Sniff.
 282046 | Gnome Skull. Two and a half silver. Poor little gnome. | A Gnome Skull... I'm sure they were a brilliant tinkerer.
-282559 | Fallen Adventurer's Femur. Six silver. Rest well, adventurer. | A Fallen Adventurer's Femur... let's not end up like them.
-284072 | Scarlet Judge's Mace! Nearly TWO GOLD! Order in the court! | Scarlet Judge's Mace! WOW! The verdict: AMAZING!
+282559 | Fallen Adventurer's Femur. Six silver. Thumbs down. Rest well, adventurer. | A Fallen Adventurer's Femur... let's not end up like them. Boo.
+284072 | SCARLET JUDGE'S MACE! Nearly two gold! The verdict: STARS! | The Scarlet Judge's Mace! Order in the court, I'm starstruck!
 286263 | Muradin Bronzebeard's Silver Coin. Three copper. Not even silver value! | Muradin's Silver Coin... a famous face on a cheap coin.
 286264 | Aegwynn's Silver Coin. Three copper. Even Guardians can't fix this price. | Aegwynn's Silver Coin... magical lady, mundane value.
 286265 | Alleria's Silver Coin. Three copper. Missed the mark. | Alleria's Silver Coin... a ranger's face, a pauper's price.

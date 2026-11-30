@@ -1,7 +1,7 @@
 """Build ScrapTracker/Lines.lua (and a review page) from data/lines/*.txt.
 
-Each non-comment line in data/lines/*.txt is:  itemID | line 1 | line 2
-The script checks that every lootable junk item has exactly two lines, then writes:
+Each non-comment line in data/lines/*.txt is:  itemID | line 1 | line 2 [| line 3 ...]
+The script checks that every lootable junk item has at least two lines, then writes:
   - ScrapTracker/Lines.lua      (loaded by the addon)
   - data/scrappie-lines.md      (all lines grouped by emotion, for review)
 Run from the repo root:
@@ -24,18 +24,30 @@ NOT_LOOTABLE = re.compile(
     r"|Aura Proc Damage|^Hidden |Trash Weapon"
 )
 
-# Must match the tiers in ScrapTracker/Scrappie.lua.
-MEH_FROM, AMAZED_FROM = 2000, 4000
-EMOTIONS = ["amazed", "meh", "sad", "thinking"]
+MIN_LINES = 2
+
+# Must match PRICE_TIERS and INLOVE_ITEMS in ScrapTracker/Scrappie.lua.
+PRICE_TIERS = [
+    (10000, "superamazed"),  # 1 gold and up
+    (5000, "amazed"),        # 50 silver to 1 gold
+    (2500, "thumbsup"),      # 25 to 50 silver
+    (1000, "meh"),           # 10 to 25 silver
+    (500, "thumbsdown"),     # 5 to 10 silver
+]
+INLOVE_ITEMS = {13819, 13821}  # Balanced War Axe, Bulky Maul
+EMOTIONS = ["inlove", "superamazed", "amazed", "thumbsup", "meh", "thumbsdown", "sad"]
+LABELS = {
+    "inlove": "In love", "superamazed": "Super amazed", "amazed": "Amazed",
+    "thumbsup": "Thumbs up", "meh": "Meh", "thumbsdown": "Thumbs down", "sad": "Sad",
+}
 
 
-def emotion(price):
-    if not price:
-        return "thinking"
-    if price >= AMAZED_FROM:
-        return "amazed"
-    if price >= MEH_FROM:
-        return "meh"
+def emotion(item_id, price):
+    if item_id in INLOVE_ITEMS:
+        return "inlove"
+    for threshold, face in PRICE_TIERS:
+        if price and price >= threshold:
+            return face
     return "sad"
 
 
@@ -53,18 +65,18 @@ def main():
                 continue
             parts = [p.strip() for p in raw.split("|")]
             where = f"{path.name}:{no}"
-            if len(parts) != 3 or not parts[0].isdigit():
-                errors.append(f"{where}: expected 'itemID | line 1 | line 2'")
+            if len(parts) < 1 + MIN_LINES or not parts[0].isdigit():
+                errors.append(f"{where}: expected 'itemID | line 1 | line 2 [| more lines]'")
                 continue
             item_id = int(parts[0])
             if item_id not in items:
                 errors.append(f"{where}: item {item_id} is not a lootable junk item")
             elif item_id in lines:
                 errors.append(f"{where}: item {item_id} appears twice")
-            elif not parts[1] or not parts[2]:
+            elif not all(parts[1:]):
                 errors.append(f"{where}: empty line for item {item_id}")
             else:
-                lines[item_id] = (parts[1], parts[2])
+                lines[item_id] = parts[1:]
     for item_id, (name, _) in items.items():
         if item_id not in lines:
             errors.append(f"missing lines for {item_id} ({name})")
@@ -79,8 +91,8 @@ def main():
         "ns.ScrappieLines = {",
     ]
     for item_id in sorted(lines):
-        a, b = lines[item_id]
-        out.append(f"    [{item_id}] = {{ {lua_string(a)}, {lua_string(b)} }}, -- {items[item_id][0]}")
+        quoted = ", ".join(lua_string(line) for line in lines[item_id])
+        out.append(f"    [{item_id}] = {{ {quoted} }}, -- {items[item_id][0]}")
     out.append("}")
     LUA_OUT.write_text("\n".join(out) + "\n", encoding="utf-8")
 
@@ -88,15 +100,15 @@ def main():
         "# Scrappie's lines",
         "",
         "Generated from `data/lines/*.txt` by `tools/build_lines.py`. Edit the .txt files, not this page.",
-        "Tiers: sad = sellable under 20s, meh = 20s to under 40s, amazed = 40s and up, thinking = can't be sold.",
+        "Faces: sad = can't be sold or under 5s, thumbs down = 5-10s, meh = 10-25s, thumbs up = 25-50s,",
+        "amazed = 50s-1g, super amazed = 1g and up, in love = Balanced War Axe and Bulky Maul.",
         "",
     ]
     for emo in EMOTIONS:
-        group = sorted((i for i in lines if emotion(items[i][1]) == emo), key=lambda i: items[i][0].lower())
-        md += [f"## {emo.capitalize()} ({len(group)} items)", "", "| ID | Item | Line 1 | Line 2 |", "|---:|---|---|---|"]
+        group = sorted((i for i in lines if emotion(i, items[i][1]) == emo), key=lambda i: items[i][0].lower())
+        md += [f"## {LABELS[emo]} ({len(group)} items)", "", "| ID | Item | Lines |", "|---:|---|---|"]
         for i in group:
-            a, b = lines[i]
-            md.append(f"| {i} | {items[i][0]} | {a} | {b} |")
+            md.append(f"| {i} | {items[i][0]} | {'<br>'.join(lines[i])} |")
         md.append("")
     MD_OUT.write_text("\n".join(md), encoding="utf-8")
     print(f"Wrote lines for {len(lines)} items to {LUA_OUT.relative_to(ROOT)} and {MD_OUT.relative_to(ROOT)}")

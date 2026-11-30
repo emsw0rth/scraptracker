@@ -8,14 +8,31 @@ local TEXTURES = {
     idle = MEDIA .. "idle",
     blink = MEDIA .. "idle-blink",
     sad = MEDIA .. "sad",
+    thumbsdown = MEDIA .. "thumbsdown",
     meh = MEDIA .. "meh",
+    thumbsup = MEDIA .. "thumbsup",
     amazed = MEDIA .. "amazed",
+    superamazed = MEDIA .. "super-amazed",
+    inlove = MEDIA .. "inlove",
     thinking = MEDIA .. "thinking",
 }
 
--- Price tiers in copper (per item, not per stack).
-local MEH_FROM = 2000    -- 20 silver
-local AMAZED_FROM = 4000 -- 40 silver
+-- Price tiers in copper (per item, not per stack). Each face starts at its
+-- threshold; anything below THUMBSDOWN_FROM (or unsellable) is sad.
+-- Keep these in sync with tools/build_lines.py.
+local PRICE_TIERS = {
+    { from = 10000, face = "superamazed" }, -- 1 gold and up
+    { from = 5000,  face = "amazed" },      -- 50 silver to 1 gold
+    { from = 2500,  face = "thumbsup" },    -- 25 to 50 silver
+    { from = 1000,  face = "meh" },         -- 10 to 25 silver
+    { from = 500,   face = "thumbsdown" },  -- 5 to 10 silver
+}
+
+-- Items Scrappie is simply in love with, whatever they sell for.
+local INLOVE_ITEMS = {
+    [13819] = true, -- Balanced War Axe
+    [13821] = true, -- Bulky Maul
+}
 
 local EMOTION_SECONDS = 3     -- how long a face is shown before going back to idle
 local BLINK_MIN, BLINK_MAX = 2.5, 6 -- seconds between blinks while idle (random)
@@ -34,17 +51,33 @@ local GENERIC_LINES = {
         "%item%... only %price%. Well, every copper counts.",
         "Oh. %item%. I'll polish it, but it won't help much.",
     },
+    thumbsdown = {
+        "%item%? %price%. Nope. Thumbs down.",
+        "Boo, %item%. Not worth the bag space.",
+    },
     meh = {
         "%item%, %price%. Not bad, not great. Solid scrap!",
         "Hmm, %item%. A respectable bit of junk.",
+    },
+    thumbsup = {
+        "%item%! %price%! Thumbs up, partner!",
+        "Nice one! %item% is a keeper until the vendor.",
     },
     amazed = {
         "WOW! %item%! That's %price% of pure shine!",
         "Look at that %item%! Best scrap I've seen all day!",
     },
+    superamazed = {
+        "%item%?! %price%?! I'm seeing STARS!",
+        "STARS IN MY EYES! %item% is a legendary grey!",
+    },
+    inlove = {
+        "%item%... it's beautiful. I think I'm in love.",
+        "My heart-gear is spinning! %item%!",
+    },
     thinking = {
-        "%item%? No vendor will buy that... I wonder what it's for.",
-        "Hmm, %item%. Can't sell it. Maybe it's a clue?",
+        "%item%? Hmm, I can't work out what that's worth...",
+        "Hmm, %item%. Let me compute... no idea!",
     },
 }
 
@@ -61,17 +94,22 @@ end
 -- Emotions and speech
 ---------------------------------------------------------------------------
 -- price: copper per item, 0 = can't be sold, nil = unknown.
-local function EmotionForPrice(price)
-    if not price or price <= 0 then
+-- Unknown prices (an item missing from the bundled data and not yet cached by
+-- the game) get "thinking"; everything else follows the price tiers.
+local function EmotionFor(itemID, price)
+    if INLOVE_ITEMS[itemID] then
+        return "inlove"
+    elseif price == nil then
         return "thinking"
-    elseif price >= AMAZED_FROM then
-        return "amazed"
-    elseif price >= MEH_FROM then
-        return "meh"
+    end
+    for _, tier in ipairs(PRICE_TIERS) do
+        if price >= tier.from then
+            return tier.face
+        end
     end
     return "sad"
 end
-ns.EmotionForPrice = EmotionForPrice
+ns.EmotionFor = EmotionFor
 
 -- Show a face, mirrored if the player flipped Scrappie (/scrap bot flip).
 -- The texture coordinates are re-applied on every change so the flip always sticks.
@@ -169,10 +207,18 @@ local function Say(text)
     end)
 end
 
+local lastLineIndex = {} -- itemID -> index of the line Scrappie said last time
+
+-- Pick one of the item's lines at random, never the same one twice in a row.
 local function PickLine(itemID, name, price, emotion)
     local lines = ns.ScrappieLines and ns.ScrappieLines[itemID]
     if lines and #lines > 0 then
-        return lines[math.random(#lines)]
+        local index = math.random(#lines)
+        if #lines > 1 and index == lastLineIndex[itemID] then
+            index = index % #lines + 1
+        end
+        lastLineIndex[itemID] = index
+        return lines[index]
     end
     local pool = GENERIC_LINES[emotion]
     local line = pool[math.random(#pool)]
@@ -185,7 +231,7 @@ local function React(itemID, name, price)
     if not scrappie or not db().shown then
         return
     end
-    local emotion = EmotionForPrice(price)
+    local emotion = EmotionFor(itemID, price)
     SetEmotion(emotion)
     Say(PickLine(itemID, name, price, emotion))
 end

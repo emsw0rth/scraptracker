@@ -34,12 +34,15 @@ After deploying:
 
   | Face | When |
   |---|---|
-  | sad | sells for under 20 silver |
-  | meh | sells for 20 to under 40 silver |
-  | amazed | sells for 40 silver or more |
-  | thinking | can't be sold |
+  | sad | can't be sold, or sells for under 5 silver |
+  | thumbs down | 5 to 10 silver |
+  | meh | 10 to 25 silver |
+  | thumbs up | 25 to 50 silver |
+  | amazed | 50 silver to 1 gold |
+  | super amazed (starry eyes) | 1 gold or more |
+  | in love (heart eyes) | Balanced War Axe or Bulky Maul |
 
-  If you loot several items at once, he reacts to the most valuable one.
+  Each face starts at its threshold (exactly 10 silver is meh). Every item has at least two lines, and Scrappie picks one at random each time, never the same one twice in a row. If you loot several items at once, he reacts to the most valuable one. The thinking face is only used in the rare case where an item's price is unknown.
 - **Speech bubble:** it resizes to fit each line, wrapping long lines onto more rows, and stays on screen. Longer lines stay up longer.
 - **Idle:** he blinks every few seconds, sometimes twice in a row. He never blinks during a reaction.
 
@@ -71,15 +74,15 @@ Addons can't go online, so the wowhead data is bundled with the addon:
 
 ## Customizing
 
-- **Lines:** edit `data/lines/*.txt`, one item per line in the form `itemID | line 1 | line 2`. Never use `|` inside a line, because WoW treats it as a formatting code. Then rebuild with `python tools/build_lines.py`, which checks that every lootable item has exactly two lines. `data/scrappie-lines.md` is a generated page of all lines grouped by face, for review.
+- **Lines:** edit `data/lines/*.txt`, one item per line in the form `itemID | line 1 | line 2`. Add more lines with more `|` separators. Never use `|` inside a line, because WoW treats it as a formatting code. Then rebuild with `python tools/build_lines.py`, which checks that every lootable item has at least two lines. `data/scrappie-lines.md` is a generated page of all lines grouped by face, for review.
 - **Images:** put PNGs named `scrappie-<face>.png` in `assets/images/` and run `python tools/convert_images.py`. It resizes them to 512×512 `.tga`, because WoW only loads power-of-two textures. Each image needs a transparent background, and all of them should line up exactly with each other.
 - **Tuning:** the settings at the top of `ScrapTracker/Scrappie.lua` control:
-  - the price tiers (`MEH_FROM`, `AMAZED_FROM`)
+  - the price tiers (`PRICE_TIERS`) and the items he's in love with (`INLOVE_ITEMS`)
   - how long a reaction lasts (`EMOTION_SECONDS`)
   - the speech bubble (`BUBBLE_SECONDS`, `BUBBLE_MAX_WIDTH`, `BUBBLE_PADDING`)
   - blinking (`BLINK_MIN`, `BLINK_MAX`, `BLINK_SECONDS`, `DOUBLE_BLINK_CHANCE`)
 
-  If you change the tiers, change them in `tools/build_lines.py` too, so the review page groups lines correctly.
+  If you change the tiers or in-love items, change them in `tools/build_lines.py` too, so the review page groups lines correctly.
 
 ## Project layout
 

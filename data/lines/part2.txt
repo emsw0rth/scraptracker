@@ -1,158 +1,158 @@
 # Scrappie lines: itemID | line 1 | line 2   (never use the pipe character inside a line)
 3777 | Lethargy Root. Even the price is too tired to go up. | Lethargy Root... yaaawn. Ten copper.
-3778 | Taut Compound Bow. Taut string, slack price. | A Taut Compound Bow... so close to 20 silver, yet so far.
-3779 | Hefty War Axe! Hefty indeed. A decent chunk of silver. | Hefty War Axe. Not bad, not amazing. A solid chop.
-3780 | Long-barreled Musket. Long barrel, short of 20 silver. | A Long-barreled Musket... it misfired on the price.
-3781 | Broad Claymore. Broad sword, broad-ly okay price. | A Broad Claymore. Respectable. I'll give it a nod.
-3782 | Large War Club. Large club, medium payday. | A Large War Club. Thirty-ish silver. That's alright!
-3783 | Light Scimitar. Light blade, decent weight in silver. | Light Scimitar... curvy and acceptable.
-3784 | Metal Stave! METAL! My favorite material! And over 40 silver! | A Metal Stave! It's practically my sibling, and it's worth a bundle!
-3785 | Keen Axe. Keen edge, okay price. I'm mildly keen. | A Keen Axe. Mid-tier chopper. I approve. Mildly.
-3786 | Shiny Dirk. Shiny! And a decent price! I'll take it. | Shiny Dirk... sparkly and moderately valuable. Nice-ish!
-3787 | Stone Club! WOW, over 40 silver for a rock on a stick! | A Stone Club! Primitive, heavy, and PRICEY! Bonk-tastic!
-3792 | Interlaced Belt. Interlaced with "not quite". | An Interlaced Belt... five silver of tangled threads.
-3793 | Interlaced Boots. Woven nicely, priced poorly. | Interlaced Boots... six silver. Not interlaced with gold.
-3794 | Interlaced Bracers. Seven silver. Nicely woven sadness. | Interlaced Bracers... tangled, and not in a fun way.
-3795 | Interlaced Cloak. Almost ten silver. Almost. | An Interlaced Cloak... it's woven with near-misses.
-3796 | Interlaced Gloves. Five silver of interlaced meh-minus. | Interlaced Gloves... can't get a grip on 20 silver.
-3797 | Interlaced Pants. Seventeen silver! SO close to meh! | Interlaced Pants... nearly there. Argh!
-3798 | Interlaced Shoulderpads. Nine silver. Shrug. | Interlaced Shoulderpads... interlaced with sadness.
-3799 | Interlaced Vest. Fourteen silver. Short of the mark. | An Interlaced Vest... nice weave, not-nice price.
-3800 | Hardened Leather Belt. Hardened, but soft on value. | A Hardened Belt... ten silver. Hard luck.
-3801 | Hardened Leather Boots. Hardened boots, softened hopes. | Hardened Boots... ten silver. Stompy sadness.
-3802 | Hardened Leather Bracers. Six silver. Hardly great. | Hardened Bracers... hard to love at this price.
-3803 | Hardened Cloak. Hard cloak, soft price. | A Hardened Cloak... ten silver of stiffness.
-3804 | Hardened Leather Gloves. Hard gloves, hard luck. | Hardened Gloves... seven silver. Hmph.
-3805 | Hardened Leather Pants. Ten silver. Hard to get excited. | Hardened Pants... stiff legs, stiff disappointment.
-3806 | Hardened Leather Shoulderpads. Twelve silver. Hardly meh. | Hardened Shoulderpads... a shrug with padding.
-3807 | Hardened Leather Tunic. Eleven silver. Hardened sadness. | A Hardened Tunic... not hard enough to hit 20 silver.
-3808 | Double Mail Belt. Double the mail, half the excitement. | A Double Mail Belt... seven silver. Double sigh.
-3809 | Double Mail Boots. Nine silver. Double trouble. | Double Mail Boots... double clank, single sad.
-3810 | Double Mail Bracers. Eleven silver. Doubly disappointing. | Double Mail Bracers... two layers of meh-minus.
-3811 | Double-Stitched Cloak. Double stitched, single digits... nearly. | A Double-Stitched Cloak... ten silver. Stitched sadness.
-3812 | Double Mail Gloves. Nine silver. Double sniff. | Double Mail Gloves... twice the chain, half the joy.
-3813 | Double Mail Pants. Seventeen silver! Double close! | Double Mail Pants... SO near 20 silver. Gah!
-3814 | Double Mail Shoulderpads. Nineteen silver! ONE silver off! Nooo! | Double Mail Shoulderpads... so close I can taste it. Rust flavor.
-3815 | Double Mail Vest. Fourteen silver. Double the links, double the sigh. | A Double Mail Vest... not quite double-worthy.
+3778 | Taut Compound Bow. Fifteen silver. Meh. | A Taut Compound Bow... taut string, slack excitement.
+3779 | Hefty War Axe! Twenty-eight silver! Thumbs up! | A Hefty War Axe. Good heft, good price. I approve!
+3780 | Long-barreled Musket. Nineteen silver. Meh. | A Long-barreled Musket... a middling bang.
+3781 | Broad Claymore! Over 30 silver! Thumbs up! | A Broad Claymore. Big sword, nice coin. Good job!
+3782 | Large War Club! Thirty-four silver! Nice one! | A Large War Club. Bonk! Thumbs up!
+3783 | Light Scimitar! Thirty silver! Thumbs up, partner! | A Light Scimitar. Light blade, nice weight in silver!
+3784 | Metal Stave! METAL! Forty-two silver! Thumbs way up! | A Metal Stave! It's practically my sibling. Good find!
+3785 | Keen Axe! Thirty-six silver! I'm keen on this! | A Keen Axe. Sharp find! Thumbs up!
+3786 | Shiny Dirk! Shiny AND forty silver! Thumbs up! | A Shiny Dirk. Sparkly and valuable. Nice!
+3787 | Stone Club! Forty-three silver for a rock on a stick! Thumbs up! | A Stone Club! Primitive, but pays well. Good one!
+3792 | Interlaced Belt. Five silver. Thumbs down. | An Interlaced Belt... tangled in disappointment. Boo.
+3793 | Interlaced Boots. Six silver. Boo. | Interlaced Boots... nicely woven, poorly priced. Thumbs down.
+3794 | Interlaced Bracers. Eight silver. Nope. | Interlaced Bracers... tangled, and not in a fun way. Thumbs down.
+3795 | Interlaced Cloak. Ten silver, almost. Thumbs down. | An Interlaced Cloak... so close to meh. Boo.
+3796 | Interlaced Gloves. Five silver of interlaced meh-minus. | Interlaced Gloves... they can't get a grip on any real value.
+3797 | Interlaced Pants. Seventeen silver. Meh. | Interlaced Pants... nicely woven, averagely priced.
+3798 | Interlaced Shoulderpads. Nine silver. Thumbs down. | Interlaced Shoulderpads... a thumbs-down shrug.
+3799 | Interlaced Vest. Fifteen silver. Shrug. | An Interlaced Vest... it's a vest. It's fine.
+3800 | Hardened Leather Belt. Eleven silver. Meh. | A Hardened Belt... holds pants up, holds value so-so.
+3801 | Hardened Leather Boots. Ten silver. Meh. | Hardened Boots... stompy, okay-ish.
+3802 | Hardened Leather Bracers. Six silver. Boo. | Hardened Bracers... hard to love. Thumbs down.
+3803 | Hardened Cloak. Eleven silver. Meh. | A Hardened Cloak... stiff and so-so.
+3804 | Hardened Leather Gloves. Eight silver. Thumbs down. | Hardened Gloves... a hard no.
+3805 | Hardened Leather Pants. Ten silver. Shrug. | Hardened Pants... firm legs, middling silver.
+3806 | Hardened Leather Shoulderpads. Thirteen silver. Meh. | Hardened Shoulderpads... a padded shrug.
+3807 | Hardened Leather Tunic. Twelve silver. Meh. | A Hardened Tunic... it's alright.
+3808 | Double Mail Belt. Eight silver. Double boo. | A Double Mail Belt... double the mail, half the joy. Thumbs down.
+3809 | Double Mail Boots. Ten silver, nearly. Thumbs down. | Double Mail Boots... double clank, single sad. Nope.
+3810 | Double Mail Bracers. Eleven silver. Meh. | Double Mail Bracers... double the links, single the excitement.
+3811 | Double-Stitched Cloak. Eleven silver. Meh. | A Double-Stitched Cloak... stitched together, fine enough.
+3812 | Double Mail Gloves. Ten silver, nearly. Boo. | Double Mail Gloves... twice the chain, thumbs down.
+3813 | Double Mail Pants. Eighteen silver. Meh. | Double Mail Pants... clanky and average.
+3814 | Double Mail Shoulderpads. Nineteen silver. Decent, I guess. | Double Mail Shoulderpads... a clanky shrug.
+3815 | Double Mail Vest. Fifteen silver. Meh. | A Double Mail Vest... perfectly average.
 3816 | Reflective Heater. I can see my face in it! Decent price too. | A Reflective Heater. Shiny and middling. I like the shine.
-3817 | Reinforced Buckler. Fifteen silver. Reinforced... but not enough. | A Reinforced Buckler... it can't block my sadness.
+3817 | Reinforced Buckler. Sixteen silver. Meh. | A Reinforced Buckler... sturdy, not stunning.
 3882 | Buzzard Feather. Thirteen copper of fluff. | A Buzzard Feather... light, fluffy, worthless.
 3899 | Legends of the Gurubashi, Volume 3. Where are volumes 1 and 2? | A history book for twenty-five copper. Knowledge is cheap.
 3931 | Poisoned Spider Fang. Poisoned AND cheap. Careful! | A Poisoned Spider Fang... toxic value.
-3936 | Crochet Belt. Crafty, but cheap. | A Crochet Belt... ten silver of loopy yarn.
+3936 | Crochet Belt. Ten silver, almost. Thumbs down. | A Crochet Belt... loopy and low. Boo.
 3937 | Crochet Boots! Twenty silver! Cozy and okay. | Crochet Boots. Warm toes, warm-ish price.
-3938 | Crochet Bracers. Twelve silver. Loopy sadness. | Crochet Bracers... not quite hooked on this price.
+3938 | Crochet Bracers. Twelve silver. Meh. | Crochet Bracers... cozy wrists, average price.
 3939 | Crochet Cloak. Twenty-something silver. Cozy and fine. | A Crochet Cloak. Soft, loopy, respectable.
-3940 | Crochet Gloves. Sixteen silver. So close to cozy! | Crochet Gloves... almost meh. Almost!
-3941 | Crochet Pants. Over 25 silver. Comfy and decent. | Crochet Pants. Grandma would be proud. Moderately.
-3942 | Crochet Shoulderpads. Shoulder cozies! Decent silver. | Crochet Shoulderpads. Middle of the road. Snug road.
+3940 | Crochet Gloves. Sixteen silver. Meh. | Crochet Gloves... warm hands, lukewarm price.
+3941 | Crochet Pants! Twenty-six silver! Cozy AND good! | Crochet Pants. Grandma would give these a thumbs up!
+3942 | Crochet Shoulderpads! Twenty-six silver! Thumbs up! | Crochet Shoulderpads. Snug shoulders, nice silver!
 3943 | Crochet Vest. Twenty-two silver. Fine, I suppose. | A Crochet Vest. Knitted with okay-ness.
 3944 | Twill Belt. Twenty-two silver. Twill do. | A Twill Belt. Not bad. Twill-ingly accepted.
-3945 | Twill Boots. Nearly 40 silver! Almost amazing! | Twill Boots. So close to great. Still, nice!
+3945 | Twill Boots! Thirty-eight silver! Thumbs up! | Twill Boots. Great boots, great price!
 3946 | Twill Bracers. Twenty-four silver. Twill do nicely. | Twill Bracers. Middling, but I'll take it.
-3947 | Twill Cloak. Thirty-two silver. Respectable! | A Twill Cloak. A solid little earner.
-3948 | Twill Gloves. Thirty silver. Fair enough. | Twill Gloves. Moderate gloves, moderate joy.
+3947 | Twill Cloak! Thirty-two silver! Nice! | A Twill Cloak. A solid little earner. Thumbs up!
+3948 | Twill Gloves! Thirty silver! Gimme five! | Twill Gloves. Good gloves, good coin!
 3949 | Twill Pants! Over 65 silver! These are FANTASTIC trousers! | Twill Pants! My circuits are tingling! What a find!
-3950 | Twill Shoulderpads! Over 40 silver! Shoulders of fortune! | Twill Shoulderpads! Big shoulders, BIG price! Yes!
+3950 | Twill Shoulderpads! Over 40 silver! Thumbs up! | Twill Shoulderpads. Big shoulders, nice price!
 3951 | Twill Vest! Almost 60 silver! Wow, look at that vest! | A Twill Vest! That's a fortune in fabric!
 3952 | Mesh Belt! Fifty-one silver! Mesh-merizing! | A Mesh Belt! Over half a gold! My gears are spinning!
 3953 | Mesh Boots! Sixty-three silver! Stompin' rich! | Mesh Boots! WOW! Those boots were made for selling!
-3954 | Mesh Bracers! Over 40 silver! Wrist-ful riches! | Mesh Bracers! Amazing! Shiny little links of money!
+3954 | Mesh Bracers! Forty-one silver! Thumbs up! | Mesh Bracers. Shiny little links of money. Nice!
 3955 | Mesh Cloak! Over 50 silver! What a cape! | A Mesh Cloak! Fly, little cloak, fly to the vendor!
-3956 | Mesh Gloves. Thirty-seven silver. Nearly amazing! | Mesh Gloves. So close to great. Still solid!
+3956 | Mesh Gloves! Thirty-eight silver! Thumbs up! | Mesh Gloves. A good grip on some silver!
 3957 | Mesh Pants! Over 90 silver! THE PANTS OF DREAMS! | Mesh Pants! Nearly a gold! I'm overheating with joy!
 3958 | Mesh Mantle! Seventy-six silver! Majestic! | A Mesh Mantle! Shoulders worthy of a king's ransom!
 3959 | Mesh Armor! Eighty-eight silver! Armor of riches! | Mesh Armor! WOW! That's practically treasure!
-3961 | Thick Leather Belt. Fifteen silver. Thick, but thin profits. | A Thick Leather Belt... so close to meh.
-3962 | Thick Leather Boots. Thirty silver. Thick and fair. | Thick Leather Boots. Solid boots, solid price.
-3963 | Thick Leather Bracers. Fourteen silver. Thick... sadness. | Thick Leather Bracers... not thick enough in silver.
+3961 | Thick Leather Belt. Fifteen silver. Meh. | A Thick Leather Belt... thick belt, thin excitement.
+3962 | Thick Leather Boots! Thirty silver! Thumbs up! | Thick Leather Boots. Solid boots, solid price!
+3963 | Thick Leather Bracers. Fourteen silver. Meh. | Thick Leather Bracers... they're fine.
 3964 | Thick Cloak. Twenty-one silver. That'll do. | A Thick Cloak. Warm and moderately valuable.
 3965 | Thick Leather Gloves. Twenty-two silver. Okay! | Thick Leather Gloves. A decent handful of silver.
-3966 | Thick Leather Pants. Twenty-six silver. Fine pants. | Thick Leather Pants. Middling, but sturdy.
-3967 | Thick Leather Shoulderpads. Twenty-nine silver. Nice-ish. | Thick Shoulderpads. Respectable shoulders.
-3968 | Thick Leather Tunic. Thirty-three silver. Solid! | A Thick Leather Tunic. Good, not great.
-3969 | Smooth Leather Belt. Thirty-two silver. Smooth enough. | A Smooth Leather Belt. Smooth operator, moderate price.
-3970 | Smooth Leather Boots! Over 40 silver! Smooth and SWEET! | Smooth Leather Boots! Amazing! Slick boots, slick profit!
-3971 | Smooth Leather Bracers. Thirty-eight silver. Almost amazing! | Smooth Bracers... so close to 40. Still nice!
-3972 | Smooth Cloak. Nearly 39 silver! Juuust shy of amazing. | A Smooth Cloak. Silky and solid.
-3973 | Smooth Leather Gloves. Thirty-six silver. Smooth and fine. | Smooth Gloves. A good grip on some silver.
+3966 | Thick Leather Pants! Twenty-six silver! Nice! | Thick Leather Pants. Sturdy and sellable. Thumbs up!
+3967 | Thick Leather Shoulderpads! Twenty-nine silver! Good one! | Thick Shoulderpads. Respectable shoulders, respectable coin!
+3968 | Thick Leather Tunic! Thirty-three silver! Thumbs up! | A Thick Leather Tunic. Good stuff!
+3969 | Smooth Leather Belt! Thirty-two silver! Smooth! | A Smooth Leather Belt. Smooth operator. Thumbs up!
+3970 | Smooth Leather Boots! Forty-three silver! Thumbs up! | Smooth Leather Boots. Slick boots, slick profit!
+3971 | Smooth Leather Bracers! Thirty-eight silver! Nice! | Smooth Bracers. Silky and valuable. Thumbs up!
+3972 | Smooth Cloak! Thirty-nine silver! Thumbs up! | A Smooth Cloak. Silky, swishy, and sellable!
+3973 | Smooth Leather Gloves! Thirty-six silver! Good catch! | Smooth Gloves. A smooth handful of silver!
 3974 | Smooth Leather Pants! Over 50 silver! Smooth moves! | Smooth Leather Pants! Amazing! So slick, so rich!
-3975 | Smooth Leather Shoulderpads. Thirty-nine silver! ONE short of amazing! | Smooth Shoulderpads. Nearly great. Very nearly.
+3975 | Smooth Leather Shoulderpads! Thirty-nine silver! Thumbs up! | Smooth Shoulderpads. Good shoulders, good silver!
 3976 | Smooth Leather Armor! Almost 70 silver! Smooth riches! | Smooth Leather Armor! WOW! That's a sweet haul!
-3977 | Strapped Belt! Forty-seven silver! Strap in, we're rich! | A Strapped Belt! Amazing! Belts like this make me beep!
+3977 | Strapped Belt! Forty-seven silver! Thumbs up! | A Strapped Belt. Buckle up, that's a nice price!
 3978 | Strapped Boots! Ninety-five silver! Nearly a GOLD! | Strapped Boots! WOW! Strap me in, these are amazing!
 3979 | Strapped Bracers! Fifty-eight silver! Wrist riches! | Strapped Bracers! Amazing! Buckled up with silver!
 3980 | Strapped Cloak! Sixty-eight silver! Strapping good! | A Strapped Cloak! Wow, what a lucrative little cape!
 3981 | Strapped Gloves! Sixty-one silver! High five! | Strapped Gloves! Amazing! Gloves full of coin!
-3982 | Strapped Pants! OVER A GOLD! Pants of legend! | Strapped Pants! A whole gold piece! I'm going to short-circuit!
+3982 | STRAPPED PANTS?! Over a gold! I'm seeing STARS! | Strapped Pants! Stars in my eyes, gold in your bags!
 3983 | Strapped Shoulderpads! Eighty silver! Shoulder the riches! | Strapped Shoulderpads! WOW! Broad shoulders, broad profits!
-3984 | Strapped Armor! OVER ONE GOLD! Strapped for cash? Not anymore! | Strapped Armor! A gold-plus haul! Beep beep hooray!
+3984 | STRAPPED ARMOR! A gold piece of armor! My eyes are sparkling! | Strapped Armor! Twinkle twinkle, little gold!
 3986 | Protective Pavise! Fifty-three silver! Protect that profit! | A Protective Pavise! Amazing! A shield made of money!
 3987 | Deflecting Tower! Sixty-eight silver! A tower of treasure! | A Deflecting Tower! WOW! It deflects poverty!
-3988 | Plate Wall Shield! OVER A GOLD! A wall of wealth! | A Plate Wall Shield! A whole gold piece! Incredible!
-3989 | Blocking Targe. Thirty-one silver. Blocks sadness. Mostly. | A Blocking Targe. Solid shield, solid price.
+3988 | A PLATE WALL SHIELD?! Over a gold! I'm starstruck! | Plate Wall Shield! A wall of STARS and gold!
+3989 | Blocking Targe! Thirty-one silver! Nice block! | A Blocking Targe. It blocks sadness! Thumbs up!
 3990 | Crested Buckler! Eighty-two silver! Crested with glory! | A Crested Buckler! WOW! Fancy crest, fancy price!
-3991 | Plated Buckler! ONE AND A HALF GOLD! Jackpot! | A Plated Buckler! WOW, over a gold and a half! I'm dazzled!
-3992 | Laminated Scale Belt. Thirty silver. Laminated and fine. | A Laminated Scale Belt. Shiny-ish, pricey-ish.
-3993 | Laminated Scale Boots! Forty-nine silver! Laminated luck! | Laminated Scale Boots! Amazing! Scaly feet, scaly riches!
-3994 | Laminated Scale Bracers! Forty-four silver! Nice! | Laminated Scale Bracers! Wow! Wrists of wealth!
+3991 | PLATED BUCKLER! One and a half gold! I see stars! | A Plated Buckler! Stars! Gold! Stars made of gold!
+3992 | Laminated Scale Belt! Thirty-one silver! Thumbs up! | A Laminated Scale Belt. Shiny and sellable!
+3993 | Laminated Scale Boots! Forty-nine silver! SO close to amazing! | Laminated Scale Boots. Scaly feet, nice profit! Thumbs up!
+3994 | Laminated Scale Bracers! Forty-four silver! Thumbs up! | Laminated Scale Bracers. Wrists of wealth!
 3995 | Laminated Scale Cloak! Sixty-two silver! Wow! | A Laminated Scale Cloak! Amazing! Scaly and splendid!
-3996 | Laminated Scale Gloves! Forty-six silver! Grab that cash! | Laminated Scale Gloves! Wow! Glittery gauntlets of gold!
+3996 | Laminated Scale Gloves! Forty-seven silver! Nice! | Laminated Scale Gloves. Grab that cash! Thumbs up!
 3997 | Laminated Scale Pants! Seventy-nine silver! Fancy legs! | Laminated Scale Pants! Amazing! Pants with a price tag!
 3998 | Laminated Scale Shoulderpads! Fifty-six silver! Wow! | Laminated Shoulderpads! Big, scaly, and BEAUTIFUL!
 3999 | Laminated Scale Armor! Seventy-one silver! Amazing! | Laminated Scale Armor! WOW! Armored in silver!
-4000 | Overlinked Chain Belt. Eighteen silver. So close! Argh! | An Overlinked Belt... just two silver shy of meh.
-4001 | Overlinked Chain Boots. Thirty-one silver. Not bad! | Overlinked Chain Boots. Clanky and decent.
+4000 | Overlinked Chain Belt. Eighteen silver. Meh. | An Overlinked Belt... linky and average.
+4001 | Overlinked Chain Boots! Thirty-two silver! Thumbs up! | Overlinked Chain Boots. Clanky and valuable!
 4002 | Overlinked Chain Bracers. Twenty-four silver. Okay! | Overlinked Bracers. Middling links, middling price.
-4003 | Overlinked Chain Cloak! Forty silver! Just made it to amazing! | An Overlinked Cloak! Amazing! By a whisker, but it counts!
+4003 | Overlinked Chain Cloak! Forty-one silver! Nice! | An Overlinked Cloak. Good links, good coin!
 4004 | Overlinked Chain Gloves. Twenty-three silver. Fine. | Overlinked Gloves. A modest handful of links.
-4005 | Overlinked Chain Pants. Thirty-four silver. Respectable. | Overlinked Chain Pants. Clanky, but they pay.
+4005 | Overlinked Chain Pants! Thirty-five silver! Thumbs up! | Overlinked Chain Pants. Clanky, but they pay well!
 4006 | Overlinked Chain Shoulderpads. Twenty-four silver. Meh. | Overlinked Shoulderpads. Okay shoulders.
-4007 | Overlinked Chain Armor. Thirty-seven silver. Decent! | Overlinked Armor. Nearly amazing. Nearly.
+4007 | Overlinked Chain Armor! Thirty-seven silver! Good one! | Overlinked Armor. Solid chain, solid silver!
 4008 | Sterling Chain Belt! Fifty-five silver! Sterling work! | A Sterling Chain Belt! Amazing! Sterling by name, sterling by price!
 4009 | Sterling Chain Boots! Ninety-one silver! Stellar! | Sterling Chain Boots! WOW! Almost a gold for some boots!
 4010 | Sterling Chain Bracers! Sixty-four silver! Shiny! | Sterling Chain Bracers! Amazing! Bracelets of fortune!
-4011 | Sterling Chain Cloak! OVER A GOLD! Sterling! | A Sterling Chain Cloak! A whole gold! My gears are melting!
+4011 | STERLING CHAIN CLOAK! A gold! My eyes went all sparkly! | Sterling Chain Cloak! Starry-eyed and gold-loaded!
 4012 | Sterling Chain Gloves! Sixty-eight silver! Grab it! | Sterling Chain Gloves! Amazing! Hands full of money!
-4013 | Sterling Chain Pants! OVER A GOLD! Pant-astic! | Sterling Chain Pants! WOW! Legs of legend!
-4014 | Sterling Chain Shoulderpads! OVER A GOLD! Shoulders of glory! | Sterling Shoulderpads! Amazing! A gold-plus pair of pads!
-4015 | Sterling Chain Armor! OVER A GOLD! Sterling silver indeed! | Sterling Chain Armor! WOW! What a haul!
+4013 | STERLING CHAIN PANTS! Over a gold! STARS! | Sterling Chain Pants! These pants are a SUPERSTAR!
+4014 | STERLING SHOULDERPADS! A gold-plus! I'm seeing stars! | Sterling Chain Shoulderpads! Shoulders of the stars!
+4015 | STERLING CHAIN ARMOR! Over a gold! Sparkle overload! | Sterling Chain Armor! My optics are full of stars!
 4017 | Sharp Shortsword! Sixty-nine silver! Sharp find! | A Sharp Shortsword! Amazing! Short sword, LONG price!
 4018 | Whetted Claymore! Sixty-three silver! Whet my appetite! | A Whetted Claymore! WOW! Big sword, big money!
 4019 | Heavy Flint Axe! Eighty-three silver! Heavy riches! | A Heavy Flint Axe! Amazing! Sparks of joy!
-4020 | Splintering Battle Axe! OVER A GOLD! Smashing! | A Splintering Battle Axe! A gold-plus axe! I'm SPLINTERING with joy!
+4020 | SPLINTERING BATTLE AXE! Over a gold! STARS! | A Splintering Battle Axe! I'm starstruck and splintered with joy!
 4021 | Blunting Mace! Seventy-two silver! Bonk of fortune! | A Blunting Mace! Amazing! Blunt force, sharp profit!
-4022 | Crushing Maul! OVER A GOLD! Crushing it! | A Crushing Maul! WOW! It crushes the competition!
+4022 | CRUSHING MAUL! Over a gold! It crushed my sensors with STARS! | A Crushing Maul! Stars everywhere! What a find!
 4023 | Fine Pointed Dagger! Sixty-two silver! Very fine! | A Fine Pointed Dagger! Amazing! Pointy and pricey!
 4024 | Heavy War Staff! Ninety-eight silver! Almost a gold! | A Heavy War Staff! WOW! That's a staff of riches!
 4025 | Balanced Long Bow! Fifty silver! Perfectly balanced! | A Balanced Long Bow! Amazing! Right on target!
-4026 | Sentinel Musket! Forty-four silver! BOOM! Riches! | A Sentinel Musket! Amazing! Bang for your buck!
-4092 | Prismatic Basilisk Scale. Pretty colors! Thirteen silver though. | A Prismatic Scale... rainbow sadness.
-4093 | Large Basilisk Tail. Big tail, small sale. | A Large Basilisk Tail... seven silver. Wiggly sadness.
+4026 | Sentinel Musket! Forty-four silver! Thumbs up! | A Sentinel Musket. Bang for your buck!
+4092 | Prismatic Basilisk Scale. Thirteen silver. Pretty colors. Meh price. | A Prismatic Scale... a rainbow of so-so.
+4093 | Large Basilisk Tail. Seven silver. Thumbs down. | A Large Basilisk Tail... wiggly disappointment. Nope.
 4097 | Chipped Gorilla Tooth. Chipped and cheap. Ook. | A Chipped Gorilla Tooth... three silver. Ook ook.
-4099 | Tuft of Gorilla Hair. Eleven silver. Hairy, not wealthy. | Gorilla Hair... it's fuzzy, the price is fuzzier.
+4099 | Tuft of Gorilla Hair. Eleven silver. Meh. Ook. | Gorilla Hair... fuzzy and fine.
 4100 | Crumpled Note. Twenty-three copper. Crumpled like my hopes. | A Crumpled Note... can't even read it. Can't sell it for much.
 4101 | Ripped Note. Twenty-six copper of torn words. | A Ripped Note... half a message, a quarter of a silver.
 4102 | Torn Note. Thirty-three copper. Torn and forlorn. | A Torn Note... the best part is missing. Like the value.
 4428 | Spider Palp. Three silver. Palp-ably sad. | A Spider Palp... what even is a palp?
 4459 | Brittle Dragon Bone. Dragon! Brittle! One and a half silver. | A Brittle Dragon Bone... the dragon crumbled. So did the price.
 4460 | Ripped Wing Webbing. Ripped wings, grounded price. | Ripped Wing Webbing... it won't fly far at the vendor.
-4552 | Smooth Stone Chip. Smooth! Five silver. Not smooth enough. | A Smooth Stone Chip... nice for skipping, not for selling.
+4552 | Smooth Stone Chip. Five silver. Thumbs down. | A Smooth Stone Chip... good for skipping, bad for selling. Boo.
 4553 | Jagged Piece of Stone. Jagged and cheap. | A Jagged Piece of Stone... four silver of pointiness.
-4554 | Shiny Polished Stone. SHINY! Seven silver... aw. | A Shiny Polished Stone. I love it. The vendor doesn't.
+4554 | Shiny Polished Stone. Shiny! But seven silver. Thumbs down. | A Shiny Polished Stone... I love it. The vendor doesn't. Boo.
 4555 | Thick Scaly Tail. A silver and a half of scales. | A Thick Scaly Tail... wiggly and cheap.
-4556 | Speckled Shell Fragment. Nine silver. Speckled sadness. | A Speckled Shell Fragment... pretty, but just a fragment.
+4556 | Speckled Shell Fragment. Nine silver. Nope. | A Speckled Shell Fragment... pretty, but thumbs down.
 4557 | Fiery Gland. Hot! Two silver. Cooling off now. | A Fiery Gland... burns, but not with riches.
-4558 | Empty Barrel. Empty barrel, nearly full price... fifteen silver. | An Empty Barrel. So close to meh! It's hollow, like my joy.
-4580 | Sabertooth Fang. Eight silver. Saber-sad. | A Sabertooth Fang... big fang, small payday.
-4581 | Patch of Fine Fur. Fine fur, so-so silver. | A Patch of Fine Fur... soft and cheap.
-4583 | Thick Furry Mane. Eight silver of fluff. | A Thick Furry Mane... majestic, but not rich.
-4584 | Large Trophy Paw. Nine silver. A trophy for trying. | A Large Trophy Paw... participation trophy, really.
-4585 | Dripping Spider Mandible. Ew, it's dripping! Six silver. | A Dripping Mandible... please don't drip on me.
-4586 | Smooth Raptor Skin. Seven silver. Smooth but sad. | Smooth Raptor Skin... nice texture, low price.
-4587 | Tribal Raptor Feathers. Eight silver. Fancy, but not fancy enough. | Tribal Raptor Feathers... colorful, but not quite valuable.
-4588 | Pristine Raptor Skull. Pristine! Nine silver... not pristine pricing. | A Pristine Raptor Skull... perfect skull, imperfect price.
-4590 | Curved Yellow Bill. Six silver. Quack. | A Curved Yellow Bill... it's not a dollar bill, sadly.
+4558 | Empty Barrel. Sixteen silver. Meh. | An Empty Barrel... hollow, but it pays a bit.
+4580 | Sabertooth Fang. Eight silver. Thumbs down. | A Sabertooth Fang... big fang, small payday. Boo.
+4581 | Patch of Fine Fur. Nine silver. Boo. | A Patch of Fine Fur... fine fur, not-fine price. Thumbs down.
+4583 | Thick Furry Mane. Eight silver. Thumbs down. | A Thick Furry Mane... majestic, but nope.
+4584 | Large Trophy Paw. Nine silver. A participation trophy. Boo. | A Large Trophy Paw... thumbs down. Paws down?
+4585 | Dripping Spider Mandible. Six silver. Ew. Thumbs down. | A Dripping Mandible... drippy and cheap. Nope.
+4586 | Smooth Raptor Skin. Seven silver. Thumbs down. | Smooth Raptor Skin... smooth, but not smooth enough. Boo.
+4587 | Tribal Raptor Feathers. Eight silver. Boo. | Tribal Raptor Feathers... colorful, but thumbs down.
+4588 | Pristine Raptor Skull. Nine silver. Pristine, but nope. | A Pristine Raptor Skull... perfect skull, imperfect price. Thumbs down.
+4590 | Curved Yellow Bill. Seven silver. Thumbs down. Quack. | A Curved Yellow Bill... not a dollar bill. Boo.
 4591 | Eagle Eye. Four silver. I spy... a low price. | An Eagle Eye... it sees everything except riches.
 4757 | Cracked Egg Shells. Four copper. Eggs-tremely sad. | Cracked Egg Shells... what came first, the egg or the poverty?
 4775 | Cracked Bill. Cracked and cheap. | A Cracked Bill... twenty-eight copper. Quack.
@@ -160,10 +160,10 @@
 4779 | Dull Kodo Tooth. Dull indeed. | A Dull Kodo Tooth... thirteen copper. Very dull.
 4780 | Kodo Horn Fragment. Just a fragment. Just fifty-six copper. | A Kodo Horn Fragment... no toot, no loot.
 4784 | Lifeless Stone. Lifeless stone, lifeless price. | A Lifeless Stone... it's a rock. A sad rock.
-4787 | Burning Pitch. Hot stuff! Not hot price. | Burning Pitch... six silver of sticky fire.
+4787 | Burning Pitch. Six silver. Thumbs down. | Burning Pitch... hot stuff, cold price. Nope.
 4813 | Small Leather Collar. Whose collar is this? Thirty-three copper. | A Small Leather Collar... some pet is missing it. Sniff.
 4814 | Discolored Fang. Discolored and discounted. | A Discolored Fang... six copper. Yuck.
-4860 | Glistening Frenzy Scale. Glistening! Seven silver. Sigh. | A Glistening Scale... sparkles, but not with silver.
+4860 | Glistening Frenzy Scale. Seven silver. Boo. | A Glistening Scale... sparkles, but thumbs down.
 4865 | Ruined Pelt. Ruined. Five copper. Ruined. | A Ruined Pelt... that's the saddest pelt I've ever seen.
 4867 | Broken Scorpid Leg. Broken leg, broken dreams. | A Broken Scorpid Leg... eight copper. Pinchy and poor.
 4872 | Dry Scorpid Eye. Dry eye, dry wallet. | A Dry Scorpid Eye... ninety-five copper. Staring at me.
@@ -175,7 +175,7 @@
 4878 | Broken Bloodstained Bow. Broken and bloody. Fifty-six copper. | A Broken Bloodstained Bow... grim and cheap.
 4879 | Squashed Rabbit Carcass. Oh no. Oh no no no. Seven copper. | A Squashed Rabbit... I'm going to need a moment.
 4880 | Broken Spear. Broken. Eighty-six copper. Pointless. | A Broken Spear... no point, literally.
-4982 | Ripped Prospector Belt. Nearly ten silver. Ripped dreams. | A Ripped Prospector Belt... no gold prospects here.
+4982 | Ripped Prospector Belt. Ten silver, nearly. Thumbs down. | A Ripped Prospector Belt... no gold prospects here. Boo.
 5113 | Mark of the Syndicate. Two and a half silver of shady. | A Mark of the Syndicate... crime doesn't pay. Clearly.
 5114 | Severed Talon. Severed and sad. | A Severed Talon... ninety-six copper. Snip.
 5115 | Broken Wishbone. I wished for better loot. Didn't work. | A Broken Wishbone... wish granted: disappointment.
@@ -232,7 +232,7 @@
 5602 | Sticky Spider Webbing. Sticky. Sixty-three copper. | Sticky Spider Webbing... now I'm stuck to it.
 5636 | Delicate Feather. Delicate feather, delicate price. | A Delicate Feather... it'll float away like our profits.
 5741 | Rock Chip. A chip off the old block. A silver. | A Rock Chip... a pebble's worth of profit.
-5829 | Razor-sharp Beak. Razor sharp! Eight silver! Not razor rich. | A Razor-sharp Beak... careful, it cuts. The price cuts deeper.
+5829 | Razor-sharp Beak. Eight silver. Thumbs down. | A Razor-sharp Beak... sharp beak, dull price. Nope.
 5839 | Journal Page. One copper. Someone's diary, worthless. | A Journal Page... dear diary, today we got nothing.
 5871 | Large Hoof. Three silver of hoof. Clip clop. | A Large Hoof... where's the rest of the horse?
 6098 | Neophyte's Robe. Brand new adventurer, brand cheap robe. | A Neophyte's Robe... one copper. Humble beginnings.
@@ -251,14 +251,14 @@
 6140 | Apprentice's Robe. The apprentice is moving on. One copper. | An Apprentice's Robe... study harder, robe.
 6144 | Neophyte's Robe. One copper. Neophyte-ly sad. | A Neophyte's Robe... fresh and worthless.
 6150 | A Frayed Knot. "Are you a rope?" "I'm a frayed knot." Twenty-two copper. | A Frayed Knot... I'm afraid not valuable. Heh.
-6196 | Noboru's Cudgel? Can't sell it... maybe someone's looking for it? | Noboru's Cudgel. Hmm, a named weapon with no price... a quest, perhaps?
+6196 | Noboru's Cudgel. Worth nothing to a vendor. Sniff. | Noboru's Cudgel... unsellable. Poor Noboru, poor us.
 6293 | Dried Bat Blood. Crusty! Thirty-three copper! | Dried Bat Blood... I'll pass on the taste test.
 6296 | Patch of Bat Hair. Fuzzy. Twenty-eight copper. | A Patch of Bat Hair... bats need better barbers.
 6297 | Old Skull. Old, and seven copper. | An Old Skull... alas, poor somebody. Cheap somebody.
 6298 | Bloody Bat Fang. Bloody and a silver. Eek. | A Bloody Bat Fang... bitey and cheap.
 6300 | Husk Fragment. A fragment of a husk. Four silver. | A Husk Fragment... a hollow shell of profit.
 6301 | Old Teamster's Skull. A teamster's final shift. Twenty copper. | An Old Teamster's Skull... he hauled his last load.
-6302 | Delicate Insect Wing. Six silver. Delicate disappointment. | A Delicate Insect Wing... it flutters away from riches.
+6302 | Delicate Insect Wing. Six silver. Boo. | A Delicate Insect Wing... thumbs down, flutter away.
 6304 | Damp Diary Page (Day 4). Day 4: still poor. | Diary page, Day 4... twenty-five copper of soggy secrets.
 6305 | Damp Diary Page (Day 87). Day 87: still looting junk. Relatable. | Diary page, Day 87... so many days, so little value.
 6306 | Damp Diary Page (Day 512). Day 512! That's commitment. Twenty-five copper. | Diary page, Day 512... I hope they finally got rich.
@@ -269,7 +269,7 @@
 6455 | Old Wagonwheel. A wheel! I love wheels! Four copper. Sniff. | An Old Wagonwheel... it won't roll us to riches.
 6456 | Acidic Slime. Acidic! It's eating my paint! Three copper! | Acidic Slime... keep it AWAY from my rivets.
 6457 | Rusted Engineering Parts. My kin! Rusted! Four copper! The injustice! | Rusted Engineering Parts... that could've been me. Sniff.
-6826 | Brilliant Scale. Brilliant! ...five silver. Less brilliant. | A Brilliant Scale... it shines, the price doesn't.
+6826 | Brilliant Scale. Five silver. Not so brilliant. Thumbs down. | A Brilliant Scale... it shines, the price doesn't. Boo.
 6986 | Crimson Lotus. Pretty flower, fifty copper. | A Crimson Lotus... lovely, but not lucrative.
 7073 | Broken Fang. Broken. Six copper. Chomp-less. | A Broken Fang... toothless profits.
 7074 | Chipped Claw. Chipped claw, chipped value. | A Chipped Claw... four copper. Scratchy and sad.
@@ -278,4 +278,4 @@
 7099 | Severed Pincer. Pinch pinch, six copper. | A Severed Pincer... it pinched our profits.
 7100 | Sticky Ichor. Sticky. Seven copper. Gross. | Sticky Ichor... it's in my joints now. Thanks.
 7101 | Bug Eye. A bug eye. Staring. Five copper. | A Bug Eye... it's bugging me how cheap it is.
-7135 | Broken Dragonmaw Shinbone. No vendor wants this... curious. Proof of a kill, maybe? | A Dragonmaw Shinbone. Can't sell it. Hmm, someone might want this as a trophy.
+7135 | Broken Dragonmaw Shinbone. Can't sell it. Sigh. | A Dragonmaw Shinbone... broken and worthless. Sniff.
