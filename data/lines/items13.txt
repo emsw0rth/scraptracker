@@ -1,0 +1,343 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+256037 | sad | Grass Clippings. Somebody mowed our profits. | Sniff. Just grass.
+256037 | thumbsdown | Grass Clippings. Thumbs down. | Cut short.
+256037 | meh | Grass Clippings. Grassy. Fine. | Meh. Lawn bits.
+256037 | thumbsup | Grass Clippings! Greener pastures! | Thumbs up! Fresh-cut profit!
+256037 | amazed | WOW! Grass Clippings of real worth! | Amazing! The grass IS greener!
+256037 | superamazed | GRASS CLIPPINGS?! GREENER THAN GOLD! | STARS! Lawn of riches!
+256038 | sad | Rage of the Sleeper. Raging at this price. | Aww. Sleepy value.
+256038 | thumbsdown | Rage of the Sleeper. Thumbs down. | Rage quit.
+256038 | meh | Rage of the Sleeper. Ragey. Fine. | Meh. Zzz.
+256038 | thumbsup | Rage of the Sleeper! Wake up, profit! | Thumbs up! Raging good!
+256038 | amazed | WOW! The Rage of the Sleeper is worth real coin! | Amazing! Awakened riches!
+256038 | superamazed | RAGE OF THE SLEEPER?! I'LL NEVER SLEEP AGAIN! | STARS! Raging jackpot!
+256039 | sad | Rake of the Sleeper. Raked in nothing. | Sniff. Sleepy and cheap.
+256039 | thumbsdown | Rake of the Sleeper. Thumbs down. | Raked over the coals.
+256039 | meh | Rake of the Sleeper. Rakey. Fine. | Meh. Rake.
+256039 | thumbsup | Rake of the Sleeper! Raking it in! | Thumbs up! Rake-tastic!
+256039 | amazed | WOW! The Rake of the Sleeper rakes in riches! | Amazing! Raking it in!
+256039 | superamazed | RAKE OF THE SLEEPER?! RAKING IN A FORTUNE! | STARS! Dreamy jackpot!
+256044 | sad | Iridescent Insect Carapace. Iridescent, but inexpensive. | Aww. All shimmer.
+256044 | thumbsdown | Iridescent Insect Carapace. Thumbs down. | Buggy.
+256044 | meh | Iridescent Insect Carapace. Shimmery. Fine. | Meh. Carapace.
+256044 | thumbsup | Iridescent Insect Carapace! Shimmering profit! | Thumbs up! So pretty!
+256044 | amazed | WOW! An Iridescent Carapace of real worth! | Amazing! Rainbow riches!
+256044 | superamazed | IRIDESCENT INSECT CARAPACE?! A SHIMMERING JACKPOT! | STARS! Every color of gold!
+256045 | sad | Bloodfly Proboscis. Sucked dry of value. | Sniff. Ew.
+256045 | thumbsdown | Bloodfly Proboscis. Thumbs down. | Bloodsucker.
+256045 | meh | Bloodfly Proboscis. Pointy. Fine. | Meh. Proboscis.
+256045 | thumbsup | Bloodfly Proboscis! Sucked up some profit! | Thumbs up! Buzzing!
+256045 | amazed | WOW! A Bloodfly Proboscis of real worth! | Amazing! Bloody brilliant!
+256045 | superamazed | BLOODFLY PROBOSCIS?! SUCKED UP A JACKPOT! | STARS! Bloody brilliant!
+257135 | sad | Huntress' Kite Shield. Flying low on value. | Aww. Grounded kite.
+257135 | thumbsdown | Huntress' Kite Shield. Thumbs down. | Go fly a kite.
+257135 | meh | Huntress' Kite Shield. Kitey. Fine. | Meh. Shield.
+257135 | thumbsup | Huntress' Kite Shield! Flying high! | Thumbs up! Good hunt!
+257135 | amazed | WOW! A Huntress' Kite Shield of real worth! | Amazing! Soaring value!
+257135 | superamazed | HUNTRESS' KITE SHIELD?! HIGH-FLYING JACKPOT! | STARS! Kite to the stars!
+257224 | sad | Cracked Windstone. Cracked and windless. | Sniff. No breeze.
+257224 | thumbsdown | Cracked Windstone. Thumbs down. | Out of wind.
+257224 | meh | Cracked Windstone. Stony. Fine. | Meh. Stone.
+257224 | thumbsup | Cracked Windstone! Breezy profit! | Thumbs up! Wind in our sails!
+257224 | amazed | WOW! A Windstone of real worth! | Amazing! Whirlwind riches!
+257224 | superamazed | CRACKED WINDSTONE?! A WHIRLWIND JACKPOT! | STARS! Blown away!
+257226 | sad | Lesser Essence of the Four Winds. Lesser value, too. | Aww. Barely a breeze.
+257226 | thumbsdown | Lesser Essence of the Four Winds. Thumbs down. | Blown off.
+257226 | meh | Lesser Essence of the Four Winds. Breezy. Fine. | Meh. Essence.
+257226 | thumbsup | Lesser Essence of the Four Winds! Winds of fortune! | Thumbs up! Breezy!
+257226 | amazed | WOW! A Lesser Essence of greater worth! | Amazing! Whirlwind riches!
+257226 | superamazed | LESSER ESSENCE OF THE FOUR WINDS?! GREATER JACKPOT! | STARS! Blown away!
+258051 | sad | Spittle. Just spit. | Sniff. Ew.
+258051 | thumbsdown | Spittle. Thumbs down. | Spit it out.
+258051 | meh | Spittle. Gross. Fine. | Meh. Spit.
+258051 | thumbsup | Spittle! Spit and polish! | Thumbs up! Gross gains!
+258051 | amazed | WOW! Spittle worth real coin! | Amazing! Liquid assets!
+258051 | superamazed | SPITTLE?! LIQUID GOLD! EW, BUT GOLD! | STARS! The finest spit!
+259460 | sad | Shield, Lordaeron Guard. Guarding poverty. | Aww. Fallen kingdom, fallen price.
+259460 | thumbsdown | Shield, Lordaeron Guard. Thumbs down. | Off duty.
+259460 | meh | Shield, Lordaeron Guard. Sturdy. Fine. | Meh. Shield.
+259460 | thumbsup | Shield, Lordaeron Guard! For Lordaeron! | Thumbs up! Royal guard!
+259460 | amazed | WOW! A Lordaeron Guard Shield of real worth! | Amazing! Royal riches!
+259460 | superamazed | LORDAERON GUARD SHIELD?! FOR THE KING! JACKPOT! | STARS! Royal fortune!
+259990 | sad | Tusk Ring. Tusky and tiny value. | Sniff. Boar-ing.
+259990 | thumbsdown | Tusk Ring. Thumbs down. | Ring-a-ding-dud.
+259990 | meh | Tusk Ring. Ringy. Fine. | Meh. Ring.
+259990 | thumbsup | Tusk Ring! Ring-a-ding! | Thumbs up! Bling!
+259990 | amazed | WOW! A Tusk Ring of real worth! | Amazing! Ringing riches!
+259990 | superamazed | TUSK RING?! THE RING OF FORTUNE! | STARS! Ring-a-ding jackpot!
+260704 | sad | Polished Bronze Safety Goggles. Safely cheap. | Aww. Can't see any value.
+260704 | thumbsdown | Polished Bronze Safety Goggles. Thumbs down. | Fogged up.
+260704 | meh | Polished Bronze Safety Goggles. Safe. Fine. | Meh. Goggles.
+260704 | thumbsup | Polished Bronze Safety Goggles! Safety first, profit second! | Thumbs up! Engineering chic!
+260704 | amazed | WOW! Safety Goggles of real worth! | Amazing! I see riches!
+260704 | superamazed | POLISHED BRONZE SAFETY GOGGLES?! I SEE A JACKPOT! | STARS! Seeing stars through these!
+260927 | sad | Rusted Construct Parts. A fallen construct. Sniff. | Aww. Rest in pieces, friend.
+260927 | thumbsdown | Rusted Construct Parts. Thumbs down. | Rusty remains.
+260927 | meh | Rusted Construct Parts. Spare parts. Meh. | Meh. Could be useful.
+260927 | thumbsup | Rusted Construct Parts! Robot bits! Yes! | Thumbs up! My kind of loot!
+260927 | amazed | WOW! Construct Parts! I could upgrade! | Amazing! Mechanical riches!
+260927 | superamazed | RUSTED CONSTRUCT PARTS?! MY GEARS ARE SPINNING! | STARS! Robot heaven!
+263183 | sad | Sharp Ursera Tooth. Sharp, but cheap. | Sniff. Toothless value.
+263183 | thumbsdown | Sharp Ursera Tooth. Thumbs down. | No bite.
+263183 | meh | Sharp Ursera Tooth. Toothy. Fine. | Meh. Tooth.
+263183 | thumbsup | Sharp Ursera Tooth! Sharp find! | Thumbs up! Toothy treasure!
+263183 | amazed | WOW! A Sharp Tooth of real worth! | Amazing! Big bite!
+263183 | superamazed | SHARP URSERA TOOTH?! RAZOR-SHARP JACKPOT! | STARS! Tooth of fortune!
+263184 | sad | Chipped Ursera Bone. Chipped value. | Aww. Bony.
+263184 | thumbsdown | Chipped Ursera Bone. Thumbs down. | Bad to the bone.
+263184 | meh | Chipped Ursera Bone. Bony. Fine. | Meh. Bone.
+263184 | thumbsup | Chipped Ursera Bone! Bone-anza! | Thumbs up! Nice bone!
+263184 | amazed | WOW! An Ursera Bone of real worth! | Amazing! Bone-afide treasure!
+263184 | superamazed | CHIPPED URSERA BONE?! BONE-ANZA JACKPOT! | STARS! Bone of legend!
+265359 | sad | Novice's Robe. Novice value. | Sniff. Beginner's blues.
+265359 | thumbsdown | Novice's Robe. Thumbs down. | Back to training.
+265359 | meh | Novice's Robe. Basic. Fine. | Meh. Robe.
+265359 | thumbsup | Novice's Robe! Leveling up! | Thumbs up! Good start!
+265359 | amazed | WOW! A Novice's Robe of expert worth! | Amazing! Prodigy!
+265359 | superamazed | NOVICE'S ROBE?! A NOVICE NO MORE! | STARS! Master-class jackpot!
+265360 | sad | Novice's Pants. Novice value. | Aww. Rookie pants.
+265360 | thumbsdown | Novice's Pants. Thumbs down. | Needs practice.
+265360 | meh | Novice's Pants. Basic. Fine. | Meh. Pants.
+265360 | thumbsup | Novice's Pants! Leveling up! | Thumbs up! Promising pants!
+265360 | amazed | WOW! Novice's Pants of expert worth! | Amazing! Prodigy pants!
+265360 | superamazed | NOVICE'S PANTS?! MASTER-CLASS TROUSERS! | STARS! Beginner's jackpot!
+267256 | sad | Field Marshal's Log. Logged: disappointment. | Sniff. Bad report.
+267256 | thumbsdown | Field Marshal's Log. Thumbs down. | Retreat!
+267256 | meh | Field Marshal's Log. Official. Meh. | Meh. Log.
+267256 | thumbsup | Field Marshal's Log! A victory report! | Thumbs up! Promoted!
+267256 | amazed | WOW! The Field Marshal's Log is worth real coin! | Amazing! Medal-worthy!
+267256 | superamazed | FIELD MARSHAL'S LOG?! A GLORIOUS VICTORY! | STARS! Field Marshal of scrap!
+268814 | sad | Sludgy Bits. Sludgy and sad. | Aww. Ew.
+268814 | thumbsdown | Sludgy Bits. Thumbs down. | Sludge.
+268814 | meh | Sludgy Bits. Sludgy. Fine. | Meh. Bits.
+268814 | thumbsup | Sludgy Bits! Sludge money! | Thumbs up! Gross gains!
+268814 | amazed | WOW! Sludgy Bits of real worth! | Amazing! Sludge riches!
+268814 | superamazed | SLUDGY BITS?! SLUDGE OF GOLD! | STARS! The finest sludge!
+268815 | sad | Bone Fragments. Fragments of nothing. | Sniff. Bony.
+268815 | thumbsdown | Bone Fragments. Thumbs down. | Bad to the bone.
+268815 | meh | Bone Fragments. Bony. Fine. | Meh. Bones.
+268815 | thumbsup | Bone Fragments! Bone-anza! | Thumbs up! Nice bits!
+268815 | amazed | WOW! Bone Fragments of real worth! | Amazing! Bone-afide treasure!
+268815 | superamazed | BONE FRAGMENTS?! BONE-ANZA JACKPOT! | STARS! Bones of gold!
+268829 | sad | Chef's Hat. Half-baked value. | Aww. Burnt.
+268829 | thumbsdown | Chef's Hat. Thumbs down. | Overcooked.
+268829 | meh | Chef's Hat. Chefy. Fine. | Meh. Hat.
+268829 | thumbsup | Chef's Hat! Cooking up profit! | Thumbs up! Chef's kiss!
+268829 | amazed | WOW! A Chef's Hat of real worth! | Amazing! Five-star find!
+268829 | superamazed | CHEF'S HAT?! CHEF'S KISS JACKPOT! | STARS! Michelin-star riches!
+269327 | sad | Edge of Oblivion. Oblivious to value. | Sniff. Into the void.
+269327 | thumbsdown | Edge of Oblivion. Thumbs down. | Over the edge.
+269327 | meh | Edge of Oblivion. Edgy. Fine. | Meh. Blade.
+269327 | thumbsup | Edge of Oblivion! Cutting edge! | Thumbs up! Edgy profit!
+269327 | amazed | WOW! The Edge of Oblivion is worth real coin! | Amazing! Cutting-edge riches!
+269327 | superamazed | EDGE OF OBLIVION?! OBLIVIOUSLY RICH! | STARS! On the edge of glory!
+269739 | sad | Bloody Tuft of Fur. Bloody awful. | Aww. Fluffy and grim.
+269739 | thumbsdown | Bloody Tuft of Fur. Thumbs down. | Grim.
+269739 | meh | Bloody Tuft of Fur. Fuzzy. Fine. | Meh. Fur.
+269739 | thumbsup | Bloody Tuft of Fur! Bloody good! | Thumbs up! Fuzzy funds!
+269739 | amazed | WOW! A Tuft of Fur of real worth! | Amazing! Bloody brilliant!
+269739 | superamazed | BLOODY TUFT OF FUR?! BLOODY BRILLIANT JACKPOT! | STARS! Fur of fortune!
+271646 | sad | How to Make Friend. Making friends doesn't make money. | Sniff. Lonely.
+271646 | thumbsdown | How to Make Friend. Thumbs down. | Friendless value.
+271646 | meh | How to Make Friend. Helpful. Meh. | Meh. Book.
+271646 | thumbsup | How to Make Friend! I made a friend: profit! | Thumbs up! Friendly find!
+271646 | amazed | WOW! How to Make Friend is worth real coin! | Amazing! Friends and riches!
+271646 | superamazed | HOW TO MAKE FRIEND?! BEST FRIENDS WITH A JACKPOT! | STARS! Friendship is gold!
+271647 | sad | Once Used Shoe. Used up value. | Aww. One shoe.
+271647 | thumbsdown | Once Used Shoe. Thumbs down. | Hand-me-down.
+271647 | meh | Once Used Shoe. Barely worn. Meh. | Meh. Shoe.
+271647 | thumbsup | Once Used Shoe! Like new! | Thumbs up! Good as new!
+271647 | amazed | WOW! A Once Used Shoe of real worth! | Amazing! Mint condition!
+271647 | superamazed | ONCE USED SHOE?! A ONCE-IN-A-LIFETIME JACKPOT! | STARS! The shoe of fortune!
+271648 | sad | Ogre Tooth Cleaner. Clean, but cheap. | Sniff. Ew.
+271648 | thumbsdown | Ogre Tooth Cleaner. Thumbs down. | Ogre breath.
+271648 | meh | Ogre Tooth Cleaner. Hygienic. Fine. | Meh. Cleaner.
+271648 | thumbsup | Ogre Tooth Cleaner! Sparkling profit! | Thumbs up! Clean find!
+271648 | amazed | WOW! An Ogre Tooth Cleaner of real worth! | Amazing! Sparkling riches!
+271648 | superamazed | OGRE TOOTH CLEANER?! A SPARKLING JACKPOT! | STARS! Ogre-whelming!
+271658 | sad | Thendal Apprentice's Pants. Apprentice value. | Aww. Not much.
+271658 | thumbsdown | Thendal Apprentice's Pants. Thumbs down. | Back to class.
+271658 | meh | Thendal Apprentice's Pants. Basic. Fine. | Meh. Pants.
+271658 | thumbsup | Thendal Apprentice's Pants! Promising! | Thumbs up! Leveling up!
+271658 | amazed | WOW! Thendal Apprentice's Pants of real worth! | Amazing! Master value!
+271658 | superamazed | THENDAL APPRENTICE'S PANTS?! MASTER-CLASS JACKPOT! | STARS! Legendary legwear!
+271662 | sad | Thendal Novice's Pants. Novice value. | Sniff. Rookie pants.
+271662 | thumbsdown | Thendal Novice's Pants. Thumbs down. | Needs training.
+271662 | meh | Thendal Novice's Pants. Basic. Fine. | Meh. Pants.
+271662 | thumbsup | Thendal Novice's Pants! Good start! | Thumbs up! Promising!
+271662 | amazed | WOW! Thendal Novice's Pants of real worth! | Amazing! Expert trousers!
+271662 | superamazed | THENDAL NOVICE'S PANTS?! A NOVICE NO MORE! | STARS! Pants of prophecy!
+271666 | sad | Thendal Survivalist's Pants. Barely surviving value. | Aww. Rough.
+271666 | thumbsdown | Thendal Survivalist's Pants. Thumbs down. | Didn't survive.
+271666 | meh | Thendal Survivalist's Pants. Rugged. Fine. | Meh. Pants.
+271666 | thumbsup | Thendal Survivalist's Pants! Survived and thrived! | Thumbs up! Tough!
+271666 | amazed | WOW! Survivalist's Pants of real worth! | Amazing! Wilderness wealth!
+271666 | superamazed | THENDAL SURVIVALIST'S PANTS?! SURVIVAL JACKPOT! | STARS! Thriving!
+271672 | sad | Thendal Warrior's Pants. Lost the battle. | Sniff. Defeated.
+271672 | thumbsdown | Thendal Warrior's Pants. Thumbs down. | Retreat.
+271672 | meh | Thendal Warrior's Pants. Battle-ready-ish. | Meh. Pants.
+271672 | thumbsup | Thendal Warrior's Pants! Victory pants! | Thumbs up! Battle-tested!
+271672 | amazed | WOW! Warrior's Pants of real worth! | Amazing! Champion trousers!
+271672 | superamazed | THENDAL WARRIOR'S PANTS?! VICTORIOUS JACKPOT! | STARS! Pants of a champion!
+271674 | sad | Grove Scoundrel's Pants. Scoundrelly cheap. | Aww. Sneaky and sad.
+271674 | thumbsdown | Grove Scoundrel's Pants. Thumbs down. | Scoundrel!
+271674 | meh | Grove Scoundrel's Pants. Sneaky. Fine. | Meh. Pants.
+271674 | thumbsup | Grove Scoundrel's Pants! Sneaky profit! | Thumbs up! Rascally good!
+271674 | amazed | WOW! Scoundrel's Pants of real worth! | Amazing! Stolen riches!
+271674 | superamazed | GROVE SCOUNDREL'S PANTS?! THE GREATEST HEIST! | STARS! Scoundrel's jackpot!
+271893 | sad | Bad Rock. A bad rock. Bad. | Sniff. Even the rock is sad.
+271893 | thumbsdown | Bad Rock. Thumbs down. Bad rock. | No, bad rock!
+271893 | meh | Bad Rock. Not that bad. Meh. | Meh. A rock with attitude.
+271893 | thumbsup | Bad Rock! Bad to the bone, good to the vendor! | Thumbs up! Good bad rock!
+271893 | amazed | WOW! The Bad Rock is GOOD! | Amazing! Bad rock, great price!
+271893 | superamazed | BAD ROCK?! THE BEST BAD ROCK EVER! | STARS! Bad rock, good fortune!
+271965 | sad | Jewelcrafting Chisel. Chiseled away the value. | Aww. Blunt.
+271965 | thumbsdown | Jewelcrafting Chisel. Thumbs down. | Chipped.
+271965 | meh | Jewelcrafting Chisel. Crafty. Fine. | Meh. Chisel.
+271965 | thumbsup | Jewelcrafting Chisel! Chiseled profit! | Thumbs up! Gem of a find!
+271965 | amazed | WOW! A Jewelcrafting Chisel of real worth! | Amazing! A gem!
+271965 | superamazed | JEWELCRAFTING CHISEL?! A GEM OF A JACKPOT! | STARS! Sparkling fortune!
+272976 | sad | Bent Wire. Bent value. | Sniff. No spark.
+272976 | thumbsdown | Bent Wire. Thumbs down. | Short circuit.
+272976 | meh | Bent Wire. Wiry. Fine. | Meh. Wire.
+272976 | thumbsup | Bent Wire! Wired for profit! | Thumbs up! My kind of loot!
+272976 | amazed | WOW! A Bent Wire of real worth! | Amazing! Electrifying!
+272976 | superamazed | BENT WIRE?! MY CIRCUITS ARE BUZZING! | STARS! Wired jackpot!
+273822 | sad | Vengeance. My vengeance on low prices. | Aww. Unavenged.
+273822 | thumbsdown | Vengeance. Thumbs down. | Vengeance denied.
+273822 | meh | Vengeance. Vengeful. Fine. | Meh. Revenge.
+273822 | thumbsup | Vengeance! Sweet revenge! | Thumbs up! Avenged!
+273822 | amazed | WOW! Vengeance of real worth! | Amazing! Sweet, sweet revenge!
+273822 | superamazed | VENGEANCE?! REVENGE IS A JACKPOT! | STARS! Vengeance is gold!
+275842 | sad | Fossilized Insect. Fossilized value. | Sniff. Old bug.
+275842 | thumbsdown | Fossilized Insect. Thumbs down. | Extinct value.
+275842 | meh | Fossilized Insect. Old. Fine. | Meh. Fossil.
+275842 | thumbsup | Fossilized Insect! Prehistoric profit! | Thumbs up! Ancient bug!
+275842 | amazed | WOW! A Fossilized Insect of real worth! | Amazing! Museum quality!
+275842 | superamazed | FOSSILIZED INSECT?! A PREHISTORIC JACKPOT! | STARS! Ancient riches!
+275843 | sad | Tuft of Hair. Hairy and humble. | Aww. Not much.
+275843 | thumbsdown | Tuft of Hair. Thumbs down. | Hairy flop.
+275843 | meh | Tuft of Hair. Hairy. Fine. | Meh. Hair.
+275843 | thumbsup | Tuft of Hair! Hair-raising! | Thumbs up! Fuzzy funds!
+275843 | amazed | WOW! A Tuft of Hair of real worth! | Amazing! Hair-raising riches!
+275843 | superamazed | TUFT OF HAIR?! HAIR-RAISING JACKPOT! | STARS! Golden locks!
+275891 | sad | Dwarven Skull. Empty-headed value. | Sniff. Poor dwarf.
+275891 | thumbsdown | Dwarven Skull. Thumbs down. | Bone-headed.
+275891 | meh | Dwarven Skull. Stout. Fine. | Meh. Skull.
+275891 | thumbsup | Dwarven Skull! Stout profit! | Thumbs up! Dwarven treasure!
+275891 | amazed | WOW! A Dwarven Skull of real worth! | Amazing! Dwarven riches!
+275891 | superamazed | DWARVEN SKULL?! A DWARVEN HOARD! | STARS! Stout jackpot!
+275894 | sad | Ghastly Cloth. Ghastly price. | Aww. Spooky and sad.
+275894 | thumbsdown | Ghastly Cloth. Thumbs down. | Ghastly indeed.
+275894 | meh | Ghastly Cloth. Spooky. Fine. | Meh. Cloth.
+275894 | thumbsup | Ghastly Cloth! Ghostly profit! | Thumbs up! Boo-tiful!
+275894 | amazed | WOW! Ghastly Cloth of real worth! | Amazing! Spooky riches!
+275894 | superamazed | GHASTLY CLOTH?! A GHOSTLY JACKPOT! | STARS! Boo-tiful fortune!
+275895 | sad | Fading Echo. Fading value... value... value. | Sniff. Echo... echo... sad.
+275895 | thumbsdown | Fading Echo. Thumbs down. | Faded away.
+275895 | meh | Fading Echo. Echoey. Fine. | Meh. Echo.
+275895 | thumbsup | Fading Echo! Echoing profit! | Thumbs up! It rings true!
+275895 | amazed | WOW! A Fading Echo of real worth! | Amazing! Echoing riches!
+275895 | superamazed | FADING ECHO?! JACKPOT... JACKPOT... JACKPOT! | STARS! It echoes forever!
+275916 | sad | Glaive. A glaive mistake. | Aww. Blunt.
+275916 | thumbsdown | Glaive. Thumbs down. | Grave glaive.
+275916 | meh | Glaive. Pointy. Fine. | Meh. Glaive.
+275916 | thumbsup | Glaive! Glaive-tastic! | Thumbs up! Sharp!
+275916 | amazed | WOW! A Glaive of real worth! | Amazing! Glaive-ly impressive!
+275916 | superamazed | GLAIVE?! A GLAIVE-TASTIC JACKPOT! | STARS! You are not prepared for this value!
+275939 | sad | Arcane Fragment. Arcane, but cheap. | Sniff. No magic.
+275939 | thumbsdown | Arcane Fragment. Thumbs down. | Fizzled.
+275939 | meh | Arcane Fragment. Magic-ish. Fine. | Meh. Fragment.
+275939 | thumbsup | Arcane Fragment! Arcane profit! | Thumbs up! Magical!
+275939 | amazed | WOW! An Arcane Fragment of real worth! | Amazing! Arcane riches!
+275939 | superamazed | ARCANE FRAGMENT?! ARCANE JACKPOT! | STARS! Pure magic!
+275940 | sad | Solidified Mana Shard. Solidly cheap. | Aww. Low mana.
+275940 | thumbsdown | Solidified Mana Shard. Thumbs down. | Out of mana.
+275940 | meh | Solidified Mana Shard. Sparkly. Fine. | Meh. Shard.
+275940 | thumbsup | Solidified Mana Shard! Solid profit! | Thumbs up! Full mana!
+275940 | amazed | WOW! A Mana Shard of real worth! | Amazing! Magical riches!
+275940 | superamazed | SOLIDIFIED MANA SHARD?! SOLID GOLD JACKPOT! | STARS! Infinite mana!
+276101 | sad | Zizplink's Grocery List. Nothing valuable on it. | Sniff. Milk, eggs, sadness.
+276101 | thumbsdown | Zizplink's Grocery List. Thumbs down. | Out of stock.
+276101 | meh | Zizplink's Grocery List. Groceries. Meh. | Meh. A list.
+276101 | thumbsup | Zizplink's Grocery List! Shopping spree! | Thumbs up! Good list!
+276101 | amazed | WOW! Zizplink's Grocery List is worth real coin! | Amazing! Gourmet!
+276101 | superamazed | ZIZPLINK'S GROCERY LIST?! ITEM ONE: JACKPOT! | STARS! Shopping for gold!
+276158 | sad | Crystallized Shard. Crystallized poverty. | Aww. Not shiny enough.
+276158 | thumbsdown | Crystallized Shard. Thumbs down. | Shattered.
+276158 | meh | Crystallized Shard. Sparkly. Fine. | Meh. Shard.
+276158 | thumbsup | Crystallized Shard! Crystal clear profit! | Thumbs up! Sparkly!
+276158 | amazed | WOW! A Crystallized Shard of real worth! | Amazing! Crystal riches!
+276158 | superamazed | CRYSTALLIZED SHARD?! CRYSTAL CLEAR JACKPOT! | STARS! Sparkling fortune!
+276160 | sad | Mana Fragment. Low mana, low value. | Sniff. Fizzled.
+276160 | thumbsdown | Mana Fragment. Thumbs down. | Out of mana.
+276160 | meh | Mana Fragment. Magic-ish. Fine. | Meh. Fragment.
+276160 | thumbsup | Mana Fragment! Mana-tastic! | Thumbs up! Magical!
+276160 | amazed | WOW! A Mana Fragment of real worth! | Amazing! Arcane riches!
+276160 | superamazed | MANA FRAGMENT?! FULL MANA JACKPOT! | STARS! Pure magic!
+276909 | sad | Corrupted Cat Figurine. Corrupted value. | Aww. Bad kitty.
+276909 | thumbsdown | Corrupted Cat Figurine. Thumbs down. | Hiss.
+276909 | meh | Corrupted Cat Figurine. Spooky kitty. Fine. | Meh. Kitty.
+276909 | thumbsup | Corrupted Cat Figurine! Purr-fectly profitable! | Thumbs up! Meow!
+276909 | amazed | WOW! A Corrupted Cat of real worth! | Amazing! Purr-fect riches!
+276909 | superamazed | CORRUPTED CAT FIGURINE?! THE CAT'S MEOW! | STARS! Purr-fect jackpot!
+278029 | sad | Dark Purple Berries. Berry cheap. | Sniff. Sour.
+278029 | thumbsdown | Dark Purple Berries. Thumbs down. | Berry bad.
+278029 | meh | Dark Purple Berries. Berry okay. | Meh. Berries.
+278029 | thumbsup | Dark Purple Berries! Berry good! | Thumbs up! Juicy profit!
+278029 | amazed | WOW! Purple Berries of berry real worth! | Amazing! Berry rich!
+278029 | superamazed | DARK PURPLE BERRIES?! BERRY BIG JACKPOT! | STARS! Berry legendary!
+278796 | sad | Condensed Elemental Fragment. Condensed sadness. | Aww. No spark.
+278796 | thumbsdown | Condensed Elemental Fragment. Thumbs down. | Elementally sad.
+278796 | meh | Condensed Elemental Fragment. Elemental-ish. | Meh. Fragment.
+278796 | thumbsup | Condensed Elemental Fragment! Elemental profit! | Thumbs up! Potent!
+278796 | amazed | WOW! An Elemental Fragment of real worth! | Amazing! Elemental riches!
+278796 | superamazed | CONDENSED ELEMENTAL FRAGMENT?! ELEMENTAL JACKPOT! | STARS! The power of riches!
+278797 | sad | Crystallized Elemental Shard. Crystallized poverty. | Sniff. No spark.
+278797 | thumbsdown | Crystallized Elemental Shard. Thumbs down. | Shattered.
+278797 | meh | Crystallized Elemental Shard. Sparkly. Fine. | Meh. Shard.
+278797 | thumbsup | Crystallized Elemental Shard! Crystal clear profit! | Thumbs up! Elemental!
+278797 | amazed | WOW! An Elemental Shard of real worth! | Amazing! Crystal riches!
+278797 | superamazed | CRYSTALLIZED ELEMENTAL SHARD?! ELEMENTAL JACKPOT! | STARS! Crystal clear fortune!
+279023 | sad | Inert Potion. Inert value. | Aww. Does nothing.
+279023 | thumbsdown | Inert Potion. Thumbs down. | No effect.
+279023 | meh | Inert Potion. Inert. Fine. | Meh. Potion.
+279023 | thumbsup | Inert Potion! Potent profit! | Thumbs up! Bottoms up!
+279023 | amazed | WOW! An Inert Potion of real worth! | Amazing! Liquid riches!
+279023 | superamazed | INERT POTION?! A POTION OF JACKPOT! | STARS! Elixir of fortune!
+279046 | sad | Cracked Crab Pincer. Cracked value. | Sniff. Crabby.
+279046 | thumbsdown | Cracked Crab Pincer. Thumbs down. | Crabby about it.
+279046 | meh | Cracked Crab Pincer. Pinchy. Fine. | Meh. Pincer.
+279046 | thumbsup | Cracked Crab Pincer! Snappy find! | Thumbs up! Not crabby at all!
+279046 | amazed | WOW! A Crab Pincer of real worth! | Amazing! Pinch me!
+279046 | superamazed | CRACKED CRAB PINCER?! PINCH ME, IT'S A JACKPOT! | STARS! Crab-tastic!
+281149 | sad | Memories of Valor. Memories, but no money. | Aww. Bittersweet.
+281149 | thumbsdown | Memories of Valor. Thumbs down. | Forgettable.
+281149 | meh | Memories of Valor. Nostalgic. Meh. | Meh. Memories.
+281149 | thumbsup | Memories of Valor! Valorous profit! | Thumbs up! Good memories!
+281149 | amazed | WOW! Memories of Valor of real worth! | Amazing! Glorious memories!
+281149 | superamazed | MEMORIES OF VALOR?! A MEMORABLE JACKPOT! | STARS! I'll never forget this!
+281328 | sad | Valory Family Crest. Crest-fallen. | Sniff. Not much.
+281328 | thumbsdown | Valory Family Crest. Thumbs down. | Fallen family.
+281328 | meh | Valory Family Crest. Noble-ish. Fine. | Meh. Crest.
+281328 | thumbsup | Valory Family Crest! Noble find! | Thumbs up! Family treasure!
+281328 | amazed | WOW! The Valory Family Crest of real worth! | Amazing! Noble riches!
+281328 | superamazed | VALORY FAMILY CREST?! A NOBLE JACKPOT! | STARS! Family fortune!
+282046 | sad | Gnome Skull. Small skull, small value. | Aww. Poor gnome.
+282046 | thumbsdown | Gnome Skull. Thumbs down. | Gnome-thing special.
+282046 | meh | Gnome Skull. Gnomish. Fine. | Meh. Skull.
+282046 | thumbsup | Gnome Skull! Gnome-tastic! | Thumbs up! Small but valuable!
+282046 | amazed | WOW! A Gnome Skull of real worth! | Amazing! Gnome-enal!
+282046 | superamazed | GNOME SKULL?! GNOME-ENAL JACKPOT! | STARS! Gnome sweet gnome!
+282559 | sad | Fallen Adventurer's Femur. Fallen value. | Sniff. Poor adventurer.
+282559 | thumbsdown | Fallen Adventurer's Femur. Thumbs down. | Bad to the bone.
+282559 | meh | Fallen Adventurer's Femur. Bony. Fine. | Meh. Femur.
+282559 | thumbsup | Fallen Adventurer's Femur! Adventurous profit! | Thumbs up! Bone-anza!
+282559 | amazed | WOW! An Adventurer's Femur of real worth! | Amazing! Adventure pays!
+282559 | superamazed | FALLEN ADVENTURER'S FEMUR?! AN ADVENTUROUS JACKPOT! | STARS! Legendary bone!
+284072 | sad | Scarlet Judge's Mace. Judged: cheap. | Aww. Guilty of low value.
+284072 | thumbsdown | Scarlet Judge's Mace. Thumbs down. | Verdict: no.
+284072 | meh | Scarlet Judge's Mace. Judgy. Fine. | Meh. Mace.
+284072 | thumbsup | Scarlet Judge's Mace! Verdict: good! | Thumbs up! Justice!
+284072 | amazed | WOW! A Scarlet Judge's Mace of real worth! | Amazing! Court approved!
+284072 | superamazed | SCARLET JUDGE'S MACE?! THE VERDICT: JACKPOT! | STARS! Case closed, we're rich!

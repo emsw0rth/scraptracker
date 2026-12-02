@@ -17,15 +17,36 @@ local TEXTURES = {
     thinking = MEDIA .. "thinking",
 }
 
--- Price tiers in copper (per item, not per stack). Each face starts at its
--- threshold; anything below THUMBSDOWN_FROM (or unsellable) is sad.
--- Keep these in sync with tools/build_lines.py.
-local PRICE_TIERS = {
-    { from = 10000, face = "superamazed" }, -- 1 gold and up
-    { from = 5000,  face = "amazed" },      -- 50 silver to 1 gold
-    { from = 2500,  face = "thumbsup" },    -- 25 to 50 silver
-    { from = 1000,  face = "meh" },         -- 10 to 25 silver
-    { from = 500,   face = "thumbsdown" },  -- 5 to 10 silver
+-- Scrappie judges each find against the most valuable junk this character has
+-- looted so far: percent = item price / best price * 100. Each face starts at
+-- its "from" percent; anything lower (or unsellable) is sad. Beating the best
+-- item makes him fall in love. A level 5 is thrilled by a few silver; a level
+-- 60 with a 2 gold axe in the history is not.
+local HIGH_BEST = 15000 -- 1.5 gold: from here on the "high" tiers are used
+local TIERS = {
+    normal = { -- best item so far is under 1.5 gold
+        { from = 91, face = "superamazed" },
+        { from = 66, face = "amazed" },
+        { from = 51, face = "thumbsup" },
+        { from = 36, face = "meh" },
+        { from = 16, face = "thumbsdown" },
+    },
+    high = { -- best item so far is 1.5 gold or more
+        { from = 76, face = "superamazed" },
+        { from = 46, face = "amazed" },
+        { from = 33, face = "thumbsup" },
+        { from = 10, face = "meh" },
+        { from = 5,  face = "thumbsdown" },
+    },
+}
+
+-- Said (with the in-love face) when a find beats every item looted before.
+local NEW_BEST_LINES = {
+    "Wow, that %item% is the most valuable item we've found so far!",
+    "A new record! %item% is the best scrap we've ever found!",
+    "%item%! %price% each! That's our most valuable find yet!",
+    "My heart-gear is spinning! %item% beats everything we've looted before!",
+    "New personal best! %item% goes straight to the top of the pile!",
 }
 
 -- Items Scrappie is simply in love with, whatever they sell for.
@@ -94,16 +115,25 @@ end
 -- Emotions and speech
 ---------------------------------------------------------------------------
 -- price: copper per item, 0 = can't be sold, nil = unknown.
+-- best: the most valuable item price looted before this one (0 = none yet).
+-- Returns the face, and true as a second value when the item is a new best.
 -- Unknown prices (an item missing from the bundled data and not yet cached by
--- the game) get "thinking"; everything else follows the price tiers.
-local function EmotionFor(itemID, price)
+-- the game) get "thinking"; everything else follows the tiers above.
+local function EmotionFor(itemID, price, best)
     if INLOVE_ITEMS[itemID] then
         return "inlove"
     elseif price == nil then
         return "thinking"
+    elseif price == 0 then
+        return "sad"
     end
-    for _, tier in ipairs(PRICE_TIERS) do
-        if price >= tier.from then
+    best = best or 0
+    if price > best then
+        return "inlove", true
+    end
+    local percent = price / best * 100
+    for _, tier in ipairs(best >= HIGH_BEST and TIERS.high or TIERS.normal) do
+        if percent >= tier.from then
             return tier.face
         end
     end
@@ -207,50 +237,64 @@ local function Say(text)
     end)
 end
 
-local lastLineIndex = {} -- itemID -> index of the line Scrappie said last time
+local lastLine = {} -- pool -> the line Scrappie said from it last time
 
--- Pick one of the item's lines at random, never the same one twice in a row.
-local function PickLine(itemID, name, price, emotion)
-    local lines = ns.ScrappieLines and ns.ScrappieLines[itemID]
-    if lines and #lines > 0 then
-        local index = math.random(#lines)
-        if #lines > 1 and index == lastLineIndex[itemID] then
-            index = index % #lines + 1
-        end
-        lastLineIndex[itemID] = index
-        return lines[index]
+-- Pick a line from a pool at random, never the same one twice in a row.
+local function PickFrom(pool)
+    local index = math.random(#pool)
+    if #pool > 1 and pool[index] == lastLine[pool] then
+        index = index % #pool + 1
     end
-    local pool = GENERIC_LINES[emotion]
-    local line = pool[math.random(#pool)]
+    lastLine[pool] = pool[index]
+    return pool[index]
+end
+
+-- The item's own lines for this face if it has them, otherwise the generic ones.
+-- %item% and %price% are filled in either way.
+local function PickLine(itemID, name, price, emotion, newBest)
+    local pool
+    if newBest then
+        pool = NEW_BEST_LINES
+    else
+        local lines = ns.ScrappieLines and ns.ScrappieLines[itemID]
+        pool = lines and lines[emotion]
+        if not pool or #pool == 0 then
+            pool = GENERIC_LINES[emotion]
+        end
+    end
+    local line = PickFrom(pool)
     line = line:gsub("%%item%%", function() return name or "that" end)
     line = line:gsub("%%price%%", function() return ns.FormatMoney(price) end)
     return line
 end
 
-local function React(itemID, name, price)
+local function React(itemID, name, price, best)
     if not scrappie or not db().shown then
         return
     end
-    local emotion = EmotionFor(itemID, price)
+    local emotion, newBest = EmotionFor(itemID, price, best)
     SetEmotion(emotion)
-    Say(PickLine(itemID, name, price, emotion))
+    Say(PickLine(itemID, name, price, emotion, newBest))
 end
 
--- Called by Core for every junk item looted. Loot that arrives together (one
--- corpse, several items) is batched so Scrappie reacts once, to the best item.
-function ns.ScrappieOnLoot(itemID, name, price)
-    local candidate = { itemID = itemID, name = name, price = price }
+-- Called by Core for every junk item looted, with the best price looted before
+-- it. Loot that arrives together (one corpse, several items) is batched so
+-- Scrappie reacts once, to the most valuable item, judged against the best
+-- price from before the batch.
+function ns.ScrappieOnLoot(itemID, name, price, best)
+    local candidate = { itemID = itemID, name = name, price = price, best = best }
     if pending then
         if (price or 0) > (pending.price or 0) then
+            candidate.best = pending.best
             pending = candidate
         end
         return
     end
     pending = candidate
     C_Timer.After(BATCH_SECONDS, function()
-        local best = pending
+        local loot = pending
         pending = nil
-        React(best.itemID, best.name, best.price)
+        React(loot.itemID, loot.name, loot.price, loot.best)
     end)
 end
 
@@ -434,7 +478,9 @@ function ns.ScrappieCommand(arg)
         SetFace(currentEmotion)
         Print("Scrappie is now facing " .. (settings.flipped and "the other way." or "his usual way."))
     elseif cmd == "test" then
-        local itemID = tonumber(rest) or 13819 -- Balanced War Axe
+        local idArg, bestArg = rest:match("^(%S*)%s*(%S*)")
+        local itemID = tonumber(idArg) or 13819 -- Balanced War Axe
+        local best = tonumber(bestArg) or ns.GetBestPrice()
         local name, _, _, _, _, _, _, _, _, _, sellPrice = GetItemInfo(itemID)
         local price = sellPrice
         if not name then
@@ -444,7 +490,10 @@ function ns.ScrappieCommand(arg)
             settings.shown = true
             scrappie:Show()
         end
-        React(itemID, name or ("item " .. itemID), price)
+        local emotion = EmotionFor(itemID, price, best)
+        Print(string.format("Testing %s (%s) against a best of %s: %s.", name or ("item " .. itemID),
+            ns.FormatMoney(price), ns.FormatMoney(best), emotion))
+        React(itemID, name or ("item " .. itemID), price, best)
     else
         Print("Unknown Scrappie command. Type /scrap help for the list.")
     end

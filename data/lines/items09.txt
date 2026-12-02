@@ -1,0 +1,361 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+5364 | sad | Dry Salt Lick. Salty about this price. | Sniff. Licked clean of value.
+5364 | thumbsdown | Dry Salt Lick. Thumbs down. | Salty disappointment.
+5364 | meh | Dry Salt Lick. Salty. Fine. | Meh. Salt.
+5364 | thumbsup | Dry Salt Lick! Worth its salt! | Thumbs up! Salty savings!
+5364 | amazed | WOW! A Salt Lick worth its salt! | Amazing! Salty riches!
+5364 | superamazed | DRY SALT LICK?! WORTH ITS WEIGHT IN SALT AND GOLD! | STARS! Salt of the earth!
+5367 | sad | Primitive Rock Tool. Primitive price. | Aww. Stone age junk.
+5367 | thumbsdown | Primitive Rock Tool. Thumbs down. | Ug. No good.
+5367 | meh | Primitive Rock Tool. Ug. Okay. | Meh. Rock tool.
+5367 | thumbsup | Primitive Rock Tool! Rock on! | Thumbs up! Ug like!
+5367 | amazed | WOW! A Rock Tool of real worth! | Amazing! Prehistoric profit!
+5367 | superamazed | PRIMITIVE ROCK TOOL?! UG! UG! JACKPOT! | STARS! Stone age riches!
+5368 | sad | Empty Wallet. Empty. Just like it says. | Sniff. Story of my life.
+5368 | thumbsdown | Empty Wallet. Thumbs down. | Empty wallet, empty hopes.
+5368 | meh | Empty Wallet. Empty, but sellable. | Meh. Ironic.
+5368 | thumbsup | Empty Wallet! Worth more than it holds! | Thumbs up! Wallet-tastic!
+5368 | amazed | WOW! An Empty Wallet full of value! | Amazing! Ironic riches!
+5368 | superamazed | EMPTY WALLET?! IT'S WORTH A FORTUNE! THE IRONY! | STARS! Fill it with the profits!
+5369 | sad | Gnawed Bone. Gnawed down to nothing. | Aww. Chewed up value.
+5369 | thumbsdown | Gnawed Bone. Thumbs down. | Bad to the bone.
+5369 | meh | Gnawed Bone. Chewy. Fine. | Meh. Bone.
+5369 | thumbsup | Gnawed Bone! Bone-anza! | Thumbs up! Chewy profit!
+5369 | amazed | WOW! A Gnawed Bone of real worth! | Amazing! Bone-afide treasure!
+5369 | superamazed | GNAWED BONE?! BONE-ANZA JACKPOT! | STARS! The best bone ever!
+5370 | sad | Bent Spoon. Bent value. | Sniff. Spoon-fed sadness.
+5370 | thumbsdown | Bent Spoon. Thumbs down. | Bent out of shape.
+5370 | meh | Bent Spoon. Spoony. Fine. | Meh. Spoon.
+5370 | thumbsup | Bent Spoon! Spoon-tacular! | Thumbs up! Stir it up!
+5370 | amazed | WOW! A Bent Spoon of real worth! | Amazing! Silver spoon!
+5370 | superamazed | BENT SPOON?! BORN WITH A SILVER SPOON! | STARS! Spoon-tacular jackpot!
+5371 | sad | Piece of Coral. Coral-ly cheap. | Aww. Reefed.
+5371 | thumbsdown | Piece of Coral. Thumbs down. | Sunk.
+5371 | meh | Piece of Coral. Pretty-ish. | Meh. Coral.
+5371 | thumbsup | Piece of Coral! Reef-tastic! | Thumbs up! Ocean treasure!
+5371 | amazed | WOW! A Piece of Coral of real worth! | Amazing! Sea riches!
+5371 | superamazed | PIECE OF CORAL?! TREASURE OF THE DEEP! | STARS! Reef jackpot!
+5374 | sad | Small Pocket Watch. Time's up on its value. | Sniff. Tick tock, sad o'clock.
+5374 | thumbsdown | Small Pocket Watch. Thumbs down. | Watch out, it's cheap.
+5374 | meh | Small Pocket Watch. Ticks. Fine. | Meh. Watch.
+5374 | thumbsup | Small Pocket Watch! Right on time! | Thumbs up! Timely find!
+5374 | amazed | WOW! A Pocket Watch of real worth! | Amazing! Time is money!
+5374 | superamazed | SMALL POCKET WATCH?! IT'S JACKPOT O'CLOCK! | STARS! Timeless treasure!
+5375 | sad | Scratching Stick. Scratch that, it's cheap. | Aww. Itchy.
+5375 | thumbsdown | Scratching Stick. Thumbs down. | Doesn't scratch the itch.
+5375 | meh | Scratching Stick. Scratchy. Fine. | Meh. Stick.
+5375 | thumbsup | Scratching Stick! Scratches the itch! | Thumbs up! Ahh, relief!
+5375 | amazed | WOW! A Scratching Stick of real worth! | Amazing! Itch-tastic!
+5375 | superamazed | SCRATCHING STICK?! SCRATCH-CARD JACKPOT! | STARS! The perfect scratch!
+5376 | sad | Broken Mirror. Seven years of bad prices. | Sniff. Bad luck.
+5376 | thumbsdown | Broken Mirror. Thumbs down. | Reflecting on my choices.
+5376 | meh | Broken Mirror. I can see myself. Partly. | Meh. Shards.
+5376 | thumbsup | Broken Mirror! Looking good! | Thumbs up! Reflective profit!
+5376 | amazed | WOW! A Broken Mirror reflecting riches! | Amazing! Mirror, mirror!
+5376 | superamazed | BROKEN MIRROR?! SEVEN YEARS OF GOOD LUCK! | STARS! I see a fortune!
+5377 | sad | Scallop Shell. Scallop-ed value. | Aww. Shell shocked.
+5377 | thumbsdown | Scallop Shell. Thumbs down. | Shell of disappointment.
+5377 | meh | Scallop Shell. Shelly. Fine. | Meh. Shell.
+5377 | thumbsup | Scallop Shell! Shell-ebrate! | Thumbs up! Pretty shell!
+5377 | amazed | WOW! A Scallop Shell of real worth! | Amazing! Ocean treasure!
+5377 | superamazed | SCALLOP SHELL?! SHELL-EBRATION TIME! | STARS! Treasure of the tides!
+5379 | sad | Boot Knife. Booted from value. | Sniff. Hidden and cheap.
+5379 | thumbsdown | Boot Knife. Thumbs down. | Kick it out.
+5379 | meh | Boot Knife. Sneaky. Fine. | Meh. Knife.
+5379 | thumbsup | Boot Knife! Sneaky good! | Thumbs up! Hidden treasure!
+5379 | amazed | WOW! A Boot Knife of real worth! | Amazing! Stashed riches!
+5379 | superamazed | BOOT KNIFE?! THE SNEAKIEST JACKPOT! | STARS! Kicking it!
+5427 | sad | Crude Pocket Watch. Crude time, crude price. | Aww. Tick... tock... sigh.
+5427 | thumbsdown | Crude Pocket Watch. Thumbs down. | Running late on value.
+5427 | meh | Crude Pocket Watch. Ticks, mostly. | Meh. Watch.
+5427 | thumbsup | Crude Pocket Watch! Right on time! | Thumbs up! Timely!
+5427 | amazed | WOW! A Crude Watch of real worth! | Amazing! Time is money!
+5427 | superamazed | CRUDE POCKET WATCH?! IT'S JACKPOT TIME! | STARS! Timeless!
+5428 | sad | An Exotic Cookbook. Exotic recipes, boring price. | Sniff. Half-baked.
+5428 | thumbsdown | An Exotic Cookbook. Thumbs down. | Recipe for disappointment.
+5428 | meh | An Exotic Cookbook. Tasty-ish. | Meh. Recipes.
+5428 | thumbsup | An Exotic Cookbook! Recipe for success! | Thumbs up! Delicious!
+5428 | amazed | WOW! An Exotic Cookbook of real worth! | Amazing! Five-star find!
+5428 | superamazed | AN EXOTIC COOKBOOK?! A RECIPE FOR RICHES! | STARS! Michelin-star jackpot!
+5429 | sad | A Pretty Rock. Pretty, but poor. | Aww. Just a pretty face.
+5429 | thumbsdown | A Pretty Rock. Thumbs down. | Pretty disappointing.
+5429 | meh | A Pretty Rock. Pretty. Fine. | Meh. Pretty rock.
+5429 | thumbsup | A Pretty Rock! Pretty profitable! | Thumbs up! Rock on!
+5429 | amazed | WOW! A Pretty Rock of pretty worth! | Amazing! Pretty amazing!
+5429 | superamazed | A PRETTY ROCK?! PRETTY MUCH A JACKPOT! | STARS! The prettiest rock!
+5430 | sad | Intricate Bauble. Intricate, but inexpensive. | Sniff. Fiddly and frugal.
+5430 | thumbsdown | Intricate Bauble. Thumbs down. | Bauble-ish.
+5430 | meh | Intricate Bauble. Fiddly. Fine. | Meh. Bauble.
+5430 | thumbsup | Intricate Bauble! Bauble-tastic! | Thumbs up! Intricate income!
+5430 | amazed | WOW! An Intricate Bauble of real worth! | Amazing! Bauble of riches!
+5430 | superamazed | INTRICATE BAUBLE?! THE BAUBLE OF FORTUNE! | STARS! Intricately incredible!
+5431 | sad | Empty Hip Flask. Empty, like my spirit. | Aww. Not a drop.
+5431 | thumbsdown | Empty Hip Flask. Thumbs down. | Dry spell.
+5431 | meh | Empty Hip Flask. Empty. Fine. | Meh. Flask.
+5431 | thumbsup | Empty Hip Flask! Cheers! | Thumbs up! Bottoms up!
+5431 | amazed | WOW! An Empty Flask full of value! | Amazing! Cheers to riches!
+5431 | superamazed | EMPTY HIP FLASK?! A TOAST TO THE JACKPOT! | STARS! Cheers!
+5432 | sad | Hickory Pipe. Up in smoke. | Sniff. Puff of nothing.
+5432 | thumbsdown | Hickory Pipe. Thumbs down. | Pipe dream.
+5432 | meh | Hickory Pipe. Puffy. Fine. | Meh. Pipe.
+5432 | thumbsup | Hickory Pipe! Pipe-tastic! | Thumbs up! Smokin'!
+5432 | amazed | WOW! A Hickory Pipe of real worth! | Amazing! Smokin' value!
+5432 | superamazed | HICKORY PIPE?! THIS IS NO PIPE DREAM! | STARS! Smokin' jackpot!
+5433 | sad | Rag Doll. Ragged and sad. Like me. | Aww. Poor dolly.
+5433 | thumbsdown | Rag Doll. Thumbs down. | Raggedy.
+5433 | meh | Rag Doll. Cute. Fine. | Meh. Dolly.
+5433 | thumbsup | Rag Doll! Dolled up! | Thumbs up! Cute and costly!
+5433 | amazed | WOW! A Rag Doll of real worth! | Amazing! Rags to riches!
+5433 | superamazed | RAG DOLL?! RAGS TO RICHES! | STARS! The dolliest jackpot!
+5435 | sad | Shiny Dinglehopper. Shiny, but cheap. | Sniff. Fork it.
+5435 | thumbsdown | Shiny Dinglehopper. Thumbs down. | Dingle-flopper.
+5435 | meh | Shiny Dinglehopper. Shiny. Fine. | Meh. A fork, basically.
+5435 | thumbsup | Shiny Dinglehopper! Dingle-tastic! | Thumbs up! Shiny!
+5435 | amazed | WOW! A Shiny Dinglehopper of real worth! | Amazing! So shiny!
+5435 | superamazed | SHINY DINGLEHOPPER?! THE SHINIEST DINGLEHOPPER! | STARS! Dingle-jackpot!
+5446 | sad | Broken Elemental Bracer. Broken elements, broken price. | Aww. No spark.
+5446 | thumbsdown | Broken Elemental Bracer. Thumbs down. | Elementally sad.
+5446 | meh | Broken Elemental Bracer. Elemental-ish. | Meh. Bracer.
+5446 | thumbsup | Broken Elemental Bracer! Elementally good! | Thumbs up! Elemental!
+5446 | amazed | WOW! An Elemental Bracer of real worth! | Amazing! Elemental riches!
+5446 | superamazed | BROKEN ELEMENTAL BRACER?! ELEMENTAL JACKPOT! | STARS! The power of riches!
+5447 | sad | Damaged Elemental Bracer. Damaged value. | Sniff. Fizzled.
+5447 | thumbsdown | Damaged Elemental Bracer. Thumbs down. | Damaged goods.
+5447 | meh | Damaged Elemental Bracer. Damaged. Fine. | Meh. Bracer.
+5447 | thumbsup | Damaged Elemental Bracer! Still elemental! | Thumbs up! Nice!
+5447 | amazed | WOW! A Damaged Bracer of real worth! | Amazing! Elemental riches!
+5447 | superamazed | DAMAGED ELEMENTAL BRACER?! ELEMENTALLY AMAZING! | STARS! Elemental jackpot!
+5448 | sad | Fractured Elemental Bracer. Fractured hopes. | Aww. Cracked.
+5448 | thumbsdown | Fractured Elemental Bracer. Thumbs down. | Fractured value.
+5448 | meh | Fractured Elemental Bracer. Cracked. Fine. | Meh. Bracer.
+5448 | thumbsup | Fractured Elemental Bracer! Elemental! | Thumbs up! Nice crack!
+5448 | amazed | WOW! A Fractured Bracer of real worth! | Amazing! Elemental riches!
+5448 | superamazed | FRACTURED ELEMENTAL BRACER?! ELEMENTAL JACKPOT! | STARS! Cracking good!
+5451 | sad | Crushed Elemental Bracer. Crushed hopes. | Sniff. Flat value.
+5451 | thumbsdown | Crushed Elemental Bracer. Thumbs down. | Crushed.
+5451 | meh | Crushed Elemental Bracer. Crushed. Fine. | Meh. Bracer.
+5451 | thumbsup | Crushed Elemental Bracer! Crushing it! | Thumbs up! Elemental!
+5451 | amazed | WOW! A Crushed Bracer of real worth! | Amazing! Crushing riches!
+5451 | superamazed | CRUSHED ELEMENTAL BRACER?! CRUSHING THE CHARTS! | STARS! Elemental jackpot!
+5506 | sad | Beady Eye Stalk. Beady, and bleak. | Aww. Eye-rolling.
+5506 | thumbsdown | Beady Eye Stalk. Thumbs down. | Eww.
+5506 | meh | Beady Eye Stalk. Stalky. Fine. | Meh. Eye.
+5506 | thumbsup | Beady Eye Stalk! Eye-catching! | Thumbs up! Good eye!
+5506 | amazed | WOW! A Beady Eye Stalk of real worth! | Amazing! Eye-popping!
+5506 | superamazed | BEADY EYE STALK?! EYE-POPPING JACKPOT! | STARS! Seeing stars!
+5516 | sad | Threshadon Fang. Big fang, small value. | Sniff. Toothless.
+5516 | thumbsdown | Threshadon Fang. Thumbs down. | No bite.
+5516 | meh | Threshadon Fang. Fangy. Fine. | Meh. Fang.
+5516 | thumbsup | Threshadon Fang! Fang-tastic! | Thumbs up! Deep sea bite!
+5516 | amazed | WOW! A Threshadon Fang of real worth! | Amazing! Monster riches!
+5516 | superamazed | THRESHADON FANG?! A MONSTER JACKPOT! | STARS! Deep sea treasure!
+5529 | sad | Tomb Dust. Dust to dust. | Aww. Dusty and dismal.
+5529 | thumbsdown | Tomb Dust. Thumbs down. | Bites the dust.
+5529 | meh | Tomb Dust. Dusty. Fine. | Meh. Dust.
+5529 | thumbsup | Tomb Dust! Dusty riches! | Thumbs up! Spooky profit!
+5529 | amazed | WOW! Tomb Dust of real worth! | Amazing! Gold dust!
+5529 | superamazed | TOMB DUST?! GOLD DUST! | STARS! Treasure from the tomb!
+5566 | sad | Broken Antler. Broken value. | Sniff. Snapped.
+5566 | thumbsdown | Broken Antler. Thumbs down. | Oh deer.
+5566 | meh | Broken Antler. Antlery. Fine. | Meh. Antler.
+5566 | thumbsup | Broken Antler! Oh deer, that's good! | Thumbs up! Nice rack!
+5566 | amazed | WOW! A Broken Antler of real worth! | Amazing! Deer-ly valuable!
+5566 | superamazed | BROKEN ANTLER?! OH DEER, A JACKPOT! | STARS! Antler of legend!
+5567 | sad | Silver Hook. Silver, but not much silver. | Aww. Off the hook.
+5567 | thumbsdown | Silver Hook. Thumbs down. | Nothing hooked.
+5567 | meh | Silver Hook. Hooky. Fine. | Meh. Hook.
+5567 | thumbsup | Silver Hook! Hooked a good one! | Thumbs up! Reel it in!
+5567 | amazed | WOW! A Silver Hook that hooked a fortune! | Amazing! Big catch!
+5567 | superamazed | SILVER HOOK?! HOOKED THE JACKPOT! | STARS! Catch of the century!
+5569 | sad | Seaweed. Wet and worthless. | Sniff. Slimy.
+5569 | thumbsdown | Seaweed. Thumbs down. | Sea-weed out.
+5569 | meh | Seaweed. Salty. Fine. | Meh. Seaweed.
+5569 | thumbsup | Seaweed! Sea-riously good! | Thumbs up! Ocean profit!
+5569 | amazed | WOW! Seaweed of real worth! | Amazing! Sea treasure!
+5569 | superamazed | SEAWEED?! SEA-RIOUSLY A JACKPOT! | STARS! Treasure of the tides!
+5601 | sad | Hatched Egg Sac. Empty sac, empty value. | Aww. Ew.
+5601 | thumbsdown | Hatched Egg Sac. Thumbs down. | Eggs-tremely poor.
+5601 | meh | Hatched Egg Sac. Gross. Fine. | Meh. Sac.
+5601 | thumbsup | Hatched Egg Sac! Eggs-cellent! | Thumbs up! Hatched a winner!
+5601 | amazed | WOW! A Hatched Egg Sac of real worth! | Amazing! Eggs-traordinary!
+5601 | superamazed | HATCHED EGG SAC?! EGGS-TRAORDINARY JACKPOT! | STARS! The golden egg!
+5602 | sad | Sticky Spider Webbing. Stuck with this. | Sniff. Sticky situation.
+5602 | thumbsdown | Sticky Spider Webbing. Thumbs down. | Stuck to my thumbs.
+5602 | meh | Sticky Spider Webbing. Sticky. Fine. | Meh. Web.
+5602 | thumbsup | Sticky Spider Webbing! Caught a good one! | Thumbs up! Web of wealth!
+5602 | amazed | WOW! Spider Webbing of real worth! | Amazing! Tangled in riches!
+5602 | superamazed | STICKY SPIDER WEBBING?! A WEB OF GOLD! | STARS! Stuck on a jackpot!
+5636 | sad | Delicate Feather. Delicate value. | Aww. Light as air. Cheap as air.
+5636 | thumbsdown | Delicate Feather. Thumbs down. | Not worth a plume.
+5636 | meh | Delicate Feather. Delicate. Fine. | Meh. Feather.
+5636 | thumbsup | Delicate Feather! Feather in our cap! | Thumbs up! Lovely!
+5636 | amazed | WOW! A Delicate Feather of real worth! | Amazing! Light and lucrative!
+5636 | superamazed | DELICATE FEATHER?! A FEATHER OF FORTUNE! | STARS! Flying high!
+5741 | sad | Rock Chip. Rock bottom. | Sniff. A chip of nothing.
+5741 | thumbsdown | Rock Chip. Thumbs down. | Chipped hopes.
+5741 | meh | Rock Chip. Rocky. Fine. | Meh. Chip.
+5741 | thumbsup | Rock Chip! Rock on! | Thumbs up! Chip chip hooray!
+5741 | amazed | WOW! A Rock Chip of real worth! | Amazing! Rock star!
+5741 | superamazed | ROCK CHIP?! A CHIP OFF THE GOLDEN BLOCK! | STARS! We rock!
+5829 | sad | Razor-sharp Beak. Sharp beak, dull price. | Aww. Pecked clean.
+5829 | thumbsdown | Razor-sharp Beak. Thumbs down. | Not worth a peck.
+5829 | meh | Razor-sharp Beak. Sharp. Fine. | Meh. Beak.
+5829 | thumbsup | Razor-sharp Beak! Sharp find! | Thumbs up! Peck-tacular!
+5829 | amazed | WOW! A Razor-sharp Beak of real worth! | Amazing! Razor riches!
+5829 | superamazed | RAZOR-SHARP BEAK?! RAZOR-SHARP JACKPOT! | STARS! Peck-tacular!
+5839 | sad | Journal Page. A page of sadness. | Sniff. Dear diary: cheap loot.
+5839 | thumbsdown | Journal Page. Thumbs down. | Not worth the ink.
+5839 | meh | Journal Page. Readable. Fine. | Meh. A page.
+5839 | thumbsup | Journal Page! A page-turner! | Thumbs up! Dear diary: nice loot!
+5839 | amazed | WOW! A Journal Page of real worth! | Amazing! Write this down!
+5839 | superamazed | JOURNAL PAGE?! DEAR DIARY: JACKPOT! | STARS! A page of history!
+5871 | sad | Large Hoof. Large hoof, small value. | Aww. Hoof-ful.
+5871 | thumbsdown | Large Hoof. Thumbs down. | Hoof-hearted.
+5871 | meh | Large Hoof. Hoofy. Fine. | Meh. Hoof.
+5871 | thumbsup | Large Hoof! Hoof-tastic! | Thumbs up! Galloping profit!
+5871 | amazed | WOW! A Large Hoof of large worth! | Amazing! Stampede of value!
+5871 | superamazed | LARGE HOOF?! A STAMPEDE OF GOLD! | STARS! Hoof of fortune!
+6098 | sad | Neophyte's Robe. New to the world, poor in coin. | Sniff. A rookie robe.
+6098 | thumbsdown | Neophyte's Robe. Thumbs down. | Still learning.
+6098 | meh | Neophyte's Robe. A beginner's robe. | Meh. Robe.
+6098 | thumbsup | Neophyte's Robe! Promising! | Thumbs up! Off to a good start!
+6098 | amazed | WOW! A Neophyte's Robe of real worth! | Amazing! A prodigy!
+6098 | superamazed | NEOPHYTE'S ROBE?! A PRODIGY'S FORTUNE! | STARS! Beginner's luck!
+6116 | sad | Apprentice's Robe. No magic in this price. | Aww. Failed the exam.
+6116 | thumbsdown | Apprentice's Robe. Thumbs down. | Back to class.
+6116 | meh | Apprentice's Robe. A student's robe. | Meh. Robe.
+6116 | thumbsup | Apprentice's Robe! Top of the class! | Thumbs up! Magical!
+6116 | amazed | WOW! An Apprentice's Robe of real worth! | Amazing! The student became the master!
+6116 | superamazed | APPRENTICE'S ROBE?! ARCHMAGE-LEVEL JACKPOT! | STARS! Pure magic!
+6118 | sad | Squire's Pants. Not knight-worthy. | Sniff. Humble trousers.
+6118 | thumbsdown | Squire's Pants. Thumbs down. | No knighthood here.
+6118 | meh | Squire's Pants. Squire-ish. | Meh. Pants.
+6118 | thumbsup | Squire's Pants! Knightly trousers! | Thumbs up! Arise, Sir Pants!
+6118 | amazed | WOW! Squire's Pants of real worth! | Amazing! Knighted!
+6118 | superamazed | SQUIRE'S PANTS?! KNIGHTED ON THE SPOT! | STARS! Pants of a paladin!
+6119 | sad | Neophyte's Robe. A rookie robe, a rookie price. | Aww. Not much.
+6119 | thumbsdown | Neophyte's Robe. Thumbs down. | Needs more practice.
+6119 | meh | Neophyte's Robe. Beginner's robe. | Meh. Robe.
+6119 | thumbsup | Neophyte's Robe! Promising robe! | Thumbs up! Gold star!
+6119 | amazed | WOW! A Neophyte's Robe of real worth! | Amazing! Prodigy!
+6119 | superamazed | NEOPHYTE'S ROBE?! BEGINNER'S LUCK JACKPOT! | STARS! A star student!
+6121 | sad | Recruit's Pants. Rookie pants, rookie price. | Sniff. Boot camp blues.
+6121 | thumbsdown | Recruit's Pants. Thumbs down. | Failed inspection.
+6121 | meh | Recruit's Pants. Standard issue. | Meh. Pants.
+6121 | thumbsup | Recruit's Pants! Passed inspection! | Thumbs up! Promoted!
+6121 | amazed | WOW! Recruit's Pants of real worth! | Amazing! Medal-worthy!
+6121 | superamazed | RECRUIT'S PANTS?! PROMOTED TO GENERAL! | STARS! Pants of a hero!
+6123 | sad | Novice's Robe. Novice price. | Aww. Beginner's bad luck.
+6123 | thumbsdown | Novice's Robe. Thumbs down. | Still a novice.
+6123 | meh | Novice's Robe. Novice-ish. | Meh. Robe.
+6123 | thumbsup | Novice's Robe! Not bad for a novice! | Thumbs up! Leveling up!
+6123 | amazed | WOW! A Novice's Robe of real worth! | Amazing! Expert value!
+6123 | superamazed | NOVICE'S ROBE?! A NOVICE NO MORE! | STARS! Master-class jackpot!
+6124 | sad | Novice's Pants. Novice value. | Sniff. Beginner's blues.
+6124 | thumbsdown | Novice's Pants. Thumbs down. | Needs training.
+6124 | meh | Novice's Pants. Basic. | Meh. Pants.
+6124 | thumbsup | Novice's Pants! Leveling up! | Thumbs up! Good start!
+6124 | amazed | WOW! Novice's Pants of real worth! | Amazing! Expert trousers!
+6124 | superamazed | NOVICE'S PANTS?! MASTER-CLASS PANTS! | STARS! Beginner's luck!
+6126 | sad | Trapper's Pants. Trapped in poverty. | Aww. Empty trap.
+6126 | thumbsdown | Trapper's Pants. Thumbs down. | Nothing caught.
+6126 | meh | Trapper's Pants. Rugged. Fine. | Meh. Pants.
+6126 | thumbsup | Trapper's Pants! Good catch! | Thumbs up! Trapped some value!
+6126 | amazed | WOW! Trapper's Pants of real worth! | Amazing! Trophy trousers!
+6126 | superamazed | TRAPPER'S PANTS?! THE CATCH OF A LIFETIME! | STARS! Trapped a jackpot!
+6129 | sad | Acolyte's Robe. Pray for better prices. | Sniff. Unblessed.
+6129 | thumbsdown | Acolyte's Robe. Thumbs down. | The Light looked away.
+6129 | meh | Acolyte's Robe. Humble robe. | Meh. Robe.
+6129 | thumbsup | Acolyte's Robe! Blessed! | Thumbs up! Prayers answered!
+6129 | amazed | WOW! An Acolyte's Robe of holy worth! | Amazing! Divine value!
+6129 | superamazed | ACOLYTE'S ROBE?! A HOLY JACKPOT! | STARS! The Light shines on us!
+6131 | sad | Trapper's Pants. Trapped, and sad. | Aww. Not a good catch.
+6131 | thumbsdown | Trapper's Pants. Thumbs down. | The trap was empty.
+6131 | meh | Trapper's Pants. Outdoorsy. Fine. | Meh. Pants.
+6131 | thumbsup | Trapper's Pants! Nice catch! | Thumbs up! Wilderness wealth!
+6131 | amazed | WOW! Trapper's Pants of real worth! | Amazing! Big game!
+6131 | superamazed | TRAPPER'S PANTS?! TRAPPED A FORTUNE! | STARS! Hunter's dream!
+6135 | sad | Primitive Kilt. Primitive price. | Sniff. Stone age skirt.
+6135 | thumbsdown | Primitive Kilt. Thumbs down. | Ug. No.
+6135 | meh | Primitive Kilt. Breezy. Fine. | Meh. Kilt.
+6135 | thumbsup | Primitive Kilt! Kilt good! | Thumbs up! Ug like!
+6135 | amazed | WOW! A Primitive Kilt of real worth! | Amazing! Ancient fashion!
+6135 | superamazed | PRIMITIVE KILT?! THE KILT OF CHIEFTAINS! | STARS! Prehistoric jackpot!
+6137 | sad | Thug Pants. Tough look, soft price. | Aww. All bark.
+6137 | thumbsdown | Thug Pants. Thumbs down. | Thug life? Thug sad.
+6137 | meh | Thug Pants. Thuggish. Fine. | Meh. Pants.
+6137 | thumbsup | Thug Pants! Thug profit! | Thumbs up! Crime pays!
+6137 | amazed | WOW! Thug Pants of real worth! | Amazing! The boss's pants!
+6137 | superamazed | THUG PANTS?! KINGPIN JACKPOT! | STARS! Boss-level trousers!
+6139 | sad | Novice's Robe. Novice value. | Sniff. Rookie robe.
+6139 | thumbsdown | Novice's Robe. Thumbs down. | Still learning.
+6139 | meh | Novice's Robe. Basic robe. | Meh. Robe.
+6139 | thumbsup | Novice's Robe! Promising! | Thumbs up! Leveling up!
+6139 | amazed | WOW! A Novice's Robe of real worth! | Amazing! Expert value!
+6139 | superamazed | NOVICE'S ROBE?! A NOVICE NO MORE! | STARS! Master-class!
+6140 | sad | Apprentice's Robe. Apprentice-level price. | Aww. Not magical.
+6140 | thumbsdown | Apprentice's Robe. Thumbs down. | Fizzled spell.
+6140 | meh | Apprentice's Robe. Student robe. | Meh. Robe.
+6140 | thumbsup | Apprentice's Robe! Spellbinding! | Thumbs up! Magical!
+6140 | amazed | WOW! An Apprentice's Robe of real worth! | Amazing! Arcane riches!
+6140 | superamazed | APPRENTICE'S ROBE?! IT CAST CONJURE JACKPOT! | STARS! Pure magic!
+6144 | sad | Neophyte's Robe. Rookie robe. | Sniff. Beginner's blues.
+6144 | thumbsdown | Neophyte's Robe. Thumbs down. | Back to basics.
+6144 | meh | Neophyte's Robe. A starter robe. | Meh. Robe.
+6144 | thumbsup | Neophyte's Robe! Good start! | Thumbs up! Promising!
+6144 | amazed | WOW! A Neophyte's Robe of real worth! | Amazing! Star student!
+6144 | superamazed | NEOPHYTE'S ROBE?! BEGINNER'S JACKPOT! | STARS! A prodigy's prize!
+6150 | sad | A Frayed Knot. Afraid not... worth much. | Aww. Knot good.
+6150 | thumbsdown | A Frayed Knot. Thumbs down. | Knot worth it.
+6150 | meh | A Frayed Knot. Knot bad, knot great. | Meh. Knotty.
+6150 | thumbsup | A Frayed Knot! Knot bad at all! | Thumbs up! Tied up some value!
+6150 | amazed | WOW! A Frayed Knot of real worth! Knot kidding! | Amazing! Knot-tastic!
+6150 | superamazed | A FRAYED KNOT?! I'M KNOT KIDDING, JACKPOT! | STARS! Knot-ably legendary!
+6196 | sad | Noboru's Cudgel. Noboru's loss, not our gain. | Sniff. Bonk... sigh.
+6196 | thumbsdown | Noboru's Cudgel. Thumbs down. | Noboru can have it back.
+6196 | meh | Noboru's Cudgel. Bonky. Fine. | Meh. Cudgel.
+6196 | thumbsup | Noboru's Cudgel! Thanks, Noboru! | Thumbs up! Bonk-tastic!
+6196 | amazed | WOW! Noboru's Cudgel of real worth! | Amazing! Noboru was rich!
+6196 | superamazed | NOBORU'S CUDGEL?! NOBORU'S JACKPOT! | STARS! Legendary bonker!
+6293 | sad | Dried Bat Blood. Dried up value. | Aww. Batty.
+6293 | thumbsdown | Dried Bat Blood. Thumbs down. | Bat-tled disappointment.
+6293 | meh | Dried Bat Blood. Gross. Fine. | Meh. Blood.
+6293 | thumbsup | Dried Bat Blood! Bat-tastic! | Thumbs up! Spooky profit!
+6293 | amazed | WOW! Dried Bat Blood of real worth! | Amazing! Bat-tastic riches!
+6293 | superamazed | DRIED BAT BLOOD?! BAT-TASTIC JACKPOT! | STARS! Going batty!
+6296 | sad | Patch of Bat Hair. Batty and broke. | Sniff. Hairy.
+6296 | thumbsdown | Patch of Bat Hair. Thumbs down. | Batty flop.
+6296 | meh | Patch of Bat Hair. Fuzzy. Fine. | Meh. Hair.
+6296 | thumbsup | Patch of Bat Hair! Bat-tastic! | Thumbs up! Fuzzy funds!
+6296 | amazed | WOW! Bat Hair of real worth! | Amazing! Hair-raising!
+6296 | superamazed | PATCH OF BAT HAIR?! HAIR-RAISING JACKPOT! | STARS! Going batty!
+6297 | sad | Old Skull. Old and empty. | Aww. No-brainer.
+6297 | thumbsdown | Old Skull. Thumbs down. | Bone-headed price.
+6297 | meh | Old Skull. Spooky. Fine. | Meh. Skull.
+6297 | thumbsup | Old Skull! Skull-tastic! | Thumbs up! Spooky profit!
+6297 | amazed | WOW! An Old Skull of real worth! | Amazing! Head of the class!
+6297 | superamazed | OLD SKULL?! A HEADY JACKPOT! | STARS! Skull of fortune!
+6298 | sad | Bloody Bat Fang. Bloody awful. | Sniff. Batty.
+6298 | thumbsdown | Bloody Bat Fang. Thumbs down. | No bite.
+6298 | meh | Bloody Bat Fang. Fangy. Fine. | Meh. Fang.
+6298 | thumbsup | Bloody Bat Fang! Fang-tastic! | Thumbs up! Bat-tastic!
+6298 | amazed | WOW! A Bat Fang of real worth! | Amazing! Bloody brilliant!
+6298 | superamazed | BLOODY BAT FANG?! BLOODY BRILLIANT! | STARS! Going batty!
+6300 | sad | Husk Fragment. Husk of value. | Aww. Empty shell.
+6300 | thumbsdown | Husk Fragment. Thumbs down. | Hollow.
+6300 | meh | Husk Fragment. Husky. Fine. | Meh. Fragment.
+6300 | thumbsup | Husk Fragment! Husk-tastic! | Thumbs up! Nice piece!
+6300 | amazed | WOW! A Husk Fragment of real worth! | Amazing! Hidden riches!
+6300 | superamazed | HUSK FRAGMENT?! A FRAGMENT OF FORTUNE! | STARS! Husk of gold!
+6301 | sad | Old Teamster's Skull. Old, empty, cheap. | Sniff. Poor teamster.
+6301 | thumbsdown | Old Teamster's Skull. Thumbs down. | The team lost.
+6301 | meh | Old Teamster's Skull. Spooky. Fine. | Meh. Skull.
+6301 | thumbsup | Old Teamster's Skull! Team player! | Thumbs up! Spooky profit!
+6301 | amazed | WOW! A Teamster's Skull of real worth! | Amazing! Team spirit!
+6301 | superamazed | OLD TEAMSTER'S SKULL?! TEAM JACKPOT! | STARS! MVP skull!
+6302 | sad | Delicate Insect Wing. Delicate value. | Aww. Fragile hopes.
+6302 | thumbsdown | Delicate Insect Wing. Thumbs down. | Won't fly.
+6302 | meh | Delicate Insect Wing. Wingy. Fine. | Meh. Wing.
+6302 | thumbsup | Delicate Insect Wing! Taking flight! | Thumbs up! Buzzing!
+6302 | amazed | WOW! An Insect Wing of real worth! | Amazing! Flying high!
+6302 | superamazed | DELICATE INSECT WING?! SKY-HIGH JACKPOT! | STARS! Buzzing with joy!

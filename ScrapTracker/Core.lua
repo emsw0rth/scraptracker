@@ -61,6 +61,19 @@ local function RefreshItemInfo(itemID, entry)
 end
 ns.RefreshItemInfo = RefreshItemInfo
 
+-- The most valuable junk (vendor price per item) this character has looted.
+-- Scrappie judges every new find against it. Returns copper (0 if nothing
+-- sellable has been looted yet) and the item's ID.
+function ns.GetBestPrice()
+    local best, bestID = 0, nil
+    for itemID, entry in pairs(ns.db.items) do
+        if (entry.price or 0) > best then
+            best, bestID = entry.price, itemID
+        end
+    end
+    return best, bestID
+end
+
 function ns.RefreshMissingInfo()
     for itemID, entry in pairs(ns.db.items) do
         if not entry.price or not entry.icon then
@@ -111,6 +124,10 @@ local function RecordLoot(link, count)
         return
     end
 
+    -- Remember the best item before this one is added, so Scrappie can tell
+    -- whether it beats everything looted so far.
+    local bestBefore = ns.GetBestPrice()
+
     local entry = ns.db.items[itemID]
     if not entry then
         entry = { count = 0, link = link, name = link:match("%[(.-)%]") }
@@ -123,7 +140,7 @@ local function RecordLoot(link, count)
         ns.RefreshUI()
     end
     if ns.ScrappieOnLoot then
-        ns.ScrappieOnLoot(itemID, entry.name, entry.price)
+        ns.ScrappieOnLoot(itemID, entry.name, entry.price, bestBefore)
     end
 end
 
@@ -215,7 +232,8 @@ local HELP = {
     "  /scrap bot quiet - turn Scrappie's speech bubbles off or on",
     "  /scrap bot flip - mirror Scrappie so he faces the other way",
     "  /scrap bot reset - put Scrappie back in the middle at default size",
-    "  /scrap bot test <itemID> - make Scrappie react as if you looted that item",
+    "  /scrap bot test <itemID> [best] - make Scrappie react as if you looted that item",
+    "      (optionally pretend your best item so far is worth [best] copper)",
 }
 
 SlashCmdList.SCRAPTRACKER = function(msg)

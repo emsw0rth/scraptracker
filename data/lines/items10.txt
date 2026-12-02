@@ -1,0 +1,361 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+6304 | sad | Damp Diary Page (Day 4). Day 4: still poor. | Sniff. A soggy story.
+6304 | thumbsdown | Damp Diary Page (Day 4). Thumbs down. | Dear diary: meh-minus.
+6304 | meh | Damp Diary Page (Day 4). Early days. | Meh. Day 4 of mediocrity.
+6304 | thumbsup | Damp Diary Page (Day 4)! A good day! | Thumbs up! Day 4 was a winner!
+6304 | amazed | WOW! Day 4 was a great day for us! | Amazing! Damp, but delightful!
+6304 | superamazed | DAMP DIARY PAGE, DAY 4?! THE BEST DAY EVER! | STARS! Dear diary: JACKPOT!
+6305 | sad | Damp Diary Page (Day 87). Day 87: still sad. | Aww. Soggy sorrow.
+6305 | thumbsdown | Damp Diary Page (Day 87). Thumbs down. | 87 days of disappointment.
+6305 | meh | Damp Diary Page (Day 87). Another day. | Meh. Day 87.
+6305 | thumbsup | Damp Diary Page (Day 87)! Day 87 rocks! | Thumbs up! A good entry!
+6305 | amazed | WOW! Day 87 was a lucky day! | Amazing! Damp, but valuable!
+6305 | superamazed | DAMP DIARY PAGE, DAY 87?! DAY OF DESTINY! | STARS! Dear diary: I'm rich!
+6306 | sad | Damp Diary Page (Day 512). 512 days of sadness. | Sniff. A long, soggy tale.
+6306 | thumbsdown | Damp Diary Page (Day 512). Thumbs down. | Day 512: still not worth much.
+6306 | meh | Damp Diary Page (Day 512). A long journey. | Meh. Day 512.
+6306 | thumbsup | Damp Diary Page (Day 512)! Worth the wait! | Thumbs up! Day 512 delivers!
+6306 | amazed | WOW! Day 512 pays off! | Amazing! Patience pays!
+6306 | superamazed | DAMP DIARY PAGE, DAY 512?! IT WAS ALL WORTH IT! | STARS! The final chapter: JACKPOT!
+6438 | sad | Dull Elemental Bracer. Dull indeed. | Aww. No spark.
+6438 | thumbsdown | Dull Elemental Bracer. Thumbs down. | Elementally dull.
+6438 | meh | Dull Elemental Bracer. Dull. Fine. | Meh. Bracer.
+6438 | thumbsup | Dull Elemental Bracer! Not so dull! | Thumbs up! Elemental!
+6438 | amazed | WOW! An Elemental Bracer of real worth! | Amazing! Elemental riches!
+6438 | superamazed | DULL ELEMENTAL BRACER?! DULL NO MORE! | STARS! Elemental jackpot!
+6439 | sad | Broken Binding Bracer. Broken bonds, broken price. | Sniff. Unbound value.
+6439 | thumbsdown | Broken Binding Bracer. Thumbs down. | Not binding.
+6439 | meh | Broken Binding Bracer. Broken. Fine. | Meh. Bracer.
+6439 | thumbsup | Broken Binding Bracer! Bound for profit! | Thumbs up! Nice!
+6439 | amazed | WOW! A Binding Bracer of real worth! | Amazing! Bound to riches!
+6439 | superamazed | BROKEN BINDING BRACER?! BOUND FOR GLORY! | STARS! Unbound jackpot!
+6444 | sad | Forked Tongue. It lied about being valuable. | Aww. Sneaky and cheap.
+6444 | thumbsdown | Forked Tongue. Thumbs down. | Hiss-terically bad.
+6444 | meh | Forked Tongue. Forky. Fine. | Meh. Tongue.
+6444 | thumbsup | Forked Tongue! Fork it over! | Thumbs up! Hiss-tastic!
+6444 | amazed | WOW! A Forked Tongue telling the truth: it's valuable! | Amazing! Silver-tongued!
+6444 | superamazed | FORKED TONGUE?! SILVER-TONGUED JACKPOT! | STARS! Hiss-torical find!
+6445 | sad | Brittle Molting. Brittle value. | Sniff. Shed and sad.
+6445 | thumbsdown | Brittle Molting. Thumbs down. | Crumbling.
+6445 | meh | Brittle Molting. Brittle. Fine. | Meh. Molting.
+6445 | thumbsup | Brittle Molting! Shed some value! | Thumbs up! Nice shed!
+6445 | amazed | WOW! A Brittle Molting of real worth! | Amazing! Shedding riches!
+6445 | superamazed | BRITTLE MOLTING?! SHED A FORTUNE! | STARS! Molted gold!
+6455 | sad | Old Wagonwheel. Wheels of misfortune. | Aww. Going nowhere.
+6455 | thumbsdown | Old Wagonwheel. Thumbs down. | Spinning its wheels.
+6455 | meh | Old Wagonwheel. Round. Fine. | Meh. Wheel.
+6455 | thumbsup | Old Wagonwheel! Rolling in value! | Thumbs up! On a roll!
+6455 | amazed | WOW! A Wagonwheel rolling in riches! | Amazing! Wheel of fortune!
+6455 | superamazed | OLD WAGONWHEEL?! WHEEL OF FORTUNE JACKPOT! | STARS! Rolling in gold!
+6456 | sad | Acidic Slime. Corroded value. | Sniff. Slimy and sour.
+6456 | thumbsdown | Acidic Slime. Thumbs down. | It's eating my thumbs.
+6456 | meh | Acidic Slime. Burny. Fine. | Meh. Slime.
+6456 | thumbsup | Acidic Slime! Acid-ly good! | Thumbs up! Slimy savings!
+6456 | amazed | WOW! Acidic Slime of real worth! | Amazing! Corrosively rich!
+6456 | superamazed | ACIDIC SLIME?! IT MELTED THE PRICE CHARTS! | STARS! Slime of the century!
+6457 | sad | Rusted Engineering Parts. Oh no, a fellow machine's parts. Sniff. | Aww. Rusty remains.
+6457 | thumbsdown | Rusted Engineering Parts. Thumbs down. | Rust in pieces.
+6457 | meh | Rusted Engineering Parts. Spare parts. Meh. | Meh. Could fix something.
+6457 | thumbsup | Rusted Engineering Parts! My kind of loot! | Thumbs up! Spare parts!
+6457 | amazed | WOW! Engineering Parts! I could upgrade myself! | Amazing! Gears and riches!
+6457 | superamazed | RUSTED ENGINEERING PARTS?! MY GEARS ARE SPINNING! | STARS! Robot heaven!
+6826 | sad | Brilliant Scale. Not so brilliant price. | Sniff. Dull deal.
+6826 | thumbsdown | Brilliant Scale. Thumbs down. | Not brilliant.
+6826 | meh | Brilliant Scale. Sparkly. Fine. | Meh. Scale.
+6826 | thumbsup | Brilliant Scale! Brilliant! | Thumbs up! Shiny!
+6826 | amazed | WOW! A Brilliant Scale of brilliant worth! | Amazing! Brilliant riches!
+6826 | superamazed | BRILLIANT SCALE?! BRILLIANT JACKPOT! | STARS! Simply brilliant!
+6986 | sad | Crimson Lotus. Crimson with embarrassment at this price. | Aww. Wilted.
+6986 | thumbsdown | Crimson Lotus. Thumbs down. | Wilted value.
+6986 | meh | Crimson Lotus. Pretty. Fine. | Meh. Flower.
+6986 | thumbsup | Crimson Lotus! Blooming good! | Thumbs up! Flower power!
+6986 | amazed | WOW! A Crimson Lotus of real worth! | Amazing! Blooming riches!
+6986 | superamazed | CRIMSON LOTUS?! BLOOMING JACKPOT! | STARS! The finest flower!
+7073 | sad | Broken Fang. Broken value. | Sniff. Toothless.
+7073 | thumbsdown | Broken Fang. Thumbs down. | No bite.
+7073 | meh | Broken Fang. Fangy. Fine. | Meh. Fang.
+7073 | thumbsup | Broken Fang! Fang-tastic! | Thumbs up! Still bites!
+7073 | amazed | WOW! A Broken Fang of real worth! | Amazing! Bite of riches!
+7073 | superamazed | BROKEN FANG?! FANG-TASTIC JACKPOT! | STARS! Fang of fortune!
+7074 | sad | Chipped Claw. Chipped value. | Aww. Clawless.
+7074 | thumbsdown | Chipped Claw. Thumbs down. | Not worth a scratch.
+7074 | meh | Chipped Claw. Clawish. | Meh. Claw.
+7074 | thumbsup | Chipped Claw! Claw-some! | Thumbs up! Sharp!
+7074 | amazed | WOW! A Chipped Claw of real worth! | Amazing! Claw-tastic!
+7074 | superamazed | CHIPPED CLAW?! CLAW-SOME JACKPOT! | STARS! Claw of fortune!
+7096 | sad | Plucked Feather. Plucked clean of value. | Sniff. Featherweight.
+7096 | thumbsdown | Plucked Feather. Thumbs down. | Not worth a plume.
+7096 | meh | Plucked Feather. Feathery. | Meh. Feather.
+7096 | thumbsup | Plucked Feather! Plucky find! | Thumbs up! Feather in our cap!
+7096 | amazed | WOW! A Plucked Feather of real worth! | Amazing! Plucky riches!
+7096 | superamazed | PLUCKED FEATHER?! PLUCKED A JACKPOT! | STARS! Feather of fortune!
+7098 | sad | Splintered Tusk. Splintered hopes. | Aww. Boar-ing.
+7098 | thumbsdown | Splintered Tusk. Thumbs down. | Splintery.
+7098 | meh | Splintered Tusk. Tusky. Fine. | Meh. Tusk.
+7098 | thumbsup | Splintered Tusk! Tusk-tastic! | Thumbs up! Nice tusk!
+7098 | amazed | WOW! A Splintered Tusk of real worth! | Amazing! Tusk of riches!
+7098 | superamazed | SPLINTERED TUSK?! TUSK-TASTIC JACKPOT! | STARS! The king of tusks!
+7099 | sad | Severed Pincer. Pinching pennies. | Sniff. Snip snip, sad.
+7099 | thumbsdown | Severed Pincer. Thumbs down. | It pinched my thumbs.
+7099 | meh | Severed Pincer. Pinchy. Fine. | Meh. Pincer.
+7099 | thumbsup | Severed Pincer! Pinch me! | Thumbs up! Snappy find!
+7099 | amazed | WOW! A Severed Pincer of real worth! | Amazing! Pinch me, I'm dreaming!
+7099 | superamazed | SEVERED PINCER?! PINCH ME, IT'S A JACKPOT! | STARS! Snap snap riches!
+7100 | sad | Sticky Ichor. Sticky situation. | Aww. Icky.
+7100 | thumbsdown | Sticky Ichor. Thumbs down. | Stuck to my thumbs.
+7100 | meh | Sticky Ichor. Sticky. Fine. | Meh. Ichor.
+7100 | thumbsup | Sticky Ichor! Sticky fingers, sticky profit! | Thumbs up! Liquid assets!
+7100 | amazed | WOW! Sticky Ichor of real worth! | Amazing! Sticky riches!
+7100 | superamazed | STICKY ICHOR?! STUCK ON A JACKPOT! | STARS! Gooey gold!
+7101 | sad | Bug Eye. Bug-eyed at how cheap it is. | Sniff. Buggy.
+7101 | thumbsdown | Bug Eye. Thumbs down. | Bug off.
+7101 | meh | Bug Eye. Buggy. Fine. | Meh. Eye.
+7101 | thumbsup | Bug Eye! Eye-catching! | Thumbs up! Bug-tastic!
+7101 | amazed | WOW! A Bug Eye of real worth! | Amazing! Bug-eyed with joy!
+7101 | superamazed | BUG EYE?! I'M BUG-EYED WITH JOY! | STARS! Bug bounty!
+7135 | sad | Broken Dragonmaw Shinbone. Broken, bony, bleak. | Aww. Bad to the bone.
+7135 | thumbsdown | Broken Dragonmaw Shinbone. Thumbs down. | Shin-credibly poor.
+7135 | meh | Broken Dragonmaw Shinbone. Bony. Fine. | Meh. Shinbone.
+7135 | thumbsup | Broken Dragonmaw Shinbone! Bone-anza! | Thumbs up! Shin-tastic!
+7135 | amazed | WOW! A Dragonmaw Shinbone of real worth! | Amazing! Shin-credible!
+7135 | superamazed | BROKEN DRAGONMAW SHINBONE?! SHIN-CREDIBLE JACKPOT! | STARS! Bone of legend!
+7190 | sad | Scorched Rocket Boots. Crashed and burned. | Sniff. No lift-off.
+7190 | thumbsdown | Scorched Rocket Boots. Thumbs down. | Failed to launch.
+7190 | meh | Scorched Rocket Boots. Toasty. Fine. | Meh. Boots.
+7190 | thumbsup | Scorched Rocket Boots! Rocketing value! | Thumbs up! Lift-off!
+7190 | amazed | WOW! Rocket Boots blasting into riches! | Amazing! To the moon!
+7190 | superamazed | SCORCHED ROCKET BOOTS?! TO THE MOON AND BEYOND! | STARS! Rocket-powered jackpot!
+7296 | sad | Extinguished Torch. Extinguished hopes. | Aww. Burnt out.
+7296 | thumbsdown | Extinguished Torch. Thumbs down. | No spark.
+7296 | meh | Extinguished Torch. Smoky. Fine. | Meh. Torch.
+7296 | thumbsup | Extinguished Torch! Still glowing! | Thumbs up! Lit!
+7296 | amazed | WOW! An Extinguished Torch blazing with value! | Amazing! On fire!
+7296 | superamazed | EXTINGUISHED TORCH?! IT RELIT MY HEART! | STARS! Blazing jackpot!
+7997 | sad | Red Defias Mask. Masking its lack of value. | Sniff. Unmasked: cheap.
+7997 | thumbsdown | Red Defias Mask. Thumbs down. | The Brotherhood is disappointed.
+7997 | meh | Red Defias Mask. Sneaky. Fine. | Meh. Mask.
+7997 | thumbsup | Red Defias Mask! Sneaky profit! | Thumbs up! Masked treasure!
+7997 | amazed | WOW! A Defias Mask of real worth! | Amazing! VanCleef would be proud!
+7997 | superamazed | RED DEFIAS MASK?! THE DEFIAS TREASURE! | STARS! Unmasked: JACKPOT!
+8080 | sad | Light Plate Chestpiece. Light plate, light value. | Aww. Heavy sigh.
+8080 | thumbsdown | Light Plate Chestpiece. Thumbs down. | Lightweight loot.
+8080 | meh | Light Plate Chestpiece. Sturdy. Fine. | Meh. Chestpiece.
+8080 | thumbsup | Light Plate Chestpiece! Plate-tastic! | Thumbs up! Shiny chest!
+8080 | amazed | WOW! A Light Plate Chestpiece of heavy worth! | Amazing! Plated riches!
+8080 | superamazed | LIGHT PLATE CHESTPIECE?! HEAVYWEIGHT JACKPOT! | STARS! Armor of legend!
+8081 | sad | Light Plate Belt. Light value. | Sniff. Not much.
+8081 | thumbsdown | Light Plate Belt. Thumbs down. | Lightweight.
+8081 | meh | Light Plate Belt. Plated. Fine. | Meh. Belt.
+8081 | thumbsup | Light Plate Belt! Plate-tastic! | Thumbs up! Buckle up!
+8081 | amazed | WOW! A Light Plate Belt of heavy worth! | Amazing! Plated riches!
+8081 | superamazed | LIGHT PLATE BELT?! CHAMPIONSHIP BELT! | STARS! Plated jackpot!
+8082 | sad | Light Plate Boots. Light value, heavy steps. | Aww. Clunky.
+8082 | thumbsdown | Light Plate Boots. Thumbs down. | Clunk. Sigh.
+8082 | meh | Light Plate Boots. Plated. Fine. | Meh. Boots.
+8082 | thumbsup | Light Plate Boots! Plate-tastic! | Thumbs up! Stomp!
+8082 | amazed | WOW! Light Plate Boots of heavy worth! | Amazing! Marching to riches!
+8082 | superamazed | LIGHT PLATE BOOTS?! BOOTS OF A CHAMPION! | STARS! Plated jackpot!
+8083 | sad | Light Plate Bracers. Light value. | Sniff. Not much.
+8083 | thumbsdown | Light Plate Bracers. Thumbs down. | Lightweight.
+8083 | meh | Light Plate Bracers. Plated wrists. | Meh. Bracers.
+8083 | thumbsup | Light Plate Bracers! Plate-tastic! | Thumbs up! Wrist-worthy!
+8083 | amazed | WOW! Light Plate Bracers of heavy worth! | Amazing! Plated riches!
+8083 | superamazed | LIGHT PLATE BRACERS?! WRISTS OF A WARLORD! | STARS! Plated jackpot!
+8084 | sad | Light Plate Gloves. Light value. | Aww. No grip.
+8084 | thumbsdown | Light Plate Gloves. Thumbs down. | Clunky thumbs.
+8084 | meh | Light Plate Gloves. Plated hands. | Meh. Gloves.
+8084 | thumbsup | Light Plate Gloves! Iron grip! | Thumbs up! Handy!
+8084 | amazed | WOW! Light Plate Gloves grabbing gold! | Amazing! Plated grip!
+8084 | superamazed | LIGHT PLATE GLOVES?! GAUNTLETS OF GLORY! | STARS! Plated jackpot!
+8085 | sad | Light Plate Pants. Light value. | Sniff. Clanky pants.
+8085 | thumbsdown | Light Plate Pants. Thumbs down. | Clank. Sigh.
+8085 | meh | Light Plate Pants. Plated legs. | Meh. Pants.
+8085 | thumbsup | Light Plate Pants! Plate-tastic! | Thumbs up! Shiny trousers!
+8085 | amazed | WOW! Light Plate Pants of heavy worth! | Amazing! Plated riches!
+8085 | superamazed | LIGHT PLATE PANTS?! PANTS OF A PALADIN! | STARS! Plated jackpot!
+8086 | sad | Light Plate Shoulderpads. A plated shrug. | Aww. Slumped.
+8086 | thumbsdown | Light Plate Shoulderpads. Thumbs down. | Not worth shouldering.
+8086 | meh | Light Plate Shoulderpads. Plated. Fine. | Meh. *clanky shrug*
+8086 | thumbsup | Light Plate Shoulderpads! Strong shoulders! | Thumbs up! Shiny pads!
+8086 | amazed | WOW! Light Plate Shoulderpads carrying riches! | Amazing! Broad value!
+8086 | superamazed | LIGHT PLATE SHOULDERPADS?! TITAN SHOULDERS! | STARS! Plated jackpot!
+8425 | sad | Parrot Droppings. Exactly as valuable as it sounds. | Sniff. Ew.
+8425 | thumbsdown | Parrot Droppings. Thumbs down. Obviously. | Polly wants a refund.
+8425 | meh | Parrot Droppings. Gross. Sellable. Meh. | Meh. Somebody buys this.
+8425 | thumbsup | Parrot Droppings! Gross, but good! | Thumbs up! Polly pays!
+8425 | amazed | WOW! Parrot Droppings worth real coin! | Amazing! Who buys this?!
+8425 | superamazed | PARROT DROPPINGS?! POLLY'S GOLDEN JACKPOT! | STARS! The world is weird and wonderful!
+8426 | sad | Large Ruffled Feather. Ruffled and rueful. | Aww. Fluffy flop.
+8426 | thumbsdown | Large Ruffled Feather. Thumbs down. | Ruffled feathers.
+8426 | meh | Large Ruffled Feather. Feathery. | Meh. Feather.
+8426 | thumbsup | Large Ruffled Feather! Feather in our cap! | Thumbs up! Big plume!
+8426 | amazed | WOW! A Large Feather of large worth! | Amazing! Flying high!
+8426 | superamazed | LARGE RUFFLED FEATHER?! A FEATHER OF FORTUNE! | STARS! Ruffled with joy!
+8427 | sad | Mutilated Rat Carcass. Grim and cheap. | Sniff. Poor rat.
+8427 | thumbsdown | Mutilated Rat Carcass. Thumbs down. | Ratty.
+8427 | meh | Mutilated Rat Carcass. Gross. Fine. | Meh. Rat.
+8427 | thumbsup | Mutilated Rat Carcass! Gross gains! | Thumbs up! Rat race winner!
+8427 | amazed | WOW! A Rat Carcass of real worth?! | Amazing! Ratty riches!
+8427 | superamazed | MUTILATED RAT CARCASS?! WON THE RAT RACE! | STARS! Grim jackpot!
+8429 | sad | Punctured Dew Gland. Punctured hopes. | Aww. Leaky value.
+8429 | thumbsdown | Punctured Dew Gland. Thumbs down. | Deflated.
+8429 | meh | Punctured Dew Gland. Dewy. Fine. | Meh. Gland.
+8429 | thumbsup | Punctured Dew Gland! Dew-licious! | Thumbs up! Dewy profit!
+8429 | amazed | WOW! A Dew Gland of real worth! | Amazing! Dew-lightful!
+8429 | superamazed | PUNCTURED DEW GLAND?! DEW-LIGHTFUL JACKPOT! | STARS! Morning dew of gold!
+8430 | sad | Empty Dew Gland. Empty value. | Sniff. Dried up.
+8430 | thumbsdown | Empty Dew Gland. Thumbs down. | Nothing inside.
+8430 | meh | Empty Dew Gland. Empty. Fine. | Meh. Gland.
+8430 | thumbsup | Empty Dew Gland! Dew-cent! | Thumbs up! Nice!
+8430 | amazed | WOW! An Empty Dew Gland full of value! | Amazing! Dew-lightful!
+8430 | superamazed | EMPTY DEW GLAND?! FULL OF FORTUNE! | STARS! Dew-licious jackpot!
+8508 | sad | Large Fin. Large fin, little value. | Aww. Fishy.
+8508 | thumbsdown | Large Fin. Thumbs down. | Fin-ished.
+8508 | meh | Large Fin. Finny. Fine. | Meh. Fin.
+8508 | thumbsup | Large Fin! Fin-tastic! | Thumbs up! Big fin!
+8508 | amazed | WOW! A Large Fin of large worth! | Amazing! Fin-tastic riches!
+8508 | superamazed | LARGE FIN?! FIN-TASTIC JACKPOT! | STARS! Shark-sized fortune!
+8746 | sad | Interlaced Cowl. Interlaced with sadness. | Sniff. Hooded hopes.
+8746 | thumbsdown | Interlaced Cowl. Thumbs down. | Cowl-ed by disappointment.
+8746 | meh | Interlaced Cowl. Hoody. Fine. | Meh. Cowl.
+8746 | thumbsup | Interlaced Cowl! Heads up! | Thumbs up! Nice hood!
+8746 | amazed | WOW! An Interlaced Cowl of real worth! | Amazing! Head of the class!
+8746 | superamazed | INTERLACED COWL?! HEAD-TURNING JACKPOT! | STARS! The cowl of legend!
+8747 | sad | Hardened Leather Helm. Hard luck. | Aww. Empty-headed value.
+8747 | thumbsdown | Hardened Leather Helm. Thumbs down. | Hard pass.
+8747 | meh | Hardened Leather Helm. Heady. Fine. | Meh. Helm.
+8747 | thumbsup | Hardened Leather Helm! Heads up! | Thumbs up! Tough helm!
+8747 | amazed | WOW! A Hardened Helm of real worth! | Amazing! Head of the class!
+8747 | superamazed | HARDENED LEATHER HELM?! HEAD AND SHOULDERS ABOVE! | STARS! Helm of legend!
+8748 | sad | Double Mail Coif. Double sad. | Sniff. Not much.
+8748 | thumbsdown | Double Mail Coif. Thumbs down. | Double dud.
+8748 | meh | Double Mail Coif. Coif-y. Fine. | Meh. Coif.
+8748 | thumbsup | Double Mail Coif! Double good! | Thumbs up! Heads up!
+8748 | amazed | WOW! A Double Mail Coif of double worth! | Amazing! Head of the class!
+8748 | superamazed | DOUBLE MAIL COIF?! DOUBLE JACKPOT! | STARS! Coif of legend!
+8749 | sad | Crochet Hat. Woolly woe. | Aww. Hat of sadness.
+8749 | thumbsdown | Crochet Hat. Thumbs down. | Holey hat.
+8749 | meh | Crochet Hat. Cozy. Fine. | Meh. Hat.
+8749 | thumbsup | Crochet Hat! Hats off! | Thumbs up! Cozy head!
+8749 | amazed | WOW! A Crochet Hat of real worth! | Amazing! Hats off to us!
+8749 | superamazed | CROCHET HAT?! HATS OFF TO THIS JACKPOT! | STARS! Hat of legend!
+8750 | sad | Thick Leather Hat. Thick hat, thin value. | Sniff. Not much.
+8750 | thumbsdown | Thick Leather Hat. Thumbs down. | Thick-headed price.
+8750 | meh | Thick Leather Hat. Sturdy. Fine. | Meh. Hat.
+8750 | thumbsup | Thick Leather Hat! Hats off! | Thumbs up! Nice hat!
+8750 | amazed | WOW! A Thick Hat of real worth! | Amazing! Hats off!
+8750 | superamazed | THICK LEATHER HAT?! THICK WITH GOLD! | STARS! Hat of legend!
+8751 | sad | Overlinked Coif. Overdone, underpaid. | Aww. Clanky head.
+8751 | thumbsdown | Overlinked Coif. Thumbs down. | Too many links.
+8751 | meh | Overlinked Coif. Linky. Fine. | Meh. Coif.
+8751 | thumbsup | Overlinked Coif! Heads up! | Thumbs up! Linked to luck!
+8751 | amazed | WOW! An Overlinked Coif of real worth! | Amazing! Head of the class!
+8751 | superamazed | OVERLINKED COIF?! OVER THE MOON! | STARS! Coif of legend!
+8752 | sad | Laminated Scale Circlet. Scaled-down value. | Sniff. Not much.
+8752 | thumbsdown | Laminated Scale Circlet. Thumbs down. | Full circle of disappointment.
+8752 | meh | Laminated Scale Circlet. Circley. Fine. | Meh. Circlet.
+8752 | thumbsup | Laminated Scale Circlet! Crowning find! | Thumbs up! Heads up!
+8752 | amazed | WOW! A Laminated Circlet of real worth! | Amazing! Crowned in riches!
+8752 | superamazed | LAMINATED SCALE CIRCLET?! CROWN JEWEL JACKPOT! | STARS! Crowned king of scrap!
+8753 | sad | Smooth Leather Helmet. Smoothly sad. | Aww. Slippery value.
+8753 | thumbsdown | Smooth Leather Helmet. Thumbs down. | Slid off.
+8753 | meh | Smooth Leather Helmet. Smooth. Fine. | Meh. Helmet.
+8753 | thumbsup | Smooth Leather Helmet! Smooth operator! | Thumbs up! Heads up!
+8753 | amazed | WOW! A Smooth Helmet of real worth! | Amazing! Head of the class!
+8753 | superamazed | SMOOTH LEATHER HELMET?! THE SMOOTHEST JACKPOT! | STARS! Helmet of legend!
+8754 | sad | Twill Cover. Twill-ight of value. | Sniff. Not much.
+8754 | thumbsdown | Twill Cover. Thumbs down. | Twill not do.
+8754 | meh | Twill Cover. Twill do. | Meh. Hat.
+8754 | thumbsup | Twill Cover! Twill-iant! | Thumbs up! Heads up!
+8754 | amazed | WOW! A Twill Cover of real worth! | Amazing! Twill-ionaire!
+8754 | superamazed | TWILL COVER?! TWILL-IANT JACKPOT! | STARS! Cover of legend!
+8755 | sad | Light Plate Helmet. Light value. | Aww. Empty head.
+8755 | thumbsdown | Light Plate Helmet. Thumbs down. | Clunky.
+8755 | meh | Light Plate Helmet. Plated. Fine. | Meh. Helmet.
+8755 | thumbsup | Light Plate Helmet! Heads up! | Thumbs up! Shiny helm!
+8755 | amazed | WOW! A Light Plate Helmet of heavy worth! | Amazing! Head of the class!
+8755 | superamazed | LIGHT PLATE HELMET?! HEAD AND SHOULDERS ABOVE! | STARS! Helmet of a hero!
+9242 | sad | Ancient Tablet. Ancient, and anciently cheap. | Sniff. Old news.
+9242 | thumbsdown | Ancient Tablet. Thumbs down. | History repeats: cheap.
+9242 | meh | Ancient Tablet. Historic. Fine. | Meh. Old rock.
+9242 | thumbsup | Ancient Tablet! Historic find! | Thumbs up! Ancient riches!
+9242 | amazed | WOW! An Ancient Tablet of real worth! | Amazing! Museum quality!
+9242 | superamazed | ANCIENT TABLET?! A HISTORIC JACKPOT! | STARS! Written in the stars!
+9261 | sad | Lead Ore. Heavy as lead, cheap as dirt. | Aww. Leaden.
+9261 | thumbsdown | Lead Ore. Thumbs down. | Lead balloon.
+9261 | meh | Lead Ore. Heavy. Fine. | Meh. Ore.
+9261 | thumbsup | Lead Ore! Lead the way! | Thumbs up! Heavy metal!
+9261 | amazed | WOW! Lead Ore of real worth! | Amazing! Alchemy pays!
+9261 | superamazed | LEAD ORE?! LEAD TURNED TO GOLD! | STARS! Alchemical jackpot!
+9332 | sad | Crusted Bandages. Crusty and cheap. | Sniff. Ew.
+9332 | thumbsdown | Crusted Bandages. Thumbs down. | Wrapped up in disappointment.
+9332 | meh | Crusted Bandages. Gross. Fine. | Meh. Bandages.
+9332 | thumbsup | Crusted Bandages! Wrapped-up profit! | Thumbs up! Healing value!
+9332 | amazed | WOW! Crusted Bandages of real worth! | Amazing! Mummy's treasure!
+9332 | superamazed | CRUSTED BANDAGES?! A MUMMY'S FORTUNE! | STARS! Wrapped in gold!
+9333 | sad | Tarnished Silver Necklace. Tarnished value. | Aww. Not so shiny.
+9333 | thumbsdown | Tarnished Silver Necklace. Thumbs down. | Tarnished.
+9333 | meh | Tarnished Silver Necklace. Silvery-ish. | Meh. Necklace.
+9333 | thumbsup | Tarnished Silver Necklace! Bling! | Thumbs up! Silver lining!
+9333 | amazed | WOW! A Silver Necklace of real worth! | Amazing! Bling bling!
+9333 | superamazed | TARNISHED SILVER NECKLACE?! THE SILVER LINING! | STARS! Bling of legend!
+9334 | sad | Cracked Pottery. Cracked, like my heart. | Sniff. Broken pots.
+9334 | thumbsdown | Cracked Pottery. Thumbs down. | Pot-ty poor.
+9334 | meh | Cracked Pottery. Pottery. Fine. | Meh. Pots.
+9334 | thumbsup | Cracked Pottery! Pot of gold! | Thumbs up! Nice pottery!
+9334 | amazed | WOW! Cracked Pottery of real worth! | Amazing! Ancient art!
+9334 | superamazed | CRACKED POTTERY?! A POT OF GOLD! | STARS! Pottery jackpot!
+9335 | sad | Broken Obsidian Club. Broken value. | Aww. Shattered.
+9335 | thumbsdown | Broken Obsidian Club. Thumbs down. | Shattered hopes.
+9335 | meh | Broken Obsidian Club. Shiny. Fine. | Meh. Club.
+9335 | thumbsup | Broken Obsidian Club! Obsidian-tastic! | Thumbs up! Shiny bonk!
+9335 | amazed | WOW! An Obsidian Club of real worth! | Amazing! Volcanic riches!
+9335 | superamazed | BROKEN OBSIDIAN CLUB?! VOLCANIC JACKPOT! | STARS! Obsidian of legend!
+9336 | sad | Gold-capped Troll Tusk. Gold-capped, but not gold-priced. | Sniff. Fool's gold.
+9336 | thumbsdown | Gold-capped Troll Tusk. Thumbs down. | Not enough gold, mon.
+9336 | meh | Gold-capped Troll Tusk. A little bling. | Meh. Tusk.
+9336 | thumbsup | Gold-capped Troll Tusk! Bling, mon! | Thumbs up! Golden grin!
+9336 | amazed | WOW! A Gold-capped Tusk of real worth! | Amazing! Golden troll bling!
+9336 | superamazed | GOLD-CAPPED TROLL TUSK?! GOLDEN JACKPOT, MON! | STARS! Troll treasure!
+9355 | sad | Hoop Earring. Hoop-less value. | Aww. Not much bling.
+9355 | thumbsdown | Hoop Earring. Thumbs down. | Jumping through hoops for nothing.
+9355 | meh | Hoop Earring. Piratey. Fine. | Meh. Earring.
+9355 | thumbsup | Hoop Earring! Arr, bling! | Thumbs up! Hoop-tastic!
+9355 | amazed | WOW! A Hoop Earring of real worth! | Amazing! Pirate bling!
+9355 | superamazed | HOOP EARRING?! PIRATE TREASURE, ARR! | STARS! Hoop-la jackpot!
+9356 | sad | A Wooden Leg. Doesn't have a leg to stand on, value-wise. | Sniff. Peg-less.
+9356 | thumbsdown | A Wooden Leg. Thumbs down. | Not a leg up.
+9356 | meh | A Wooden Leg. Pirate parts. Fine. | Meh. Leg.
+9356 | thumbsup | A Wooden Leg! A leg up! | Thumbs up! Arr!
+9356 | amazed | WOW! A Wooden Leg of real worth! | Amazing! Leg-endary!
+9356 | superamazed | A WOODEN LEG?! LEG-ENDARY PIRATE JACKPOT! | STARS! Arr, riches!
+9357 | sad | A Parrot Skeleton. Polly's not okay. Neither is the price. | Aww. Poor Polly.
+9357 | thumbsdown | A Parrot Skeleton. Thumbs down. | Polly wants a better price.
+9357 | meh | A Parrot Skeleton. Spooky. Fine. | Meh. Bones.
+9357 | thumbsup | A Parrot Skeleton! Squawk-tastic! | Thumbs up! Pirate prize!
+9357 | amazed | WOW! A Parrot Skeleton of real worth! | Amazing! Polly pays!
+9357 | superamazed | A PARROT SKELETON?! PIECES OF EIGHT! PIECES OF EIGHT! | STARS! Pirate jackpot!
+9358 | sad | A Head Rag. Rag-gedy value. | Sniff. Just a rag.
+9358 | thumbsdown | A Head Rag. Thumbs down. | Rag-ged.
+9358 | meh | A Head Rag. Piratey. Fine. | Meh. Rag.
+9358 | thumbsup | A Head Rag! Arr, style! | Thumbs up! Heads up!
+9358 | amazed | WOW! A Head Rag of real worth! | Amazing! Rags to riches!
+9358 | superamazed | A HEAD RAG?! RAGS TO RICHES, ARR! | STARS! Pirate king!
+10457 | sad | Empty Sea Snail Shell. Empty, like my hopes. | Aww. Slow value.
+10457 | thumbsdown | Empty Sea Snail Shell. Thumbs down. | Snail's pace value.
+10457 | meh | Empty Sea Snail Shell. Shelly. Fine. | Meh. Shell.
+10457 | thumbsup | Empty Sea Snail Shell! Shell-ebrate! | Thumbs up! Nice shell!
+10457 | amazed | WOW! A Sea Snail Shell of real worth! | Amazing! Ocean treasure!
+10457 | superamazed | EMPTY SEA SNAIL SHELL?! SHELL-EBRATION TIME! | STARS! Treasure of the tides!
+10651 | sad | Cracked Arcane Focusing Crystal. Out of focus value. | Sniff. Cracked magic.
+10651 | thumbsdown | Cracked Arcane Focusing Crystal. Thumbs down. | Unfocused.
+10651 | meh | Cracked Arcane Focusing Crystal. Sparkly. Fine. | Meh. Crystal.
+10651 | thumbsup | Cracked Arcane Focusing Crystal! Focused profit! | Thumbs up! Magical!
+10651 | amazed | WOW! An Arcane Crystal of real worth! | Amazing! Arcane riches!
+10651 | superamazed | CRACKED ARCANE FOCUSING CRYSTAL?! ARCANE JACKPOT! | STARS! Crystal clear fortune!
+11384 | sad | Broken Basilisk Teeth. Broken value. | Aww. Toothless.
+11384 | thumbsdown | Broken Basilisk Teeth. Thumbs down. | Petrifying price.
+11384 | meh | Broken Basilisk Teeth. Toothy. Fine. | Meh. Teeth.
+11384 | thumbsup | Broken Basilisk Teeth! Toothy treasure! | Thumbs up! Bite-sized profit!
+11384 | amazed | WOW! Basilisk Teeth of real worth! | Amazing! Petrified with joy!
+11384 | superamazed | BROKEN BASILISK TEETH?! PETRIFIED WITH JOY! | STARS! Stone-cold jackpot!

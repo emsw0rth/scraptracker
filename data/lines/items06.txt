@@ -1,0 +1,361 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+3801 | sad | Hardened Leather Boots. Hard luck. | Sniff. Hardly worth it.
+3801 | thumbsdown | Hardened Leather Boots. Thumbs down. | Hard pass on these.
+3801 | meh | Hardened Leather Boots. Sturdy, so-so. | Meh. Boots.
+3801 | thumbsup | Hardened Leather Boots! Hard-working boots! | Thumbs up! Solid steps!
+3801 | amazed | WOW! Hardened Boots of hard value! | Amazing! Stomping riches!
+3801 | superamazed | HARDENED LEATHER BOOTS?! UNSTOPPABLE BOOTS! | STARS! Hard-core treasure!
+3802 | sad | Hardened Leather Bracers. Hardly valuable. | Aww. Tough luck.
+3802 | thumbsdown | Hardened Leather Bracers. Thumbs down. | Hard to love.
+3802 | meh | Hardened Leather Bracers. Sturdy wrists. | Meh. Bracers.
+3802 | thumbsup | Hardened Leather Bracers! Tough wrists! | Thumbs up! Solid!
+3802 | amazed | WOW! Hardened Bracers of real worth! | Amazing! Ironclad wrists!
+3802 | superamazed | HARDENED LEATHER BRACERS?! WRISTS OF STEEL! | STARS! Rock-hard riches!
+3803 | sad | Hardened Cloak. A stiff, sad cape. | Sniff. Doesn't even flutter.
+3803 | thumbsdown | Hardened Cloak. Thumbs down. | Stiff and stingy.
+3803 | meh | Hardened Cloak. Durable drape. | Meh. Cloak.
+3803 | thumbsup | Hardened Cloak! Tough cape! | Thumbs up! Sturdy style!
+3803 | amazed | WOW! A Hardened Cloak of real value! | Amazing! Armored elegance!
+3803 | superamazed | HARDENED CLOAK?! THE CAPE OF CHAMPIONS! | STARS! Unbreakable glory!
+3804 | sad | Hardened Leather Gloves. Hardly anything. | Aww. No grip on value.
+3804 | thumbsdown | Hardened Leather Gloves. Thumbs down. | Hard on the thumbs.
+3804 | meh | Hardened Leather Gloves. Grippy. | Meh. Gloves.
+3804 | thumbsup | Hardened Leather Gloves! Firm grip! | Thumbs up! Handy!
+3804 | amazed | WOW! Hardened Gloves grabbing gold! | Amazing! Iron fist of profit!
+3804 | superamazed | HARDENED LEATHER GLOVES?! GAUNTLETS OF GREATNESS! | STARS! Golden grip!
+3805 | sad | Hardened Leather Pants. Hardly worth it. | Sniff. Stiff pants.
+3805 | thumbsdown | Hardened Leather Pants. Thumbs down. | Hard pass.
+3805 | meh | Hardened Leather Pants. Sturdy legs. | Meh. Pants.
+3805 | thumbsup | Hardened Leather Pants! Tough trousers! | Thumbs up! Solid!
+3805 | amazed | WOW! Hardened Pants with deep pockets! | Amazing! Ironclad trousers!
+3805 | superamazed | HARDENED LEATHER PANTS?! PANTS OF POWER! | STARS! Legendary legwear!
+3806 | sad | Hardened Leather Shoulderpads. A hard shrug. | Aww. Slumped.
+3806 | thumbsdown | Hardened Leather Shoulderpads. Thumbs down. | Hard to shoulder.
+3806 | meh | Hardened Leather Shoulderpads. Sturdy. | Meh. *shrug*
+3806 | thumbsup | Hardened Leather Shoulderpads! Strong shoulders! | Thumbs up! Tough pads!
+3806 | amazed | WOW! Hardened Shoulderpads carrying riches! | Amazing! Broad value!
+3806 | superamazed | HARDENED LEATHER SHOULDERPADS?! TITAN SHOULDERS! | STARS! Shoulders of steel!
+3807 | sad | Hardened Leather Tunic. Hardly a tune. | Sniff. Stiff and sad.
+3807 | thumbsdown | Hardened Leather Tunic. Thumbs down. | Hard pass.
+3807 | meh | Hardened Leather Tunic. Sturdy chest. | Meh. Tunic.
+3807 | thumbsup | Hardened Leather Tunic! Tough tunic! | Thumbs up! Solid chest!
+3807 | amazed | WOW! A Hardened Tunic of real worth! | Amazing! Armored riches!
+3807 | superamazed | HARDENED LEATHER TUNIC?! THE TUNIC OF TITANS! | STARS! Hard-core jackpot!
+3808 | sad | Double Mail Belt. Double the links, half the value. | Aww. Double trouble.
+3808 | thumbsdown | Double Mail Belt. Thumbs down, twice. | Double disappointment.
+3808 | meh | Double Mail Belt. Doubly okay. | Meh. Belt.
+3808 | thumbsup | Double Mail Belt! Double the fun! | Thumbs up! Two thumbs, actually!
+3808 | amazed | WOW! A Double Mail Belt of double value! | Amazing! Double riches!
+3808 | superamazed | DOUBLE MAIL BELT?! DOUBLE JACKPOT! | STARS! Twice the treasure!
+3809 | sad | Double Mail Boots. Double the weight, half the price. | Sniff. Heavy steps.
+3809 | thumbsdown | Double Mail Boots. Thumbs down, twice. | Double clunk.
+3809 | meh | Double Mail Boots. Doubly sturdy. | Meh. Boots.
+3809 | thumbsup | Double Mail Boots! Double stride! | Thumbs up! Solid steps!
+3809 | amazed | WOW! Double Mail Boots of double worth! | Amazing! Marching to riches!
+3809 | superamazed | DOUBLE MAIL BOOTS?! DOUBLE THE GLORY! | STARS! Twice as legendary!
+3810 | sad | Double Mail Bracers. Double sad. | Aww. Not much here.
+3810 | thumbsdown | Double Mail Bracers. Thumbs down. | Double dud.
+3810 | meh | Double Mail Bracers. Double fine. | Meh. Bracers.
+3810 | thumbsup | Double Mail Bracers! Double good! | Thumbs up! Wrist-worthy!
+3810 | amazed | WOW! Double Mail Bracers of double value! | Amazing! Two-fold riches!
+3810 | superamazed | DOUBLE MAIL BRACERS?! DOUBLE JACKPOT! | STARS! Wrists of wealth!
+3811 | sad | Double-Stitched Cloak. Double stitched, single value. | Sniff. Sad cape.
+3811 | thumbsdown | Double-Stitched Cloak. Thumbs down. | Stitched-up disappointment.
+3811 | meh | Double-Stitched Cloak. Well made. Meh. | Meh. Cloak.
+3811 | thumbsup | Double-Stitched Cloak! Double quality! | Thumbs up! Nice cape!
+3811 | amazed | WOW! A Double-Stitched Cloak of real worth! | Amazing! Stitched with gold!
+3811 | superamazed | DOUBLE-STITCHED CLOAK?! STITCHED FROM STARS! | STARS! The cape of legends!
+3812 | sad | Double Mail Gloves. Double the fingers... no. Sad. | Aww. No grip on value.
+3812 | thumbsdown | Double Mail Gloves. Thumbs down, both of them. | Double dud.
+3812 | meh | Double Mail Gloves. Grippy. | Meh. Gloves.
+3812 | thumbsup | Double Mail Gloves! Double grip! | Thumbs up! Handy!
+3812 | amazed | WOW! Double Mail Gloves grabbing gold! | Amazing! Golden grip!
+3812 | superamazed | DOUBLE MAIL GLOVES?! DOUBLE GAUNTLETS OF GLORY! | STARS! Hands of a hero!
+3813 | sad | Double Mail Pants. Double heavy, half happy. | Sniff. Sad pants.
+3813 | thumbsdown | Double Mail Pants. Thumbs down. | Double the clank, none of the cash.
+3813 | meh | Double Mail Pants. Sturdy legs. | Meh. Pants.
+3813 | thumbsup | Double Mail Pants! Double tough! | Thumbs up! Solid trousers!
+3813 | amazed | WOW! Double Mail Pants with double pockets! | Amazing! Twice the treasure!
+3813 | superamazed | DOUBLE MAIL PANTS?! DOUBLE LEGENDARY! | STARS! Pants of power!
+3814 | sad | Double Mail Shoulderpads. Double shrug. | Aww. Slumped.
+3814 | thumbsdown | Double Mail Shoulderpads. Thumbs down. | Too heavy to care.
+3814 | meh | Double Mail Shoulderpads. Shouldery. | Meh. *double shrug*
+3814 | thumbsup | Double Mail Shoulderpads! Strong shoulders! | Thumbs up! Double pads!
+3814 | amazed | WOW! Double Mail Shoulderpads carrying riches! | Amazing! Broad value!
+3814 | superamazed | DOUBLE MAIL SHOULDERPADS?! TITAN SHOULDERS! | STARS! Twice the glory!
+3815 | sad | Double Mail Vest. Double sad vest. | Sniff. Not the best vest.
+3815 | thumbsdown | Double Mail Vest. Thumbs down. | Double dud.
+3815 | meh | Double Mail Vest. Sturdy vest. | Meh. Vest.
+3815 | thumbsup | Double Mail Vest! Best vest, times two! | Thumbs up! Solid!
+3815 | amazed | WOW! A Double Mail Vest of double worth! | Amazing! Chest of riches!
+3815 | superamazed | DOUBLE MAIL VEST?! DOUBLE INVESTMENT! | STARS! The vest of victory!
+3816 | sad | Reflective Heater. Reflecting on how cheap it is. | Aww. Shiny, but sad.
+3816 | thumbsdown | Reflective Heater. Thumbs down. | I can see my disappointment in it.
+3816 | meh | Reflective Heater. Shiny-ish shield. | Meh. I can see myself. Handsome.
+3816 | thumbsup | Reflective Heater! Looking good! | Thumbs up! Reflects well on us!
+3816 | amazed | WOW! A Reflective Heater shining with value! | Amazing! Mirror, mirror!
+3816 | superamazed | REFLECTIVE HEATER?! I SEE A FORTUNE IN IT! | STARS! The shiniest shield!
+3817 | sad | Reinforced Buckler. Reinforced sadness. | Sniff. Sturdy but sad.
+3817 | thumbsdown | Reinforced Buckler. Thumbs down. | It blocked the value.
+3817 | meh | Reinforced Buckler. Sturdy. Meh. | Meh. Buckler.
+3817 | thumbsup | Reinforced Buckler! Buckle up! | Thumbs up! Solid shield!
+3817 | amazed | WOW! A Reinforced Buckler of real worth! | Amazing! Ironclad riches!
+3817 | superamazed | REINFORCED BUCKLER?! A FORTRESS OF FORTUNE! | STARS! Unbreakable jackpot!
+3882 | sad | Buzzard Feather. A feather of failure. | Aww. Light value.
+3882 | thumbsdown | Buzzard Feather. Thumbs down. | Not worth a plume.
+3882 | meh | Buzzard Feather. Feathery. | Meh. Feather.
+3882 | thumbsup | Buzzard Feather! Feather in our cap! | Thumbs up! Fine plumage!
+3882 | amazed | WOW! A Buzzard Feather of real worth! | Amazing! Soaring value!
+3882 | superamazed | BUZZARD FEATHER?! A FEATHER OF FORTUNE! | STARS! Flying high!
+3899 | sad | Legends of the Gurubashi, Volume 3. Legendary disappointment. | Sniff. Not a bestseller.
+3899 | thumbsdown | Legends of the Gurubashi, Volume 3. Thumbs down. | Volume 3? Should've stopped at 2.
+3899 | meh | Legends of the Gurubashi, Volume 3. A decent read. | Meh. Trollish tales.
+3899 | thumbsup | Legends of the Gurubashi, Volume 3! Page-turner! | Thumbs up! Literature pays, mon!
+3899 | amazed | WOW! Volume 3 of the Gurubashi legends! A classic! | Amazing! Legendary reading!
+3899 | superamazed | LEGENDS OF THE GURUBASHI?! A LEGENDARY FIND! | STARS! The greatest volume ever!
+3931 | sad | Poisoned Spider Fang. Poisoned the price, too. | Aww. Toxic value.
+3931 | thumbsdown | Poisoned Spider Fang. Thumbs down. | Venomous letdown.
+3931 | meh | Poisoned Spider Fang. Pointy, poisony. | Meh. Fang.
+3931 | thumbsup | Poisoned Spider Fang! Venomously good! | Thumbs up! Toxic treasure!
+3931 | amazed | WOW! A Poisoned Fang with potent value! | Amazing! Deadly good!
+3931 | superamazed | POISONED SPIDER FANG?! TOXICALLY RICH! | STARS! Venom of victory!
+3936 | sad | Crochet Belt. Crocheted with sadness. | Sniff. Grandma's leftovers.
+3936 | thumbsdown | Crochet Belt. Thumbs down. | Unravel it.
+3936 | meh | Crochet Belt. Cozy, fine. | Meh. Belt.
+3936 | thumbsup | Crochet Belt! Crafty! | Thumbs up! Handmade value!
+3936 | amazed | WOW! A Crochet Belt of real worth! | Amazing! Woven wealth!
+3936 | superamazed | CROCHET BELT?! GRANDMA'S MASTERPIECE! | STARS! Crocheted from gold!
+3937 | sad | Crochet Boots. Woolly and woeful. | Aww. Not much.
+3937 | thumbsdown | Crochet Boots. Thumbs down. | Holey boots.
+3937 | meh | Crochet Boots. Cozy toes. | Meh. Boots.
+3937 | thumbsup | Crochet Boots! Cozy and coin-y! | Thumbs up! Toasty!
+3937 | amazed | WOW! Crochet Boots of real value! | Amazing! Handmade riches!
+3937 | superamazed | CROCHET BOOTS?! THE COZIEST JACKPOT! | STARS! Woolly wonder!
+3938 | sad | Crochet Bracers. Woolly wrists, woeful price. | Sniff. Not much.
+3938 | thumbsdown | Crochet Bracers. Thumbs down. | Unraveling.
+3938 | meh | Crochet Bracers. Cozy wrists. | Meh. Bracers.
+3938 | thumbsup | Crochet Bracers! Crafty wrists! | Thumbs up! Nice!
+3938 | amazed | WOW! Crochet Bracers of real worth! | Amazing! Handmade riches!
+3938 | superamazed | CROCHET BRACERS?! WOVEN WONDERS! | STARS! Wrists of wealth!
+3939 | sad | Crochet Cloak. A cozy sad cape. | Aww. Holey cape.
+3939 | thumbsdown | Crochet Cloak. Thumbs down. | Unravel it.
+3939 | meh | Crochet Cloak. Cozy. | Meh. Cloak.
+3939 | thumbsup | Crochet Cloak! Cozy cape! | Thumbs up! Handmade!
+3939 | amazed | WOW! A Crochet Cloak of real worth! | Amazing! Woven riches!
+3939 | superamazed | CROCHET CLOAK?! THE COZIEST CAPE EVER! | STARS! Woven from starlight!
+3940 | sad | Crochet Gloves. Woolly fingers, woeful price. | Sniff. No grip.
+3940 | thumbsdown | Crochet Gloves. Thumbs down. | Holes for thumbs.
+3940 | meh | Crochet Gloves. Cozy fingers. | Meh. Gloves.
+3940 | thumbsup | Crochet Gloves! Handmade hands! | Thumbs up! Toasty!
+3940 | amazed | WOW! Crochet Gloves with a golden touch! | Amazing! Crafty riches!
+3940 | superamazed | CROCHET GLOVES?! THE GLOVES OF GLORY! | STARS! Woolly wonder!
+3941 | sad | Crochet Pants. Woolly woe. | Aww. Itchy and cheap.
+3941 | thumbsdown | Crochet Pants. Thumbs down. | Holey trousers.
+3941 | meh | Crochet Pants. Cozy legs. | Meh. Pants.
+3941 | thumbsup | Crochet Pants! Comfy and costly! | Thumbs up! Handmade!
+3941 | amazed | WOW! Crochet Pants of real worth! | Amazing! Woolly wealth!
+3941 | superamazed | CROCHET PANTS?! PANTS OF PROPHECY! | STARS! Crocheted from gold!
+3942 | sad | Crochet Shoulderpads. A woolly shrug. | Sniff. Slumped.
+3942 | thumbsdown | Crochet Shoulderpads. Thumbs down. | Not worth shouldering.
+3942 | meh | Crochet Shoulderpads. Cozy shoulders. | Meh. *shrug*
+3942 | thumbsup | Crochet Shoulderpads! Crafty shoulders! | Thumbs up! Nice pads!
+3942 | amazed | WOW! Crochet Shoulderpads carrying riches! | Amazing! Woven value!
+3942 | superamazed | CROCHET SHOULDERPADS?! TITANIC TEXTILES! | STARS! Woolly wonder!
+3943 | sad | Crochet Vest. Woolly woe. | Aww. Not the best vest.
+3943 | thumbsdown | Crochet Vest. Thumbs down. | Holey vest.
+3943 | meh | Crochet Vest. Cozy chest. | Meh. Vest.
+3943 | thumbsup | Crochet Vest! Best cozy vest! | Thumbs up! Handmade!
+3943 | amazed | WOW! A Crochet Vest of real value! | Amazing! Woven wealth!
+3943 | superamazed | CROCHET VEST?! THE COZIEST INVESTMENT! | STARS! Vest of victory!
+3944 | sad | Twill Belt. Twill-ight of value. | Sniff. Not much.
+3944 | thumbsdown | Twill Belt. Thumbs down. | Twill not do.
+3944 | meh | Twill Belt. Twill do. | Meh. Belt.
+3944 | thumbsup | Twill Belt! Twill-iant! | Thumbs up! Nice weave!
+3944 | amazed | WOW! A Twill Belt of real worth! | Amazing! Twill-ionaire!
+3944 | superamazed | TWILL BELT?! TWILL-IANT JACKPOT! | STARS! Woven gold!
+3945 | sad | Twill Boots. Twill-ight steps. | Aww. Sad boots.
+3945 | thumbsdown | Twill Boots. Thumbs down. | Twill not sell high.
+3945 | meh | Twill Boots. Twill do. | Meh. Boots.
+3945 | thumbsup | Twill Boots! Twill-iant steps! | Thumbs up! Nice!
+3945 | amazed | WOW! Twill Boots of real value! | Amazing! Strutting riches!
+3945 | superamazed | TWILL BOOTS?! TWILL-IANT FORTUNE! | STARS! Boots of brilliance!
+3946 | sad | Twill Bracers. Twill-ight of value. | Sniff. Not much.
+3946 | thumbsdown | Twill Bracers. Thumbs down. | Twill not do.
+3946 | meh | Twill Bracers. They'll do. | Meh. Bracers.
+3946 | thumbsup | Twill Bracers! Twill-iant! | Thumbs up! Wrist-worthy!
+3946 | amazed | WOW! Twill Bracers of real worth! | Amazing! Woven riches!
+3946 | superamazed | TWILL BRACERS?! TWILL-IANT WRISTS! | STARS! Bracers of brilliance!
+3947 | sad | Twill Cloak. Twill-ight of hope. | Aww. Sad cape.
+3947 | thumbsdown | Twill Cloak. Thumbs down. | Twill not impress.
+3947 | meh | Twill Cloak. Twill do. | Meh. Cloak.
+3947 | thumbsup | Twill Cloak! Twill-iant cape! | Thumbs up! Swish!
+3947 | amazed | WOW! A Twill Cloak of real value! | Amazing! Cape of coin!
+3947 | superamazed | TWILL CLOAK?! THE TWILL-IANT CAPE OF LEGEND! | STARS! Woven starlight!
+3948 | sad | Twill Gloves. Twill-ight fingers. | Sniff. No grip.
+3948 | thumbsdown | Twill Gloves. Thumbs down. | Twill not hold.
+3948 | meh | Twill Gloves. They'll do. | Meh. Gloves.
+3948 | thumbsup | Twill Gloves! Handy weave! | Thumbs up! Nice grip!
+3948 | amazed | WOW! Twill Gloves with a golden touch! | Amazing! Twill-ionaire hands!
+3948 | superamazed | TWILL GLOVES?! TWILL-IANT GAUNTLETS! | STARS! Golden grip!
+3949 | sad | Twill Pants. Twill-ight of trousers. | Aww. Sad pants.
+3949 | thumbsdown | Twill Pants. Thumbs down. | Twill not do.
+3949 | meh | Twill Pants. Twill do. | Meh. Pants.
+3949 | thumbsup | Twill Pants! Twill-iant trousers! | Thumbs up! Nice!
+3949 | amazed | WOW! Twill Pants with deep pockets! | Amazing! Woven wealth!
+3949 | superamazed | TWILL PANTS?! TWILL-IANT LEGWEAR! | STARS! Pants of prophecy!
+3950 | sad | Twill Shoulderpads. A twill shrug. | Sniff. Slumped.
+3950 | thumbsdown | Twill Shoulderpads. Thumbs down. | Not worth shouldering.
+3950 | meh | Twill Shoulderpads. They'll do. | Meh. *shrug*
+3950 | thumbsup | Twill Shoulderpads! Twill-iant shoulders! | Thumbs up! Nice pads!
+3950 | amazed | WOW! Twill Shoulderpads carrying riches! | Amazing! Broad value!
+3950 | superamazed | TWILL SHOULDERPADS?! TITAN TWILL! | STARS! Shoulders of legend!
+3951 | sad | Twill Vest. Twill-ight vest. | Aww. Not the best vest.
+3951 | thumbsdown | Twill Vest. Thumbs down. | Twill not impress.
+3951 | meh | Twill Vest. Twill do. | Meh. Vest.
+3951 | thumbsup | Twill Vest! Best vest! | Thumbs up! Twill-iant!
+3951 | amazed | WOW! A Twill Vest of real value! | Amazing! Woven riches!
+3951 | superamazed | TWILL VEST?! TWILL-IANT INVESTMENT! | STARS! Vest of victory!
+3952 | sad | Mesh Belt. Holes everywhere. Including the price. | Sniff. Meshy mess.
+3952 | thumbsdown | Mesh Belt. Thumbs down. | Messy mesh.
+3952 | meh | Mesh Belt. Airy. Fine. | Meh. Belt.
+3952 | thumbsup | Mesh Belt! Mesh-merizing! | Thumbs up! Breezy!
+3952 | amazed | WOW! A Mesh Belt of real worth! | Amazing! Mesh-tastic!
+3952 | superamazed | MESH BELT?! MESH-MERIZING JACKPOT! | STARS! Champion mesh!
+3953 | sad | Mesh Boots. Holey soles. | Aww. Leaky value.
+3953 | thumbsdown | Mesh Boots. Thumbs down. | My toes poke through.
+3953 | meh | Mesh Boots. Breezy feet. | Meh. Boots.
+3953 | thumbsup | Mesh Boots! Mesh-merizing! | Thumbs up! Airy steps!
+3953 | amazed | WOW! Mesh Boots of real value! | Amazing! Breezy riches!
+3953 | superamazed | MESH BOOTS?! MESH-MERIZING FORTUNE! | STARS! Boots of breeze!
+3954 | sad | Mesh Bracers. Holey wrists. | Sniff. Not much.
+3954 | thumbsdown | Mesh Bracers. Thumbs down. | Messy mesh.
+3954 | meh | Mesh Bracers. Airy. | Meh. Bracers.
+3954 | thumbsup | Mesh Bracers! Mesh-tastic! | Thumbs up! Wrist-worthy!
+3954 | amazed | WOW! Mesh Bracers of real worth! | Amazing! Mesh riches!
+3954 | superamazed | MESH BRACERS?! MESH-MERIZING WRISTS! | STARS! Bracers of brilliance!
+3955 | sad | Mesh Cloak. A holey cape. | Aww. Breezy and broke.
+3955 | thumbsdown | Mesh Cloak. Thumbs down. | It's all holes.
+3955 | meh | Mesh Cloak. See-through. Meh. | Meh. Cloak.
+3955 | thumbsup | Mesh Cloak! Mesh-merizing cape! | Thumbs up! Swish!
+3955 | amazed | WOW! A Mesh Cloak of real value! | Amazing! Breezy riches!
+3955 | superamazed | MESH CLOAK?! THE MESH-MERIZING CAPE! | STARS! Cape of legend!
+3956 | sad | Mesh Gloves. Holey fingers. | Sniff. No grip.
+3956 | thumbsdown | Mesh Gloves. Thumbs down. | Thumbs through the holes.
+3956 | meh | Mesh Gloves. Airy hands. | Meh. Gloves.
+3956 | thumbsup | Mesh Gloves! Handy mesh! | Thumbs up! Nice!
+3956 | amazed | WOW! Mesh Gloves with a golden touch! | Amazing! Mesh riches!
+3956 | superamazed | MESH GLOVES?! MESH-MERIZING GAUNTLETS! | STARS! Golden grip!
+3957 | sad | Mesh Pants. Holey trousers. | Aww. Breezy and broke.
+3957 | thumbsdown | Mesh Pants. Thumbs down. | Too airy.
+3957 | meh | Mesh Pants. Breezy legs. | Meh. Pants.
+3957 | thumbsup | Mesh Pants! Mesh-merizing pants! | Thumbs up! Airy!
+3957 | amazed | WOW! Mesh Pants of real value! | Amazing! Breezy riches!
+3957 | superamazed | MESH PANTS?! MESH-MERIZING LEGWEAR! | STARS! Pants of prophecy!
+3958 | sad | Mesh Mantle. A holey mantle. | Sniff. Slumped.
+3958 | thumbsdown | Mesh Mantle. Thumbs down. | Not worth the shoulders.
+3958 | meh | Mesh Mantle. Mantle-ish. | Meh. *shrug*
+3958 | thumbsup | Mesh Mantle! Mantle-tastic! | Thumbs up! Nice shoulders!
+3958 | amazed | WOW! A Mesh Mantle carrying riches! | Amazing! Broad value!
+3958 | superamazed | MESH MANTLE?! A MANTLE OF MAJESTY! | STARS! Shoulders of legend!
+3959 | sad | Mesh Armor. Armor with holes. Lots of holes. | Aww. Not much protection, not much price.
+3959 | thumbsdown | Mesh Armor. Thumbs down. | Hole-y disappointment.
+3959 | meh | Mesh Armor. Airy armor. | Meh. Armor.
+3959 | thumbsup | Mesh Armor! Mesh-merizing! | Thumbs up! Solid-ish!
+3959 | amazed | WOW! Mesh Armor of real worth! | Amazing! Armored riches!
+3959 | superamazed | MESH ARMOR?! ARMOR OF LEGEND! | STARS! Mesh-merizing jackpot!
+3961 | sad | Thick Leather Belt. Thick belt, thin value. | Sniff. Not much.
+3961 | thumbsdown | Thick Leather Belt. Thumbs down. | Thick-headed price.
+3961 | meh | Thick Leather Belt. Sturdy. | Meh. Belt.
+3961 | thumbsup | Thick Leather Belt! Thick with value! | Thumbs up! Buckle up!
+3961 | amazed | WOW! A Thick Belt of thick worth! | Amazing! Thickly rich!
+3961 | superamazed | THICK LEATHER BELT?! THICK WITH GOLD! | STARS! Champion belt!
+3962 | sad | Thick Leather Boots. Thick soles, thin value. | Aww. Sad boots.
+3962 | thumbsdown | Thick Leather Boots. Thumbs down. | Thickly disappointing.
+3962 | meh | Thick Leather Boots. Sturdy. | Meh. Boots.
+3962 | thumbsup | Thick Leather Boots! Thick and good! | Thumbs up! Solid steps!
+3962 | amazed | WOW! Thick Boots of real value! | Amazing! Stomping riches!
+3962 | superamazed | THICK LEATHER BOOTS?! THICK WITH GLORY! | STARS! Boots of legend!
+3963 | sad | Thick Leather Bracers. Thin value. | Sniff. Not much.
+3963 | thumbsdown | Thick Leather Bracers. Thumbs down. | Thickly sad.
+3963 | meh | Thick Leather Bracers. Sturdy wrists. | Meh. Bracers.
+3963 | thumbsup | Thick Leather Bracers! Thick wrists! | Thumbs up! Solid!
+3963 | amazed | WOW! Thick Bracers of real worth! | Amazing! Wrist riches!
+3963 | superamazed | THICK LEATHER BRACERS?! WRISTS OF STEEL! | STARS! Thick with treasure!
+3964 | sad | Thick Cloak. Thick cape, thin price. | Aww. Heavy sigh.
+3964 | thumbsdown | Thick Cloak. Thumbs down. | Thickly sad.
+3964 | meh | Thick Cloak. Warm. Meh. | Meh. Cloak.
+3964 | thumbsup | Thick Cloak! Warm and worthy! | Thumbs up! Nice cape!
+3964 | amazed | WOW! A Thick Cloak of real value! | Amazing! Cape of coin!
+3964 | superamazed | THICK CLOAK?! THICK WITH TREASURE! | STARS! Cape of legend!
+3965 | sad | Thick Leather Gloves. Thick fingers, thin value. | Sniff. No grip.
+3965 | thumbsdown | Thick Leather Gloves. Thumbs down. | Clumsy thumbs.
+3965 | meh | Thick Leather Gloves. Sturdy. | Meh. Gloves.
+3965 | thumbsup | Thick Leather Gloves! Thick grip! | Thumbs up! Handy!
+3965 | amazed | WOW! Thick Gloves grabbing gold! | Amazing! Golden grip!
+3965 | superamazed | THICK LEATHER GLOVES?! GAUNTLETS OF GLORY! | STARS! Thick with riches!
+3966 | sad | Thick Leather Pants. Thick legs, thin price. | Aww. Sad pants.
+3966 | thumbsdown | Thick Leather Pants. Thumbs down. | Thick disappointment.
+3966 | meh | Thick Leather Pants. Sturdy legs. | Meh. Pants.
+3966 | thumbsup | Thick Leather Pants! Thick and tidy! | Thumbs up! Solid trousers!
+3966 | amazed | WOW! Thick Pants with deep pockets! | Amazing! Thickly rich!
+3966 | superamazed | THICK LEATHER PANTS?! PANTS OF POWER! | STARS! Legendary legwear!
+3967 | sad | Thick Leather Shoulderpads. A thick shrug. | Sniff. Slumped.
+3967 | thumbsdown | Thick Leather Shoulderpads. Thumbs down. | Not worth shouldering.
+3967 | meh | Thick Leather Shoulderpads. Sturdy. | Meh. *shrug*
+3967 | thumbsup | Thick Leather Shoulderpads! Strong shoulders! | Thumbs up! Thick pads!
+3967 | amazed | WOW! Thick Shoulderpads carrying riches! | Amazing! Broad value!
+3967 | superamazed | THICK LEATHER SHOULDERPADS?! TITAN SHOULDERS! | STARS! Thick with glory!
+3968 | sad | Thick Leather Tunic. Thick tunic, thin tune. | Aww. Sad chest.
+3968 | thumbsdown | Thick Leather Tunic. Thumbs down. | Thickly disappointing.
+3968 | meh | Thick Leather Tunic. Sturdy chest. | Meh. Tunic.
+3968 | thumbsup | Thick Leather Tunic! Thick and tidy! | Thumbs up! Solid!
+3968 | amazed | WOW! A Thick Tunic of real worth! | Amazing! Chest of riches!
+3968 | superamazed | THICK LEATHER TUNIC?! THE TUNIC OF TITANS! | STARS! Thick with treasure!
+3969 | sad | Smooth Leather Belt. Smooth, but sad. | Sniff. Slipping away.
+3969 | thumbsdown | Smooth Leather Belt. Thumbs down. | Smoothly disappointing.
+3969 | meh | Smooth Leather Belt. Smooth enough. | Meh. Belt.
+3969 | thumbsup | Smooth Leather Belt! Smooth operator! | Thumbs up! Buckle up!
+3969 | amazed | WOW! A Smooth Belt of smooth value! | Amazing! Silky riches!
+3969 | superamazed | SMOOTH LEATHER BELT?! SMOOTHEST JACKPOT EVER! | STARS! Champion belt!
+3970 | sad | Smooth Leather Boots. Smooth soles, sad souls. | Aww. Slippery value.
+3970 | thumbsdown | Smooth Leather Boots. Thumbs down. | Slipped up.
+3970 | meh | Smooth Leather Boots. Smooth steps. | Meh. Boots.
+3970 | thumbsup | Smooth Leather Boots! Smooth moves! | Thumbs up! Nice!
+3970 | amazed | WOW! Smooth Boots of real value! | Amazing! Gliding to riches!
+3970 | superamazed | SMOOTH LEATHER BOOTS?! SMOOTH SAILING TO GOLD! | STARS! Boots of legend!
+3971 | sad | Smooth Leather Bracers. Smoothly sad. | Sniff. Not much.
+3971 | thumbsdown | Smooth Leather Bracers. Thumbs down. | Slippery value.
+3971 | meh | Smooth Leather Bracers. Smooth wrists. | Meh. Bracers.
+3971 | thumbsup | Smooth Leather Bracers! Smooth! | Thumbs up! Wrist-worthy!
+3971 | amazed | WOW! Smooth Bracers of real worth! | Amazing! Silky riches!
+3971 | superamazed | SMOOTH LEATHER BRACERS?! SILKY JACKPOT! | STARS! Wrists of wealth!
+3972 | sad | Smooth Cloak. Smoothly sad. | Aww. Slippery cape.
+3972 | thumbsdown | Smooth Cloak. Thumbs down. | Slid off the value chart.
+3972 | meh | Smooth Cloak. Smooth. Meh. | Meh. Cloak.
+3972 | thumbsup | Smooth Cloak! Smooth style! | Thumbs up! Swish!
+3972 | amazed | WOW! A Smooth Cloak of real value! | Amazing! Silky riches!
+3972 | superamazed | SMOOTH CLOAK?! THE SMOOTHEST CAPE IN AZEROTH! | STARS! Cape of legend!
+3973 | sad | Smooth Leather Gloves. Smooth, but slippery value. | Sniff. No grip.
+3973 | thumbsdown | Smooth Leather Gloves. Thumbs down. | Slipped right off.
+3973 | meh | Smooth Leather Gloves. Smooth hands. | Meh. Gloves.
+3973 | thumbsup | Smooth Leather Gloves! Smooth grip! | Thumbs up! Handy!
+3973 | amazed | WOW! Smooth Gloves grabbing gold! | Amazing! Silky grip!
+3973 | superamazed | SMOOTH LEATHER GLOVES?! SMOOTH GAUNTLETS OF GLORY! | STARS! Golden grip!
+3974 | sad | Smooth Leather Pants. Smoothly sad. | Aww. Sad pants.
+3974 | thumbsdown | Smooth Leather Pants. Thumbs down. | Slippery trousers.
+3974 | meh | Smooth Leather Pants. Smooth legs. | Meh. Pants.
+3974 | thumbsup | Smooth Leather Pants! Smooth moves! | Thumbs up! Nice trousers!
+3974 | amazed | WOW! Smooth Pants with deep pockets! | Amazing! Silky riches!
+3974 | superamazed | SMOOTH LEATHER PANTS?! THE SMOOTHEST LEGWEAR! | STARS! Pants of prophecy!
+3975 | sad | Smooth Leather Shoulderpads. A smooth shrug. | Sniff. Slumped.
+3975 | thumbsdown | Smooth Leather Shoulderpads. Thumbs down. | Slid off my shoulders.
+3975 | meh | Smooth Leather Shoulderpads. Smooth. | Meh. *shrug*
+3975 | thumbsup | Smooth Leather Shoulderpads! Smooth shoulders! | Thumbs up! Nice pads!
+3975 | amazed | WOW! Smooth Shoulderpads carrying riches! | Amazing! Broad value!
+3975 | superamazed | SMOOTH LEATHER SHOULDERPADS?! TITAN SHOULDERS! | STARS! Smooth glory!
+3976 | sad | Smooth Leather Armor. Smoothly sad. | Aww. Slippery value.
+3976 | thumbsdown | Smooth Leather Armor. Thumbs down. | Slid off the charts.
+3976 | meh | Smooth Leather Armor. Smooth chest. | Meh. Armor.
+3976 | thumbsup | Smooth Leather Armor! Smooth protection! | Thumbs up! Solid!
+3976 | amazed | WOW! Smooth Armor of real worth! | Amazing! Silky riches!
+3976 | superamazed | SMOOTH LEATHER ARMOR?! ARMOR OF LEGEND! | STARS! Smoothest jackpot!

@@ -1,0 +1,277 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+286263 | sad | Muradin Bronzebeard's Silver Coin. Even Muradin's coin is cheap. | Sniff. Frozen assets.
+286263 | thumbsdown | Muradin's Silver Coin. Thumbs down. | Not worth a dwarf's beard.
+286263 | meh | Muradin's Silver Coin. A bit of dwarven silver. | Meh. Coin.
+286263 | thumbsup | Muradin's Silver Coin! Stout value! | Thumbs up! For Ironforge!
+286263 | amazed | WOW! Muradin Bronzebeard's Silver Coin! Dwarven treasure! | Amazing! A legend's coin!
+286263 | superamazed | MURADIN'S SILVER COIN?! A DWARVEN JACKPOT! | STARS! Bronzebeard bonanza!
+286264 | sad | Aegwynn's Silver Coin. Guardian of nothing valuable. | Aww. Not so magical.
+286264 | thumbsdown | Aegwynn's Silver Coin. Thumbs down. | The Guardian disapproves.
+286264 | meh | Aegwynn's Silver Coin. Magical-ish. | Meh. Coin.
+286264 | thumbsup | Aegwynn's Silver Coin! Guardian approved! | Thumbs up! Magical!
+286264 | amazed | WOW! Aegwynn's Silver Coin! A Guardian's treasure! | Amazing! Arcane riches!
+286264 | superamazed | AEGWYNN'S SILVER COIN?! THE GUARDIAN'S JACKPOT! | STARS! Magic money!
+286265 | sad | Alleria's Silver Coin. Missed the target. | Sniff. Arrow to the wallet.
+286265 | thumbsdown | Alleria's Silver Coin. Thumbs down. | Off the mark.
+286265 | meh | Alleria's Silver Coin. A ranger's coin. Meh. | Meh. Coin.
+286265 | thumbsup | Alleria's Silver Coin! Bullseye! | Thumbs up! Ranger's luck!
+286265 | amazed | WOW! Alleria's Silver Coin! Right on target! | Amazing! Windrunner riches!
+286265 | superamazed | ALLERIA'S SILVER COIN?! A BULLSEYE JACKPOT! | STARS! Windrunner wealth!
+286266 | sad | Antonidas' Silver Coin. The archmage's coin, sadly cheap. | Aww. Not so grand.
+286266 | thumbsdown | Antonidas' Silver Coin. Thumbs down. | Dalaran disapproves.
+286266 | meh | Antonidas' Silver Coin. Archmage-ish. | Meh. Coin.
+286266 | thumbsup | Antonidas' Silver Coin! Grand Magus approved! | Thumbs up! Magical!
+286266 | amazed | WOW! Antonidas' Silver Coin! Arcane treasure! | Amazing! Dalaran riches!
+286266 | superamazed | ANTONIDAS' SILVER COIN?! THE GRAND MAGUS JACKPOT! | STARS! Pure magic money!
+286267 | sad | Arcanist Doan's Silver Coin. Doan-t get excited. | Sniff. Scarlet and cheap.
+286267 | thumbsdown | Arcanist Doan's Silver Coin. Thumbs down. | Doan-wards.
+286267 | meh | Arcanist Doan's Silver Coin. Arcane-ish. | Meh. Coin.
+286267 | thumbsup | Arcanist Doan's Silver Coin! Arcane profit! | Thumbs up! Doan-right good!
+286267 | amazed | WOW! Doan's Silver Coin! Library treasure! | Amazing! Arcane riches!
+286267 | superamazed | ARCANIST DOAN'S SILVER COIN?! DOAN-RIGHT AMAZING! | STARS! Scarlet jackpot!
+286268 | sad | Fandral Staghelm's Silver Coin. Staggeringly cheap. | Aww. Not so archdruid.
+286268 | thumbsdown | Fandral's Silver Coin. Thumbs down. | Burned out.
+286268 | meh | Fandral's Silver Coin. Druidy. Meh. | Meh. Coin.
+286268 | thumbsup | Fandral Staghelm's Silver Coin! Blooming profit! | Thumbs up! Natural value!
+286268 | amazed | WOW! Fandral's Silver Coin! Druidic treasure! | Amazing! Nature's riches!
+286268 | superamazed | FANDRAL STAGHELM'S SILVER COIN?! STAGGERING JACKPOT! | STARS! Nature's bounty!
+286270 | sad | Mekkatorque's Silver Coin. Gnome-thing special. | Sniff. Tiny value.
+286270 | thumbsdown | Mekkatorque's Silver Coin. Thumbs down. | Torqued off.
+286270 | meh | Mekkatorque's Silver Coin. Tinker-ish. | Meh. Coin.
+286270 | thumbsup | High Tinker Mekkatorque's Silver Coin! Tinker-tastic! | Thumbs up! Gnome engineering pays!
+286270 | amazed | WOW! Mekkatorque's Silver Coin! A fellow engineer! | Amazing! Mechanical riches!
+286270 | superamazed | HIGH TINKER MEKKATORQUE'S SILVER COIN?! MAXIMUM TORQUE! | STARS! My gears are spinning!
+286271 | sad | Khadgar's Silver Coin. Even Khadgar can't fix this price. | Aww. Not so magical.
+286271 | thumbsdown | Khadgar's Silver Coin. Thumbs down. | Portal to nowhere.
+286271 | meh | Khadgar's Silver Coin. Magic-ish. | Meh. Coin.
+286271 | thumbsup | Khadgar's Silver Coin! Magical profit! | Thumbs up! Archmage approved!
+286271 | amazed | WOW! Khadgar's Silver Coin! Arcane treasure! | Amazing! Magical riches!
+286271 | superamazed | KHADGAR'S SILVER COIN?! A PORTAL TO RICHES! | STARS! Pure magic!
+286272 | sad | King Terenas Menethil's Silver Coin. A fallen king, a fallen price. | Sniff. Long live... nothing.
+286272 | thumbsdown | King Terenas' Silver Coin. Thumbs down. | Dethroned.
+286272 | meh | King Terenas' Silver Coin. Royal-ish. | Meh. Coin.
+286272 | thumbsup | King Terenas Menethil's Silver Coin! Royal profit! | Thumbs up! Long live the king!
+286272 | amazed | WOW! King Terenas' Silver Coin! Royal treasure! | Amazing! Lordaeron riches!
+286272 | superamazed | KING TERENAS MENETHIL'S SILVER COIN?! A ROYAL JACKPOT! | STARS! Long live the loot!
+286273 | sad | Maiev Shadowsong's Silver Coin. Hunted down to nothing. | Aww. Imprisoned value.
+286273 | thumbsdown | Maiev's Silver Coin. Thumbs down. | Locked away.
+286273 | meh | Maiev's Silver Coin. Warden-ish. | Meh. Coin.
+286273 | thumbsup | Maiev Shadowsong's Silver Coin! Hunted and found! | Thumbs up! Warden approved!
+286273 | amazed | WOW! Maiev's Silver Coin! A Warden's treasure! | Amazing! Shadowy riches!
+286273 | superamazed | MAIEV SHADOWSONG'S SILVER COIN?! CAPTURED A JACKPOT! | STARS! Never escaping this joy!
+286274 | sad | Medivh's Silver Coin. The Guardian's cheapest coin. | Sniff. Dark portal, dark price.
+286274 | thumbsdown | Medivh's Silver Coin. Thumbs down. | Possessed by poverty.
+286274 | meh | Medivh's Silver Coin. Magic-ish. | Meh. Coin.
+286274 | thumbsup | Medivh's Silver Coin! Magical profit! | Thumbs up! Guardian approved!
+286274 | amazed | WOW! Medivh's Silver Coin! Karazhan treasure! | Amazing! Tower of riches!
+286274 | superamazed | MEDIVH'S SILVER COIN?! A PORTAL TO JACKPOT! | STARS! The Guardian's hoard!
+286275 | sad | Prince Magni Bronzebeard's Silver Coin. Diamond-hard luck. | Aww. Stone cold cheap.
+286275 | thumbsdown | Prince Magni's Silver Coin. Thumbs down. | Turned to stone.
+286275 | meh | Prince Magni's Silver Coin. Dwarven-ish. | Meh. Coin.
+286275 | thumbsup | Prince Magni Bronzebeard's Silver Coin! Royal dwarf profit! | Thumbs up! For Ironforge!
+286275 | amazed | WOW! Prince Magni's Silver Coin! Dwarven treasure! | Amazing! Royal riches!
+286275 | superamazed | PRINCE MAGNI'S SILVER COIN?! A DIAMOND JACKPOT! | STARS! Bronzebeard bonanza!
+286279 | sad | Anduin Wrynn's Gold Coin. Gold, but sadly underwhelming. | Sniff. Not a king's ransom.
+286279 | thumbsdown | Anduin Wrynn's Gold Coin. Thumbs down. | The Light frowns.
+286279 | meh | Anduin Wrynn's Gold Coin. Royal-ish. | Meh. Coin.
+286279 | thumbsup | Anduin Wrynn's Gold Coin! Royal gold! | Thumbs up! For Stormwind!
+286279 | amazed | WOW! Anduin Wrynn's Gold Coin! A king's treasure! | Amazing! Royal riches!
+286279 | superamazed | ANDUIN WRYNN'S GOLD COIN?! A ROYAL JACKPOT! | STARS! Long live the king!
+286280 | sad | Uther Lightbringer's Gold Coin. Bringing no light to our wallet. | Aww. Dim.
+286280 | thumbsdown | Uther's Gold Coin. Thumbs down. | Not so bright.
+286280 | meh | Uther's Gold Coin. Holy-ish. | Meh. Coin.
+286280 | thumbsup | Uther Lightbringer's Gold Coin! Light brings profit! | Thumbs up! Blessed!
+286280 | amazed | WOW! Uther's Gold Coin! A paladin's treasure! | Amazing! Holy riches!
+286280 | superamazed | UTHER LIGHTBRINGER'S GOLD COIN?! THE LIGHT BRINGS A JACKPOT! | STARS! Divine fortune!
+286281 | sad | Arthas' Gold Coin. Cold, like his heart. And cheap. | Sniff. Frostmourne hungers... for value.
+286281 | thumbsdown | Arthas' Gold Coin. Thumbs down. | Fallen prince, fallen price.
+286281 | meh | Arthas' Gold Coin. Chilly. Fine. | Meh. Coin.
+286281 | thumbsup | Arthas' Gold Coin! Cool find! | Thumbs up! Frosty profit!
+286281 | amazed | WOW! Arthas' Gold Coin! Royal treasure! | Amazing! Icy riches!
+286281 | superamazed | ARTHAS' GOLD COIN?! FROSTMOURNE HUNGERS FOR THIS JACKPOT! | STARS! Frozen with joy!
+286283 | sad | Arugal's Gold Coin. Howling at this low price. | Aww. Worgen woe.
+286283 | thumbsdown | Arugal's Gold Coin. Thumbs down. | Cursed.
+286283 | meh | Arugal's Gold Coin. Spooky. Fine. | Meh. Coin.
+286283 | thumbsup | Arugal's Gold Coin! Howling good! | Thumbs up! A-wooo!
+286283 | amazed | WOW! Arugal's Gold Coin! Shadowfang treasure! | Amazing! Howling riches!
+286283 | superamazed | ARUGAL'S GOLD COIN?! HOWLING AT THE MOON! | STARS! Worgen jackpot!
+286284 | sad | Brann Bronzebeard's Gold Coin. Explored, found nothing. | Sniff. No discovery.
+286284 | thumbsdown | Brann's Gold Coin. Thumbs down. | Dead-end dig.
+286284 | meh | Brann's Gold Coin. Explorer-ish. | Meh. Coin.
+286284 | thumbsup | Brann Bronzebeard's Gold Coin! A discovery! | Thumbs up! Great find!
+286284 | amazed | WOW! Brann's Gold Coin! An explorer's treasure! | Amazing! Archaeological riches!
+286284 | superamazed | BRANN BRONZEBEARD'S GOLD COIN?! THE DISCOVERY OF THE CENTURY! | STARS! Explorer's jackpot!
+286287 | sad | Kel'Thuzad's Gold Coin. Lich-ly worthless. | Aww. Cold and cheap.
+286287 | thumbsdown | Kel'Thuzad's Gold Coin. Thumbs down. | Undead value.
+286287 | meh | Kel'Thuzad's Gold Coin. Spooky. Fine. | Meh. Coin.
+286287 | thumbsup | Kel'Thuzad's Gold Coin! Undying profit! | Thumbs up! Lich-tastic!
+286287 | amazed | WOW! Kel'Thuzad's Gold Coin! Naxxramas treasure! | Amazing! Lich riches!
+286287 | superamazed | KEL'THUZAD'S GOLD COIN?! A LICH'S JACKPOT! | STARS! Undying fortune!
+286288 | sad | Lady Jaina Proudmoore's Gold Coin. Not so proud of this price. | Sniff. Frosty.
+286288 | thumbsdown | Jaina's Gold Coin. Thumbs down. | Frozen out.
+286288 | meh | Jaina's Gold Coin. Magic-ish. | Meh. Coin.
+286288 | thumbsup | Lady Jaina Proudmoore's Gold Coin! Proud find! | Thumbs up! Cool!
+286288 | amazed | WOW! Jaina's Gold Coin! A sorceress' treasure! | Amazing! Frosty riches!
+286288 | superamazed | LADY JAINA PROUDMOORE'S GOLD COIN?! A PROUD JACKPOT! | STARS! Frozen with joy!
+286290 | sad | Lady Katrana Prestor's Gold Coin. Suspiciously cheap. | Aww. Something's fishy.
+286290 | thumbsdown | Lady Prestor's Gold Coin. Thumbs down. | Shady.
+286290 | meh | Lady Prestor's Gold Coin. Noble-ish. | Meh. Coin.
+286290 | thumbsup | Lady Katrana Prestor's Gold Coin! Noble profit! | Thumbs up! Classy!
+286290 | amazed | WOW! Lady Prestor's Gold Coin! A dragon's hoard?! | Amazing! Hidden riches!
+286290 | superamazed | LADY KATRANA PRESTOR'S GOLD COIN?! A DRAGON'S HOARD! | STARS! Disguised jackpot!
+286291 | sad | Sylvanas Windrunner's Gold Coin. Banshee wail of a price. | Sniff. Dark and cheap.
+286291 | thumbsdown | Sylvanas' Gold Coin. Thumbs down. | Wailing.
+286291 | meh | Sylvanas' Gold Coin. Shadowy. Fine. | Meh. Coin.
+286291 | thumbsup | Sylvanas Windrunner's Gold Coin! Dark profit! | Thumbs up! Windrunner wealth!
+286291 | amazed | WOW! Sylvanas' Gold Coin! A Banshee Queen's treasure! | Amazing! Dark riches!
+286291 | superamazed | SYLVANAS WINDRUNNER'S GOLD COIN?! A QUEEN'S JACKPOT! | STARS! Windrunner bonanza!
+286292 | sad | Tirion Fordring's Gold Coin. Not so highlord of value. | Aww. Humble.
+286292 | thumbsdown | Tirion's Gold Coin. Thumbs down. | The Light dims.
+286292 | meh | Tirion's Gold Coin. Holy-ish. | Meh. Coin.
+286292 | thumbsup | Tirion Fordring's Gold Coin! Righteous profit! | Thumbs up! Highlord approved!
+286292 | amazed | WOW! Tirion's Gold Coin! A Highlord's treasure! | Amazing! Holy riches!
+286292 | superamazed | TIRION FORDRING'S GOLD COIN?! A RIGHTEOUS JACKPOT! | STARS! The Light shines on us!
+286293 | sad | Archimonde's Gold Coin. Demonically cheap. | Sniff. Burned.
+286293 | thumbsdown | Archimonde's Gold Coin. Thumbs down. | Fel-t bad.
+286293 | meh | Archimonde's Gold Coin. Demonic. Fine. | Meh. Coin.
+286293 | thumbsup | Archimonde's Gold Coin! Fel-tastic! | Thumbs up! Demonic profit!
+286293 | amazed | WOW! Archimonde's Gold Coin! A demon lord's treasure! | Amazing! Fel riches!
+286293 | superamazed | ARCHIMONDE'S GOLD COIN?! A DEMONIC JACKPOT! | STARS! Fel-ing fantastic!
+286294 | sad | Valdrus Blackthorne's Gold Coin. Thorny and cheap. | Aww. Ouch.
+286294 | thumbsdown | Valdrus' Gold Coin. Thumbs down. | Thorny.
+286294 | meh | Valdrus' Gold Coin. Gold-ish. | Meh. Coin.
+286294 | thumbsup | Valdrus Blackthorne's Gold Coin! Nice coin! | Thumbs up! Golden!
+286294 | amazed | WOW! Valdrus Blackthorne's Gold Coin of real worth! | Amazing! Golden riches!
+286294 | superamazed | VALDRUS BLACKTHORNE'S GOLD COIN?! A GOLDEN JACKPOT! | STARS! Thorny treasure!
+286298 | sad | Umbrinoth's Gold Coin. Shadowy and cheap. | Sniff. Dim.
+286298 | thumbsdown | Umbrinoth's Gold Coin. Thumbs down. | In the shadows.
+286298 | meh | Umbrinoth's Gold Coin. Gold-ish. | Meh. Coin.
+286298 | thumbsup | Umbrinoth's Gold Coin! Shiny! | Thumbs up! Golden!
+286298 | amazed | WOW! Umbrinoth's Gold Coin of real worth! | Amazing! Shadowy riches!
+286298 | superamazed | UMBRINOTH'S GOLD COIN?! A SHADOWY JACKPOT! | STARS! Golden glory!
+286299 | sad | Thrall's Gold Coin. Not much honor in this price. | Aww. Lok'tar... sigh.
+286299 | thumbsdown | Thrall's Gold Coin. Thumbs down. | Dishonorable.
+286299 | meh | Thrall's Gold Coin. Orcish. Fine. | Meh. Coin.
+286299 | thumbsup | Thrall's Gold Coin! Lok'tar ogar! | Thumbs up! For the Horde!
+286299 | amazed | WOW! Thrall's Gold Coin! A Warchief's treasure! | Amazing! Honorable riches!
+286299 | superamazed | THRALL'S GOLD COIN?! A WARCHIEF'S JACKPOT! | STARS! Lok'tar ogar!
+286300 | sad | Sonya Darkhallow's Gold Coin. Dark and cheap. | Sniff. Hollow.
+286300 | thumbsdown | Sonya's Gold Coin. Thumbs down. | Darkness.
+286300 | meh | Sonya's Gold Coin. Gold-ish. | Meh. Coin.
+286300 | thumbsup | Sonya Darkhallow's Gold Coin! Shiny! | Thumbs up! Golden!
+286300 | amazed | WOW! Sonya Darkhallow's Gold Coin of real worth! | Amazing! Hallowed riches!
+286300 | superamazed | SONYA DARKHALLOW'S GOLD COIN?! A HALLOWED JACKPOT! | STARS! Golden glory!
+286302 | sad | Zarla Ober's Gold Coin. Cheap, sadly. | Aww. Not much.
+286302 | thumbsdown | Zarla Ober's Gold Coin. Thumbs down. | Tarnished.
+286302 | meh | Zarla Ober's Gold Coin. Gold-ish. | Meh. Coin.
+286302 | thumbsup | Zarla Ober's Gold Coin! Shiny! | Thumbs up! Golden!
+286302 | amazed | WOW! Zarla Ober's Gold Coin of real worth! | Amazing! Golden riches!
+286302 | superamazed | ZARLA OBER'S GOLD COIN?! A GOLDEN JACKPOT! | STARS! Gold, glorious gold!
+286304 | sad | A Footman's Copper Coin. A footman's wage. | Sniff. Humble.
+286304 | thumbsdown | A Footman's Copper Coin. Thumbs down. | Ready for... nothing.
+286304 | meh | A Footman's Copper Coin. Honest money. | Meh. Coin.
+286304 | thumbsup | A Footman's Copper Coin! Ready for profit! | Thumbs up! Hard-earned!
+286304 | amazed | WOW! A Footman's Copper Coin of real worth! | Amazing! Promoted!
+286304 | superamazed | A FOOTMAN'S COPPER COIN?! READY FOR JACKPOT! | STARS! From footman to fortune!
+286306 | sad | Vargoth's Copper Coin. Copper, and cheap. | Aww. Not much magic.
+286306 | thumbsdown | Vargoth's Copper Coin. Thumbs down. | Tarnished.
+286306 | meh | Vargoth's Copper Coin. Coppery. Fine. | Meh. Coin.
+286306 | thumbsup | Vargoth's Copper Coin! Shiny copper! | Thumbs up! Magical!
+286306 | amazed | WOW! Vargoth's Copper Coin of real worth! | Amazing! Copper riches!
+286306 | superamazed | VARGOTH'S COPPER COIN?! A COPPER JACKPOT! | STARS! Copper to gold!
+286307 | sad | Ansirem's Copper Coin. Copper sadness. | Sniff. Not much.
+286307 | thumbsdown | Ansirem's Copper Coin. Thumbs down. | Tarnished.
+286307 | meh | Ansirem's Copper Coin. Coppery. | Meh. Coin.
+286307 | thumbsup | Ansirem's Copper Coin! Shiny! | Thumbs up! Nice coin!
+286307 | amazed | WOW! Ansirem's Copper Coin of real worth! | Amazing! Copper riches!
+286307 | superamazed | ANSIREM'S COPPER COIN?! COPPER JACKPOT! | STARS! Copper to gold!
+286308 | sad | Attumen's Copper Coin. Hunted down to nothing. | Aww. Not much.
+286308 | thumbsdown | Attumen's Copper Coin. Thumbs down. | Unmounted.
+286308 | meh | Attumen's Copper Coin. Coppery. | Meh. Coin.
+286308 | thumbsup | Attumen's Copper Coin! A good hunt! | Thumbs up! Horsey profit!
+286308 | amazed | WOW! Attumen's Copper Coin of real worth! | Amazing! Huntsman riches!
+286308 | superamazed | ATTUMEN'S COPPER COIN?! THE HUNT PAID OFF! | STARS! Midnight jackpot!
+286309 | sad | Danath's Copper Coin. Copper, and cheap. | Sniff. Not much.
+286309 | thumbsdown | Danath's Copper Coin. Thumbs down. | Tarnished.
+286309 | meh | Danath's Copper Coin. Coppery. | Meh. Coin.
+286309 | thumbsup | Danath's Copper Coin! Shiny! | Thumbs up! For the Alliance!
+286309 | amazed | WOW! Danath's Copper Coin of real worth! | Amazing! Copper riches!
+286309 | superamazed | DANATH'S COPPER COIN?! A HEROIC JACKPOT! | STARS! Copper to gold!
+286310 | sad | Elling Trias' Copper Coin. Cheesy and cheap. | Aww. Not much.
+286310 | thumbsdown | Elling Trias' Copper Coin. Thumbs down. | Tarnished.
+286310 | meh | Elling Trias' Copper Coin. Coppery. | Meh. Coin.
+286310 | thumbsup | Elling Trias' Copper Coin! Grate find! | Thumbs up! Cheesy profit!
+286310 | amazed | WOW! Elling Trias' Copper Coin of real worth! | Amazing! Big cheese!
+286310 | superamazed | ELLING TRIAS' COPPER COIN?! THE BIG CHEESE JACKPOT! | STARS! Copper to gold!
+286311 | sad | Falstad Wildhammer's Copper Coin. Hammered by low value. | Sniff. Grounded.
+286311 | thumbsdown | Falstad's Copper Coin. Thumbs down. | Not flying high.
+286311 | meh | Falstad's Copper Coin. Coppery. | Meh. Coin.
+286311 | thumbsup | Falstad Wildhammer's Copper Coin! Wild profit! | Thumbs up! Gryphon-tastic!
+286311 | amazed | WOW! Falstad's Copper Coin of real worth! | Amazing! Flying high!
+286311 | superamazed | FALSTAD WILDHAMMER'S COPPER COIN?! A WILD JACKPOT! | STARS! Gryphon riders' gold!
+286312 | sad | Inigo's Copper Coin. Copper, and cheap. | Aww. Not much.
+286312 | thumbsdown | Inigo's Copper Coin. Thumbs down. | Tarnished.
+286312 | meh | Inigo's Copper Coin. Coppery. | Meh. Coin.
+286312 | thumbsup | Inigo's Copper Coin! Shiny! | Thumbs up! Nice coin!
+286312 | amazed | WOW! Inigo's Copper Coin of real worth! | Amazing! Copper riches!
+286312 | superamazed | INIGO'S COPPER COIN?! COPPER JACKPOT! | STARS! Copper to gold!
+286313 | sad | Landro Longshot's Copper Coin. A long shot, missed. | Sniff. Not much.
+286313 | thumbsdown | Landro's Copper Coin. Thumbs down. | Long shot fail.
+286313 | meh | Landro's Copper Coin. Coppery. | Meh. Coin.
+286313 | thumbsup | Landro Longshot's Copper Coin! Long shot paid off! | Thumbs up! Lucky!
+286313 | amazed | WOW! Landro's Copper Coin of real worth! | Amazing! Against the odds!
+286313 | superamazed | LANDRO LONGSHOT'S COPPER COIN?! THE LONG SHOT JACKPOT! | STARS! Hit the odds!
+286314 | sad | Squire Rowan's Copper Coin. A squire's pittance. | Aww. Not much.
+286314 | thumbsdown | Squire Rowan's Copper Coin. Thumbs down. | Not knightly.
+286314 | meh | Squire Rowan's Copper Coin. Coppery. | Meh. Coin.
+286314 | thumbsup | Squire Rowan's Copper Coin! Knightly profit! | Thumbs up! Arise, coin!
+286314 | amazed | WOW! Squire Rowan's Copper Coin of real worth! | Amazing! Knighted!
+286314 | superamazed | SQUIRE ROWAN'S COPPER COIN?! A KNIGHTLY JACKPOT! | STARS! Copper to gold!
+286315 | sad | Rath'mael's Copper Coin. Copper, and cheap. | Sniff. Not much.
+286315 | thumbsdown | Rath'mael's Copper Coin. Thumbs down. | Tarnished.
+286315 | meh | Rath'mael's Copper Coin. Coppery. | Meh. Coin.
+286315 | thumbsup | Rath'mael's Copper Coin! Shiny! | Thumbs up! Nice coin!
+286315 | amazed | WOW! Rath'mael's Copper Coin of real worth! | Amazing! Copper riches!
+286315 | superamazed | RATH'MAEL'S COPPER COIN?! COPPER JACKPOT! | STARS! Copper to gold!
+286316 | sad | Mason's Copper Coin. Built on nothing. | Aww. Not much.
+286316 | thumbsdown | Mason's Copper Coin. Thumbs down. | Crumbling.
+286316 | meh | Mason's Copper Coin. Coppery. | Meh. Coin.
+286316 | thumbsup | Mason's Copper Coin! Solid profit! | Thumbs up! Well built!
+286316 | amazed | WOW! Mason's Copper Coin of real worth! | Amazing! Built on riches!
+286316 | superamazed | MASON'S COPPER COIN?! A ROCK-SOLID JACKPOT! | STARS! Copper to gold!
+286317 | sad | Ofalo's Copper Coin. Copper, and cheap. | Sniff. Not much.
+286317 | thumbsdown | Ofalo's Copper Coin. Thumbs down. | Tarnished.
+286317 | meh | Ofalo's Copper Coin. Coppery. | Meh. Coin.
+286317 | thumbsup | Ofalo's Copper Coin! Shiny! | Thumbs up! Nice coin!
+286317 | amazed | WOW! Ofalo's Copper Coin of real worth! | Amazing! Copper riches!
+286317 | superamazed | OFALO'S COPPER COIN?! COPPER JACKPOT! | STARS! Copper to gold!
+286318 | sad | Sair's Copper Coin. Copper sadness. | Aww. Not much.
+286318 | thumbsdown | Sair's Copper Coin. Thumbs down. | Tarnished.
+286318 | meh | Sair's Copper Coin. Coppery. | Meh. Coin.
+286318 | thumbsup | Sair's Copper Coin! Shiny! | Thumbs up! Nice coin!
+286318 | amazed | WOW! Sair's Copper Coin of real worth! | Amazing! Copper riches!
+286318 | superamazed | SAIR'S COPPER COIN?! COPPER JACKPOT! | STARS! Copper to gold!
+286327 | sad | Rhonin's Gold Coin. Gold, but not much of it. | Sniff. Not so magical.
+286327 | thumbsdown | Rhonin's Gold Coin. Thumbs down. | Fizzled.
+286327 | meh | Rhonin's Gold Coin. Magic-ish. | Meh. Coin.
+286327 | thumbsup | Rhonin's Gold Coin! Magical profit! | Thumbs up! Golden!
+286327 | amazed | WOW! Rhonin's Gold Coin! A Kirin Tor treasure! | Amazing! Magical riches!
+286327 | superamazed | RHONIN'S GOLD COIN?! A MAGICAL JACKPOT! | STARS! Dalaran gold!
+286328 | sad | Elaadrin Evengale's Silver Coin. Silver, but cheap. | Aww. Not much.
+286328 | thumbsdown | Elaadrin's Silver Coin. Thumbs down. | Tarnished.
+286328 | meh | Elaadrin's Silver Coin. Silvery. | Meh. Coin.
+286328 | thumbsup | Elaadrin Evengale's Silver Coin! Shiny silver! | Thumbs up! Nice coin!
+286328 | amazed | WOW! Elaadrin's Silver Coin of real worth! | Amazing! Silver riches!
+286328 | superamazed | ELAADRIN EVENGALE'S SILVER COIN?! A SILVER JACKPOT! | STARS! Silver to gold!
+286411 | sad | Plant Stem. Just a stem. | Sniff. Wilted value.
+286411 | thumbsdown | Plant Stem. Thumbs down. | Stem-pathetic.
+286411 | meh | Plant Stem. Planty. Fine. | Meh. Stem.
+286411 | thumbsup | Plant Stem! Growing profit! | Thumbs up! Stem-tastic!
+286411 | amazed | WOW! A Plant Stem of real worth! | Amazing! Blooming riches!
+286411 | superamazed | PLANT STEM?! A BLOOMING JACKPOT! | STARS! Growing gold!
+291874 | sad | Ruined Herb Seeds. Ruined, and so is the price. | Aww. Nothing will grow.
+291874 | thumbsdown | Ruined Herb Seeds. Thumbs down. | Seedy.
+291874 | meh | Ruined Herb Seeds. Seedy. Fine. | Meh. Seeds.
+291874 | thumbsup | Ruined Herb Seeds! Seeds of profit! | Thumbs up! Growing value!
+291874 | amazed | WOW! Herb Seeds of real worth! | Amazing! Seeds of fortune!
+291874 | superamazed | RUINED HERB SEEDS?! THE SEEDS OF A JACKPOT! | STARS! Growing gold!

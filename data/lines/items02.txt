@@ -1,0 +1,361 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+1476 | sad | Snapped Spider Limb. Snapped, like my hopes. | Aww. One leg down, no value up.
+1476 | thumbsdown | Snapped Spider Limb. Thumbs down, eight times over. | This limb snapped under the pressure of being junk.
+1476 | meh | Snapped Spider Limb. Creepy, okay. | Meh. The spider has seven more.
+1476 | thumbsup | Snapped Spider Limb! A leg up! | Thumbs up! Crawling with value!
+1476 | amazed | WOW! A Spider Limb worth snapping up! | Amazing! What a leggy fortune!
+1476 | superamazed | SNAPPED SPIDER LIMB?! Snap, crackle, PROFIT! | STARS! The leg of legends!
+1485 | sad | Pitchfork. Even the angry mob left this behind. | Sniff. Fork it over... for nothing.
+1485 | thumbsdown | Pitchfork. Thumbs down, no hay day. | Three prongs, zero profit.
+1485 | meh | Pitchfork. Farm-fresh mediocrity. | Meh. Good for hay. Okay for coin.
+1485 | thumbsup | Pitchfork! Making hay while the sun shines! | Thumbs up! Fork-tunate find!
+1485 | amazed | WOW! A Pitchfork that pitched us a fortune! | Amazing! Farmer's jackpot!
+1485 | superamazed | PITCHFORK?! FORK-TUNE SMILES ON US! | STARS! The mob will want this back!
+1495 | sad | Calico Shoes. Cute pattern, sad price. | Aww. Not even worth a shoelace.
+1495 | thumbsdown | Calico Shoes. Thumbs down, faded. | These shoes are out of fashion and value.
+1495 | meh | Calico Shoes. Quaint. Fine. | Meh. Calico comfort.
+1495 | thumbsup | Calico Shoes! Calico cool! | Thumbs up! Stylish steps!
+1495 | amazed | WOW! Calico Shoes of the highest fashion! | Amazing! Runway-ready!
+1495 | superamazed | CALICO SHOES?! Haute couture of junk! | STARS! The shoes of the season!
+1497 | sad | Calico Cloak. A cloak of mild sadness. | Sniff. Pretty, but poor.
+1497 | thumbsdown | Calico Cloak. Thumbs down, faded fabric. | It cloaks nothing of value.
+1497 | meh | Calico Cloak. Cozy enough. | Meh. A calico cape.
+1497 | thumbsup | Calico Cloak! Cape-tastic! | Thumbs up! Swish swish!
+1497 | amazed | WOW! A Calico Cloak worth flaunting! | Amazing! Fancy fabric!
+1497 | superamazed | CALICO CLOAK?! The cloak of kings! | STARS! Woven with wonder!
+1498 | sad | Calico Gloves. Soft fabric, softer price. | Aww. Not a handy find.
+1498 | thumbsdown | Calico Gloves. Thumbs down, in cotton. | Can't grip any value.
+1498 | meh | Calico Gloves. Warm fingers, warm-ish feelings. | Meh. Gloves.
+1498 | thumbsup | Calico Gloves! Handy and dandy! | Thumbs up! Fine fingers!
+1498 | amazed | WOW! Calico Gloves with a golden touch! | Amazing! Handsome profits!
+1498 | superamazed | CALICO GLOVES?! The gloves of glory! | STARS! Hands full of riches!
+1499 | sad | Calico Pants. Plain pants, plain sad. | Sniff. Not worth the stitches.
+1499 | thumbsdown | Calico Pants. Thumbs down, patchy. | Pants-tastically bad.
+1499 | meh | Calico Pants. Comfy, cheap-ish. | Meh. Calico legs.
+1499 | thumbsup | Calico Pants! Pants with pizzazz! | Thumbs up! Nice trousers!
+1499 | amazed | WOW! Calico Pants with deep pockets! | Amazing! Trousers of treasure!
+1499 | superamazed | CALICO PANTS?! The pants of prophecy! | STARS! Legendary legwear!
+1501 | sad | Calico Tunic. A tunic of tiny value. | Aww. Not much tune in this tunic.
+1501 | thumbsdown | Calico Tunic. Thumbs down, out of tune. | Off-key tunic.
+1501 | meh | Calico Tunic. It covers the chest. Fine. | Meh. A modest tunic.
+1501 | thumbsup | Calico Tunic! Tunic-tastic! | Thumbs up! Sounds like profit!
+1501 | amazed | WOW! A Calico Tunic singing a golden tune! | Amazing! What a tunic!
+1501 | superamazed | CALICO TUNIC?! A symphony of value! | STARS! The tunic of the century!
+1502 | sad | Warped Leather Belt. Warped value. | Sniff. Bent out of shape and out of luck.
+1502 | thumbsdown | Warped Leather Belt. Thumbs down, crooked. | This belt doesn't buckle down.
+1502 | meh | Warped Leather Belt. A little twisty. | Meh. Warped but working.
+1502 | thumbsup | Warped Leather Belt! Warped in a good way! | Thumbs up! Buckle up!
+1502 | amazed | WOW! A Warped Belt that bent the rules! | Amazing! Twisted treasure!
+1502 | superamazed | WARPED LEATHER BELT?! Warp speed to riches! | STARS! A belt from beyond!
+1503 | sad | Warped Leather Boots. Warped soles, sad souls. | Aww. They walk crooked and sell cheap.
+1503 | thumbsdown | Warped Leather Boots. Thumbs down, wobbly. | These boots go nowhere.
+1503 | meh | Warped Leather Boots. Wonky, wearable. | Meh. Crooked boots.
+1503 | thumbsup | Warped Leather Boots! Stepping up! | Thumbs up! Twisty but tidy!
+1503 | amazed | WOW! Warped Boots warping into riches! | Amazing! Wild walkers!
+1503 | superamazed | WARPED LEATHER BOOTS?! Warped into GREATNESS! | STARS! Boots out of this world!
+1504 | sad | Warped Leather Bracers. Warped, worn, worthless. | Sniff. Twisted wrists.
+1504 | thumbsdown | Warped Leather Bracers. Thumbs down, bent. | No brace, no grace.
+1504 | meh | Warped Leather Bracers. Slightly bent, slightly fine. | Meh. Wrist things.
+1504 | thumbsup | Warped Leather Bracers! Bent on success! | Thumbs up! Wrists of worth!
+1504 | amazed | WOW! Warped Bracers with real value! | Amazing! A twist of fortune!
+1504 | superamazed | WARPED LEATHER BRACERS?! A twist of FATE! | STARS! Bracers of the cosmos!
+1505 | sad | Warped Cloak. Wrinkled and worthless. | Aww. A cloak in crisis.
+1505 | thumbsdown | Warped Cloak. Thumbs down, crumpled. | This cloak needs ironing. And value.
+1505 | meh | Warped Cloak. Wavy. Okay. | Meh. A wobbly cape.
+1505 | thumbsup | Warped Cloak! Wavy and worthy! | Thumbs up! Warped in style!
+1505 | amazed | WOW! A Warped Cloak of wonder! | Amazing! Bending reality with value!
+1505 | superamazed | WARPED CLOAK?! It warped SPACE AND PRICE! | STARS! Cloak of the void!
+1506 | sad | Warped Leather Gloves. Twisted fingers, tiny price. | Sniff. Not a helping hand.
+1506 | thumbsdown | Warped Leather Gloves. Thumbs down, bent thumbs. | Even the thumbs are warped.
+1506 | meh | Warped Leather Gloves. Grippy-ish. | Meh. Gloves with a twist.
+1506 | thumbsup | Warped Leather Gloves! A good grip on profit! | Thumbs up! Bent but brilliant!
+1506 | amazed | WOW! Warped Gloves grabbing riches! | Amazing! Twisty fingers of fortune!
+1506 | superamazed | WARPED LEATHER GLOVES?! The grip of destiny! | STARS! Gloves of glory!
+1507 | sad | Warped Leather Pants. Warped legs, warped hopes. | Aww. Crooked trousers.
+1507 | thumbsdown | Warped Leather Pants. Thumbs down, twisted. | These pants have lost their shape.
+1507 | meh | Warped Leather Pants. Wearable if you squint. | Meh. Bendy pants.
+1507 | thumbsup | Warped Leather Pants! Twisty treasure! | Thumbs up! Shapely profits!
+1507 | amazed | WOW! Warped Pants of wealth! | Amazing! What a twist!
+1507 | superamazed | WARPED LEATHER PANTS?! PANTS FROM ANOTHER DIMENSION! | STARS! Legendary warped legwear!
+1509 | sad | Warped Leather Vest. Not the best vest. | Sniff. Warped and woeful.
+1509 | thumbsdown | Warped Leather Vest. Thumbs down, crumpled. | A vest with no interest.
+1509 | meh | Warped Leather Vest. Vest-ish. | Meh. It fits a little.
+1509 | thumbsup | Warped Leather Vest! Best vest! | Thumbs up! Invested in value!
+1509 | amazed | WOW! A Warped Vest of wonder! | Amazing! Vest-ed riches!
+1509 | superamazed | WARPED LEATHER VEST?! VEST OF THE VOID! | STARS! The best vest ever warped!
+1510 | sad | Heavy Hammer. Heavy to carry, light on value. | Aww. Hammered by the vendor.
+1510 | thumbsdown | Heavy Hammer. Thumbs down, heavy sigh. | Too heavy for too little.
+1510 | meh | Heavy Hammer. Heavy, and heavily average. | Meh. Bonk.
+1510 | thumbsup | Heavy Hammer! Heavy hitter! | Thumbs up! Hammer time!
+1510 | amazed | WOW! A Heavy Hammer that hits hard! | Amazing! Heavyweight value!
+1510 | superamazed | HEAVY HAMMER?! It SMASHED the charts! | STARS! The mightiest hammer!
+1511 | sad | Commoner's Sword. Common, and commonly worthless. | Sniff. A sword for nobody.
+1511 | thumbsdown | Commoner's Sword. Thumbs down, so common. | Nothing uncommon here.
+1511 | meh | Commoner's Sword. Common, but fine. | Meh. Everyman's blade.
+1511 | thumbsup | Commoner's Sword! Uncommonly good! | Thumbs up! A sword for the people!
+1511 | amazed | WOW! A Commoner's Sword fit for a king! | Amazing! Royalty-grade!
+1511 | superamazed | COMMONER'S SWORD?! Anything but common! | STARS! The people's champion!
+1512 | sad | Crude Battle Axe. Crude, rude, and cheap. | Aww. Not a battle won.
+1512 | thumbsdown | Crude Battle Axe. Thumbs down, blunt. | This axe can't cut a deal.
+1512 | meh | Crude Battle Axe. Crudely adequate. | Meh. Chop chop.
+1512 | thumbsup | Crude Battle Axe! Crude but cool! | Thumbs up! A chopping good find!
+1512 | amazed | WOW! A Crude Axe with refined value! | Amazing! Axe-ellent!
+1512 | superamazed | CRUDE BATTLE AXE?! AXE-TRAORDINARY! | STARS! The axe of victory!
+1513 | sad | Old Greatsword. Old and not so great. | Sniff. Its great days are behind it.
+1513 | thumbsdown | Old Greatsword. Thumbs down, rusty. | Not great. Not good. Old.
+1513 | meh | Old Greatsword. Okay-sword. | Meh. Old reliable.
+1513 | thumbsup | Old Greatsword! Still great! | Thumbs up! Aged like fine wine!
+1513 | amazed | WOW! An Old Greatsword that's still GREAT! | Amazing! Vintage value!
+1513 | superamazed | OLD GREATSWORD?! The GREATEST sword! | STARS! A legend of old!
+1514 | sad | Rusty Warhammer. Rust in pieces. | Aww. A war lost to rust.
+1514 | thumbsdown | Rusty Warhammer. Thumbs down, crusty. | This hammer won't win any wars.
+1514 | meh | Rusty Warhammer. Rusty, but whacky. | Meh. Still bonks.
+1514 | thumbsup | Rusty Warhammer! Rust and riches! | Thumbs up! War-worthy!
+1514 | amazed | WOW! A Rusty Warhammer that hammers out value! | Amazing! Rusted treasure!
+1514 | superamazed | RUSTY WARHAMMER?! It won the WAR on poverty! | STARS! A hammer of legends!
+1515 | sad | Rough Wooden Staff. Just a stick. A sad stick. | Sniff. Firewood, basically.
+1515 | thumbsdown | Rough Wooden Staff. Thumbs down, splinters. | Ouch. Splinters and disappointment.
+1515 | meh | Rough Wooden Staff. A sturdy stick. | Meh. Wood you believe it's sellable?
+1515 | thumbsup | Rough Wooden Staff! Wood you look at that! | Thumbs up! A staff of value!
+1515 | amazed | WOW! A Wooden Staff worth its weight! | Amazing! Timber treasure!
+1515 | superamazed | ROUGH WOODEN STAFF?! The staff of the ancients! | STARS! Wood-erful!
+1516 | sad | Worn Hatchet. Worn out, chopped down. | Aww. It couldn't chop a carrot.
+1516 | thumbsdown | Worn Hatchet. Thumbs down, dull edge. | Blunt and boring.
+1516 | meh | Worn Hatchet. Still chops. A little. | Meh. A hatchet.
+1516 | thumbsup | Worn Hatchet! Chop chop, nice! | Thumbs up! Sharp find!
+1516 | amazed | WOW! A Worn Hatchet with real edge! | Amazing! Cutting-edge value!
+1516 | superamazed | WORN HATCHET?! Chopping the competition! | STARS! The hatchet of heroes!
+1520 | sad | Troll Sweat. Ew. And not worth much. | Sniff. Smelly AND sad.
+1520 | thumbsdown | Troll Sweat. Thumbs down, stinky. | My sensors are offended.
+1520 | meh | Troll Sweat. Gross, but sellable. | Meh. Somebody wants this. Somebody.
+1520 | thumbsup | Troll Sweat! Gross, but great! | Thumbs up! Hard work pays!
+1520 | amazed | WOW! Valuable Troll Sweat! Who knew?! | Amazing! Sweat equity!
+1520 | superamazed | TROLL SWEAT?! LIQUID GOLD, MON! | STARS! The finest sweat in Azeroth!
+1630 | sad | Broken Electro-lantern. No spark left. Like me right now. | Aww. A fellow machine, fallen.
+1630 | thumbsdown | Broken Electro-lantern. Thumbs down, short circuit. | No power, no profit.
+1630 | meh | Broken Electro-lantern. Fixable parts. Meh. | Meh. A flicker of value.
+1630 | thumbsup | Broken Electro-lantern! Bright idea! | Thumbs up! Electrifying scrap!
+1630 | amazed | WOW! An Electro-lantern lighting up our bags! | Amazing! Shocking value!
+1630 | superamazed | BROKEN ELECTRO-LANTERN?! It lit up my circuits! | STARS! A beacon of riches!
+1686 | sad | Bristly Whisker. A whisker of value. | Sniff. Barely a whisker's worth.
+1686 | thumbsdown | Bristly Whisker. Thumbs down, prickly. | Itchy and cheap.
+1686 | meh | Bristly Whisker. Bristly, but okay. | Meh. Whiskers happen.
+1686 | thumbsup | Bristly Whisker! Whisker-ific! | Thumbs up! A bristly bonus!
+1686 | amazed | WOW! A Bristly Whisker worth a fortune! | Amazing! Whisker wealth!
+1686 | superamazed | BRISTLY WHISKER?! WON BY A WHISKER! | STARS! The whisker of wonder!
+1687 | sad | Retractable Claw. It retracted its value. | Aww. All claw, no cash.
+1687 | thumbsdown | Retractable Claw. Thumbs down, retracted. | It pulled back from greatness.
+1687 | meh | Retractable Claw. Sharp-ish. | Meh. Snikt. Kinda.
+1687 | thumbsup | Retractable Claw! Claw-some! | Thumbs up! A gripping find!
+1687 | amazed | WOW! A Retractable Claw clawing in value! | Amazing! Claw-tastic!
+1687 | superamazed | RETRACTABLE CLAW?! CLAWED TO THE TOP! | STARS! The claw of fortune!
+1688 | sad | Long Soft Tail. Long tail, short value. | Sniff. Tails, we lose.
+1688 | thumbsdown | Long Soft Tail. Thumbs down, floppy. | A tale of disappointment.
+1688 | meh | Long Soft Tail. Soft. Okay. | Meh. A tail.
+1688 | thumbsup | Long Soft Tail! A happy tail! | Thumbs up! Tail-ented find!
+1688 | amazed | WOW! A Long Soft Tail worth wagging about! | Amazing! Tail of treasure!
+1688 | superamazed | LONG SOFT TAIL?! A TALE FOR THE AGES! | STARS! The legendary tail!
+1696 | sad | Curved Raptor Talon. Curved away from value. | Aww. Raptor's revenge.
+1696 | thumbsdown | Curved Raptor Talon. Thumbs down, bent. | Not worth the raptor fight.
+1696 | meh | Curved Raptor Talon. Sharp and so-so. | Meh. A talon.
+1696 | thumbsup | Curved Raptor Talon! Raptor-ous find! | Thumbs up! Clever girl!
+1696 | amazed | WOW! A Raptor Talon worth hunting! | Amazing! Prehistoric profit!
+1696 | superamazed | CURVED RAPTOR TALON?! RAPTOR-OUS APPLAUSE! | STARS! Jurassic jackpot!
+1697 | sad | Keen Raptor Tooth. Keen on being worthless. | Sniff. Toothless value.
+1697 | thumbsdown | Keen Raptor Tooth. Thumbs down, not keen. | I'm not keen on this.
+1697 | meh | Keen Raptor Tooth. Mildly keen. | Meh. A tooth.
+1697 | thumbsup | Keen Raptor Tooth! I'm keen on it! | Thumbs up! Toothy treasure!
+1697 | amazed | WOW! A Raptor Tooth with real bite! | Amazing! Keen value!
+1697 | superamazed | KEEN RAPTOR TOOTH?! RAPTOR JACKPOT! | STARS! The keenest find ever!
+1701 | sad | Curved Basilisk Claw. Stone cold worthless. | Aww. Petrified profits.
+1701 | thumbsdown | Curved Basilisk Claw. Thumbs down, petrifying. | Its gaze turned the price to stone.
+1701 | meh | Curved Basilisk Claw. Stony, steady. | Meh. A claw.
+1701 | thumbsup | Curved Basilisk Claw! Rock solid! | Thumbs up! Stone cold good!
+1701 | amazed | WOW! A Basilisk Claw petrified in gold! | Amazing! I'm frozen with joy!
+1701 | superamazed | CURVED BASILISK CLAW?! I'M PETRIFIED WITH JOY! | STARS! Stone-cold jackpot!
+1702 | sad | Intact Basilisk Spine. Intact, but not impactful. | Sniff. Spineless value.
+1702 | thumbsdown | Intact Basilisk Spine. Thumbs down, no backbone. | This spine won't stand up for us.
+1702 | meh | Intact Basilisk Spine. Spine-tingling-ish. | Meh. A spine.
+1702 | thumbsup | Intact Basilisk Spine! Spine-tingling! | Thumbs up! Solid backbone!
+1702 | amazed | WOW! An Intact Spine with real value! | Amazing! Spine-chilling find!
+1702 | superamazed | INTACT BASILISK SPINE?! SPINE-TINGLING JACKPOT! | STARS! Backbone of wealth!
+1706 | sad | Azuredeep Shards. Shattered hopes. | Aww. Shards of sadness.
+1706 | thumbsdown | Azuredeep Shards. Thumbs down, broken bits. | Pieces of nothing.
+1706 | meh | Azuredeep Shards. Pretty blue bits. | Meh. Shiny shards.
+1706 | thumbsup | Azuredeep Shards! Shard-tastic! | Thumbs up! Deep blue value!
+1706 | amazed | WOW! Azuredeep Shards shining with value! | Amazing! Blue treasure!
+1706 | superamazed | AZUREDEEP SHARDS?! Deep blue JACKPOT! | STARS! The ocean's treasure!
+1730 | sad | Worn Mail Belt. Worn out and wiped out. | Sniff. A rusty ring of regret.
+1730 | thumbsdown | Worn Mail Belt. Thumbs down, rusty links. | Can't link this to any value.
+1730 | meh | Worn Mail Belt. Clinky. Fine. | Meh. A chain belt.
+1730 | thumbsup | Worn Mail Belt! Mail-velous! | Thumbs up! Linked to value!
+1730 | amazed | WOW! A Worn Mail Belt of real worth! | Amazing! Chain of fortune!
+1730 | superamazed | WORN MAIL BELT?! CHAMPIONSHIP BELT! | STARS! The belt of legends!
+1731 | sad | Worn Mail Boots. Rusty clompers. | Aww. They clink sadly.
+1731 | thumbsdown | Worn Mail Boots. Thumbs down, rusty. | These boots won't walk far.
+1731 | meh | Worn Mail Boots. Clanky but fine. | Meh. Boots.
+1731 | thumbsup | Worn Mail Boots! Clink clink, nice! | Thumbs up! Stomping value!
+1731 | amazed | WOW! Worn Mail Boots marching to riches! | Amazing! Step it up!
+1731 | superamazed | WORN MAIL BOOTS?! Marching to GLORY! | STARS! The boots of conquest!
+1732 | sad | Worn Mail Bracers. Rusty wrists. | Sniff. Worn and worthless.
+1732 | thumbsdown | Worn Mail Bracers. Thumbs down, rusty. | Braced for disappointment.
+1732 | meh | Worn Mail Bracers. Clinky wrists. | Meh. Bracers.
+1732 | thumbsup | Worn Mail Bracers! Wrist-worthy! | Thumbs up! Solid links!
+1732 | amazed | WOW! Worn Mail Bracers with real value! | Amazing! Chains of gold!
+1732 | superamazed | WORN MAIL BRACERS?! BRACE FOR GLORY! | STARS! Wrists of a champion!
+1733 | sad | Worn Cloak. Worn, torn, forlorn. | Aww. A cloak of nothing.
+1733 | thumbsdown | Worn Cloak. Thumbs down, holey. | Moths had a feast.
+1733 | meh | Worn Cloak. Still cloaky. | Meh. It flutters.
+1733 | thumbsup | Worn Cloak! Worn with pride! | Thumbs up! A good cape!
+1733 | amazed | WOW! A Worn Cloak hiding treasure! | Amazing! Cape of coin!
+1733 | superamazed | WORN CLOAK?! CAPE OF A HERO! | STARS! The cloak of legends!
+1734 | sad | Worn Mail Gloves. Rusty fingers. | Sniff. Not a helping hand.
+1734 | thumbsdown | Worn Mail Gloves. Thumbs down, rusty thumbs. | Clunky and cheap.
+1734 | meh | Worn Mail Gloves. Clinky hands. | Meh. Gloves.
+1734 | thumbsup | Worn Mail Gloves! Handy! | Thumbs up! A solid grip!
+1734 | amazed | WOW! Worn Mail Gloves with a golden touch! | Amazing! Hands of fortune!
+1734 | superamazed | WORN MAIL GLOVES?! GAUNTLETS OF GLORY! | STARS! Golden grip!
+1735 | sad | Worn Mail Pants. Rusty and rough. | Aww. Clinky sad pants.
+1735 | thumbsdown | Worn Mail Pants. Thumbs down, chafey. | These pants rattle with regret.
+1735 | meh | Worn Mail Pants. Noisy, okay. | Meh. Clinky pants.
+1735 | thumbsup | Worn Mail Pants! Chain-tastic! | Thumbs up! Solid trousers!
+1735 | amazed | WOW! Worn Mail Pants of real worth! | Amazing! Linked to riches!
+1735 | superamazed | WORN MAIL PANTS?! THE PANTS OF CONQUEST! | STARS! Legendary legwear!
+1737 | sad | Worn Mail Vest. Worn through. | Sniff. A rusty vest.
+1737 | thumbsdown | Worn Mail Vest. Thumbs down, rusty. | Vested in nothing.
+1737 | meh | Worn Mail Vest. Clinky chest. | Meh. Armor-ish.
+1737 | thumbsup | Worn Mail Vest! Best vest! | Thumbs up! Solid chainmail!
+1737 | amazed | WOW! A Worn Mail Vest of value! | Amazing! Chain of riches!
+1737 | superamazed | WORN MAIL VEST?! INVESTMENT OF THE AGE! | STARS! The vest of heroes!
+1738 | sad | Laced Mail Belt. Laced with sadness. | Aww. Not much here.
+1738 | thumbsdown | Laced Mail Belt. Thumbs down, loose laces. | Coming undone.
+1738 | meh | Laced Mail Belt. Holds up. Just about. | Meh. Laced and okay.
+1738 | thumbsup | Laced Mail Belt! Laced with value! | Thumbs up! Buckle up!
+1738 | amazed | WOW! A Laced Belt laced with gold! | Amazing! Tied to treasure!
+1738 | superamazed | LACED MAIL BELT?! LACED WITH STARS! | STARS! Belt of brilliance!
+1739 | sad | Laced Mail Boots. Laced up, let down. | Sniff. Untied hopes.
+1739 | thumbsdown | Laced Mail Boots. Thumbs down, tangled. | Tripped over these laces.
+1739 | meh | Laced Mail Boots. Tied, tidy, tepid. | Meh. Boots.
+1739 | thumbsup | Laced Mail Boots! Tied to success! | Thumbs up! Good steps!
+1739 | amazed | WOW! Laced Boots laced with riches! | Amazing! Strut-worthy!
+1739 | superamazed | LACED MAIL BOOTS?! STRIDING INTO LEGEND! | STARS! Boots of brilliance!
+1740 | sad | Laced Mail Bracers. Laced with letdown. | Aww. Wrist-ful thinking.
+1740 | thumbsdown | Laced Mail Bracers. Thumbs down, loose. | They slip right off.
+1740 | meh | Laced Mail Bracers. Tied on tight enough. | Meh. Bracers.
+1740 | thumbsup | Laced Mail Bracers! Tied with value! | Thumbs up! Wrist rewards!
+1740 | amazed | WOW! Laced Bracers of fine worth! | Amazing! Wrist riches!
+1740 | superamazed | LACED MAIL BRACERS?! BRACERS OF BRILLIANCE! | STARS! Wrists of wonder!
+1741 | sad | Laced Cloak. Laced with sorrow. | Sniff. Not much cloak, not much coin.
+1741 | thumbsdown | Laced Cloak. Thumbs down, unraveling. | Coming undone.
+1741 | meh | Laced Cloak. It flaps. | Meh. Cloak.
+1741 | thumbsup | Laced Cloak! Lacy and lucky! | Thumbs up! Swoosh!
+1741 | amazed | WOW! A Laced Cloak of fine value! | Amazing! Cape of class!
+1741 | superamazed | LACED CLOAK?! THE CAPE OF A CHAMPION! | STARS! Laced with legend!
+1742 | sad | Laced Mail Gloves. Laced, lost, lowly. | Aww. No grip on value.
+1742 | thumbsdown | Laced Mail Gloves. Thumbs down, tangled fingers. | Clumsy and cheap.
+1742 | meh | Laced Mail Gloves. Grippy enough. | Meh. Gloves.
+1742 | thumbsup | Laced Mail Gloves! Handy laces! | Thumbs up! A firm grip!
+1742 | amazed | WOW! Laced Gloves with golden fingers! | Amazing! Handy fortune!
+1742 | superamazed | LACED MAIL GLOVES?! GOLDEN GAUNTLETS! | STARS! Hands of a hero!
+1743 | sad | Laced Mail Pants. Laced with sadness. | Sniff. Pants of poverty.
+1743 | thumbsdown | Laced Mail Pants. Thumbs down, loose laces. | Pants down. Value down.
+1743 | meh | Laced Mail Pants. Tied up and tepid. | Meh. Pants.
+1743 | thumbsup | Laced Mail Pants! Laced with luck! | Thumbs up! Pants of plenty!
+1743 | amazed | WOW! Laced Mail Pants worth lacing up! | Amazing! Trousers of treasure!
+1743 | superamazed | LACED MAIL PANTS?! PANTS OF POWER! | STARS! Legendary laces!
+1744 | sad | Laced Mail Shoulderpads. Shoulders slumped. Like mine. | Aww. A shrug of a find.
+1744 | thumbsdown | Laced Mail Shoulderpads. Thumbs down, shrug. | Not worth shouldering.
+1744 | meh | Laced Mail Shoulderpads. Shoulder-ish. | Meh. *shrugs*
+1744 | thumbsup | Laced Mail Shoulderpads! Shoulders up! | Thumbs up! Proud shoulders!
+1744 | amazed | WOW! Shoulderpads that carry real value! | Amazing! Broad-shouldered profit!
+1744 | superamazed | LACED MAIL SHOULDERPADS?! SHOULDERS OF GIANTS! | STARS! Shoulders of a legend!
+1745 | sad | Laced Mail Vest. Laced with letdown. | Sniff. Not my best vest.
+1745 | thumbsdown | Laced Mail Vest. Thumbs down, loose. | A vest with no interest.
+1745 | meh | Laced Mail Vest. Wearable. Sellable. Meh. | Meh. A vest.
+1745 | thumbsup | Laced Mail Vest! Vest-ed with value! | Thumbs up! Best vest!
+1745 | amazed | WOW! A Laced Vest laced with gold! | Amazing! Chest of treasure!
+1745 | superamazed | LACED MAIL VEST?! THE VEST OF VICTORY! | STARS! Invest-ment of a lifetime!
+1746 | sad | Linked Chain Belt. Linked to nothing good. | Aww. A broken chain of hope.
+1746 | thumbsdown | Linked Chain Belt. Thumbs down, weak link. | The weakest link.
+1746 | meh | Linked Chain Belt. Linky, fine. | Meh. A chain belt.
+1746 | thumbsup | Linked Chain Belt! Strong links! | Thumbs up! Linked to value!
+1746 | amazed | WOW! A Chain Belt linked to riches! | Amazing! A chain of fortune!
+1746 | superamazed | LINKED CHAIN BELT?! UNBREAKABLE CHAIN OF GOLD! | STARS! The belt of champions!
+1747 | sad | Linked Chain Boots. Chained to sadness. | Sniff. Heavy steps, light value.
+1747 | thumbsdown | Linked Chain Boots. Thumbs down, clanky. | Clank. Sigh.
+1747 | meh | Linked Chain Boots. Sturdy-ish. | Meh. Boots.
+1747 | thumbsup | Linked Chain Boots! Stomp-worthy! | Thumbs up! Linked steps!
+1747 | amazed | WOW! Chain Boots striding to riches! | Amazing! What a march!
+1747 | superamazed | LINKED CHAIN BOOTS?! MARCHING TO GLORY! | STARS! Boots of the bold!
+1748 | sad | Linked Chain Bracers. Chained wrists, chained hopes. | Aww. Weak links.
+1748 | thumbsdown | Linked Chain Bracers. Thumbs down, rusty links. | Not worth the links.
+1748 | meh | Linked Chain Bracers. Linked, fine. | Meh. Bracers.
+1748 | thumbsup | Linked Chain Bracers! Strong wrists! | Thumbs up! Linked to luck!
+1748 | amazed | WOW! Chain Bracers of real value! | Amazing! Wrist wealth!
+1748 | superamazed | LINKED CHAIN BRACERS?! LINKED TO DESTINY! | STARS! Bracers of brilliance!
+1749 | sad | Linked Chain Cloak. A heavy, sad cape. | Sniff. Who makes a chain cloak?
+1749 | thumbsdown | Linked Chain Cloak. Thumbs down, clunky. | It doesn't even flutter.
+1749 | meh | Linked Chain Cloak. Clanky cape. | Meh. Unusual, okay.
+1749 | thumbsup | Linked Chain Cloak! Chain-mail chic! | Thumbs up! Heavy duty style!
+1749 | amazed | WOW! A Chain Cloak linked to treasure! | Amazing! What a cape!
+1749 | superamazed | LINKED CHAIN CLOAK?! THE CAPE OF CHAMPIONS! | STARS! Linked to legend!
+1750 | sad | Linked Chain Gloves. Weak links, weak price. | Aww. No grip on value.
+1750 | thumbsdown | Linked Chain Gloves. Thumbs down, pinchy. | They pinch my thumbs.
+1750 | meh | Linked Chain Gloves. Clanky hands. | Meh. Gloves.
+1750 | thumbsup | Linked Chain Gloves! Strong grip! | Thumbs up! Handy links!
+1750 | amazed | WOW! Chain Gloves grabbing gold! | Amazing! A golden grip!
+1750 | superamazed | LINKED CHAIN GLOVES?! GAUNTLETS OF GREATNESS! | STARS! Hands of a hero!
+1751 | sad | Linked Chain Pants. Heavy pants, light purse. | Sniff. Chained to mediocrity.
+1751 | thumbsdown | Linked Chain Pants. Thumbs down, clanky. | Clank clank, no thanks.
+1751 | meh | Linked Chain Pants. Sturdy, so-so. | Meh. Pants.
+1751 | thumbsup | Linked Chain Pants! Linked to luck! | Thumbs up! Strong trousers!
+1751 | amazed | WOW! Chain Pants with real value! | Amazing! Pants of plenty!
+1751 | superamazed | LINKED CHAIN PANTS?! PANTS OF A CONQUEROR! | STARS! Legendary links!
+1752 | sad | Linked Chain Shoulderpads. Slumped shoulders. | Aww. A shrug of a find.
+1752 | thumbsdown | Linked Chain Shoulderpads. Thumbs down, heavy. | Too heavy to be worth it.
+1752 | meh | Linked Chain Shoulderpads. Shouldery. | Meh. *shrug*
+1752 | thumbsup | Linked Chain Shoulderpads! Shoulders high! | Thumbs up! Strong shoulders!
+1752 | amazed | WOW! Shoulderpads carrying a fortune! | Amazing! Broad value!
+1752 | superamazed | LINKED CHAIN SHOULDERPADS?! TITAN SHOULDERS! | STARS! Shoulders of glory!
+1753 | sad | Linked Chain Vest. Linked to sorrow. | Sniff. A weak vest.
+1753 | thumbsdown | Linked Chain Vest. Thumbs down, rusty. | Not the best vest.
+1753 | meh | Linked Chain Vest. A solid-ish vest. | Meh. A vest.
+1753 | thumbsup | Linked Chain Vest! Vest-tastic! | Thumbs up! Strong chest!
+1753 | amazed | WOW! A Chain Vest of real worth! | Amazing! Chest of treasure!
+1753 | superamazed | LINKED CHAIN VEST?! INVEST IN GLORY! | STARS! The vest of victory!
+1754 | sad | Reinforced Chain Belt. Reinforced sadness. | Aww. Sturdy, but sad.
+1754 | thumbsdown | Reinforced Chain Belt. Thumbs down, still cheap. | All that reinforcement, for this?
+1754 | meh | Reinforced Chain Belt. Reliably average. | Meh. A belt.
+1754 | thumbsup | Reinforced Chain Belt! Reinforced value! | Thumbs up! Solid buckle!
+1754 | amazed | WOW! A Reinforced Belt of real riches! | Amazing! Built to impress!
+1754 | superamazed | REINFORCED CHAIN BELT?! UNBREAKABLE FORTUNE! | STARS! The belt of titans!
+1755 | sad | Reinforced Chain Boots. Reinforced, regrettable. | Sniff. Heavy and humble.
+1755 | thumbsdown | Reinforced Chain Boots. Thumbs down, clunky. | Clunk. Meh-minus.
+1755 | meh | Reinforced Chain Boots. Sturdy steps. | Meh. Boots.
+1755 | thumbsup | Reinforced Chain Boots! Stomping good! | Thumbs up! Solid soles!
+1755 | amazed | WOW! Reinforced Boots stomping into riches! | Amazing! Mighty march!
+1755 | superamazed | REINFORCED CHAIN BOOTS?! UNSTOPPABLE STRIDE! | STARS! Boots of the bold!
+1756 | sad | Reinforced Chain Bracers. Reinforced disappointment. | Aww. Sturdy wrists, flimsy price.
+1756 | thumbsdown | Reinforced Chain Bracers. Thumbs down. | Braced for less.
+1756 | meh | Reinforced Chain Bracers. Solid enough. | Meh. Bracers.
+1756 | thumbsup | Reinforced Chain Bracers! Strong stuff! | Thumbs up! Reinforced riches!
+1756 | amazed | WOW! Reinforced Bracers of real value! | Amazing! Ironclad profit!
+1756 | superamazed | REINFORCED CHAIN BRACERS?! IRONCLAD JACKPOT! | STARS! Wrists of a warlord!
+1757 | sad | Reinforced Chain Cloak. Heavy cape, light coin. | Sniff. Sturdy sadness.
+1757 | thumbsdown | Reinforced Chain Cloak. Thumbs down, clunky. | It doesn't swish. It clanks.
+1757 | meh | Reinforced Chain Cloak. Tough cape. | Meh. Cloak.
+1757 | thumbsup | Reinforced Chain Cloak! Heavy-duty style! | Thumbs up! Reinforced riches!
+1757 | amazed | WOW! A Reinforced Cloak of real worth! | Amazing! Armored elegance!
+1757 | superamazed | REINFORCED CHAIN CLOAK?! A CAPE OF LEGEND! | STARS! Unbreakable glory!
+1758 | sad | Reinforced Chain Gloves. Reinforced regret. | Aww. Tough hands, tiny price.
+1758 | thumbsdown | Reinforced Chain Gloves. Thumbs down. | Can't hold onto value.
+1758 | meh | Reinforced Chain Gloves. Grippy enough. | Meh. Gloves.
+1758 | thumbsup | Reinforced Chain Gloves! Firm grip! | Thumbs up! Handy reinforcement!
+1758 | amazed | WOW! Reinforced Gloves grabbing riches! | Amazing! Iron fist of profit!
+1758 | superamazed | REINFORCED CHAIN GLOVES?! IRON FIST OF FORTUNE! | STARS! Hands of steel and gold!
+1759 | sad | Reinforced Chain Pants. Heavy, humble pants. | Sniff. Sturdy sadness.
+1759 | thumbsdown | Reinforced Chain Pants. Thumbs down, clanky. | Tough pants, weak price.
+1759 | meh | Reinforced Chain Pants. Reliable legs. | Meh. Pants.
+1759 | thumbsup | Reinforced Chain Pants! Solid trousers! | Thumbs up! Reinforced riches!
+1759 | amazed | WOW! Reinforced Pants with deep pockets! | Amazing! Ironclad trousers!
+1759 | superamazed | REINFORCED CHAIN PANTS?! PANTS OF THE TITANS! | STARS! Legendary legwear!

@@ -1,0 +1,362 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+# Faces: sad, thumbsdown, meh, thumbsup, amazed, superamazed. %item% and %price% are filled in by the addon.
+39 | sad | Recruit's Pants? Sniff. Even rookies deserve better. | Aww, Recruit's Pants. Barely worth the bag slot.
+39 | thumbsdown | Recruit's Pants. Thumbs down, soldier. | These pants failed basic training.
+39 | meh | Recruit's Pants. They'll do, I guess. | Meh. Standard issue pants, standard issue scrap.
+39 | thumbsup | Recruit's Pants! Promoted to decent loot! | Nice! These pants are reporting for duty!
+39 | amazed | WOW! Recruit's Pants worth something? Medal-worthy! | Look at these Recruit's Pants! Fresh from the barracks!
+39 | superamazed | RECRUIT'S PANTS?! They just made general! | STARS! These pants outrank everything in our bags!
+44 | sad | Squire's Pants. The squire wants them back. He can have them. | Oh. Squire's Pants. Not very knightly.
+44 | thumbsdown | Squire's Pants. Thumbs down, sir squire. | These pants were never going to be knighted.
+44 | meh | Squire's Pants. A squire's pants. That's it. That's the line. | Meh. Squire's Pants. Respectable, not remarkable.
+44 | thumbsup | Squire's Pants! Fit for a future knight! | Thumbs up! These pants are on the path to glory!
+44 | amazed | Whoa! Squire's Pants with real value! Arise, Sir Pants! | Amazing! The squire must have been rich!
+44 | superamazed | SQUIRE'S PANTS?! Knighted on the spot! | STARS IN MY EYES! The finest squire trousers ever!
+48 | sad | Footpad's Pants... they sneaked off with all the value. | Sniff. These pants tiptoed past being worth anything.
+48 | thumbsdown | Footpad's Pants. Stealthy, and so is their value. | Thumbs down. I can barely see any coin in these.
+48 | meh | Footpad's Pants. Sneaky, but only so-so. | Meh. They stole a little value, at least.
+48 | thumbsup | Footpad's Pants! They pickpocketed some value for us! | Thumbs up! Sneaky good pants!
+48 | amazed | WOW! These Footpad's Pants pulled off a heist! | Amazing! Stealthy AND valuable!
+48 | superamazed | FOOTPAD'S PANTS?! The perfect crime! | STARS! These pants robbed the whole bank!
+52 | sad | Neophyte's Pants. New to the world, worthless to the vendor. | Aww, Neophyte's Pants. Poor little things.
+52 | thumbsdown | Neophyte's Pants. Still learning to be worth something. | Thumbs down. Back to class, pants.
+52 | meh | Neophyte's Pants. A modest start. | Meh. Neophyte by name, neophyte by value.
+52 | thumbsup | Neophyte's Pants! Top of the class! | Thumbs up! These pants studied hard!
+52 | amazed | WOW! Neophyte's Pants graduated with honors! | Amazing! A prodigy among pants!
+52 | superamazed | NEOPHYTE'S PANTS?! Archmage-level trousers! | STARS! These pants skipped every grade!
+56 | sad | Apprentice's Robe. Even the apprentice didn't want it. | Sniff. A robe with no magic and no money.
+56 | thumbsdown | Apprentice's Robe. Thumbs down, no magic here. | This robe failed its first spell: Summon Value.
+56 | meh | Apprentice's Robe. A little magic, a little coin. | Meh. It's a robe. It robes.
+56 | thumbsup | Apprentice's Robe! A spell of good fortune! | Thumbs up! This robe learned Conjure Coin!
+56 | amazed | WOW! This Apprentice's Robe is enchanted with value! | Amazing! Pure arcane profit!
+56 | superamazed | APPRENTICE'S ROBE?! It cast Polymorph: Gold! | STARS! The most magical robe ever!
+57 | sad | Acolyte's Robe. The Light didn't bless this one's price. | Aww. A humble robe, a humble price.
+57 | thumbsdown | Acolyte's Robe. Thumbs down, may the Light help us. | Not even a prayer could raise this robe's value.
+57 | meh | Acolyte's Robe. Blessed with average-ness. | Meh. A faithful, ordinary robe.
+57 | thumbsup | Acolyte's Robe! The Light shines on us! | Thumbs up! Our prayers were answered!
+57 | amazed | WOW! A holy-moly Acolyte's Robe! | Amazing! This robe is truly blessed!
+57 | superamazed | ACOLYTE'S ROBE?! A MIRACLE! | STARS! The Light itself is in my eyes!
+120 | sad | Thug Pants. Tough looks, soft price. | Sniff. These pants mugged nobody.
+120 | thumbsdown | Thug Pants. Thumbs down, tough guy. | All bark, no coin.
+120 | meh | Thug Pants. Moderately menacing. | Meh. A thug of middling means.
+120 | thumbsup | Thug Pants! These pants shook down some value! | Thumbs up! Crime pays a little!
+120 | amazed | WOW! Thug Pants with real loot in them! | Amazing! The boss of all pants!
+120 | superamazed | THUG PANTS?! The kingpin of junk! | STARS! These pants run the whole underworld!
+139 | sad | Brawler's Pants. They lost the fight. Badly. | Aww. Knocked out in the first round.
+139 | thumbsdown | Brawler's Pants. Thumbs down, back to the ring. | These pants can't take a punch.
+139 | meh | Brawler's Pants. A decent scrap, heh. | Meh. Won some, lost some.
+139 | thumbsup | Brawler's Pants! Winner, winner! | Thumbs up! These pants fight above their weight!
+139 | amazed | WOW! Champion Brawler's Pants! | Amazing! A knockout find!
+139 | superamazed | BRAWLER'S PANTS?! Undisputed champion! | STARS! I'm seeing stars like I took a punch!
+147 | sad | Rugged Trapper's Pants. Trapped in poverty. | Sniff. Rugged, yes. Valuable, no.
+147 | thumbsdown | Rugged Trapper's Pants. Thumbs down, empty trap. | Nothing caught in this trap.
+147 | meh | Rugged Trapper's Pants. A modest catch. | Meh. They'll survive the wilderness.
+147 | thumbsup | Rugged Trapper's Pants! A good catch! | Thumbs up! The trap snapped shut on some value!
+147 | amazed | WOW! These Trapper's Pants caught a big one! | Amazing! Trophy-grade trousers!
+147 | superamazed | RUGGED TRAPPER'S PANTS?! The catch of a lifetime! | STARS! We trapped a legend!
+153 | sad | Primitive Kilt. Primitive price, too. | Aww. A kilt from the stone age.
+153 | thumbsdown | Primitive Kilt. Thumbs down, cave-bot says no. | Ugh. Kilt. Not good.
+153 | meh | Primitive Kilt. It's... breezy. | Meh. Prehistoric fashion, modern indifference.
+153 | thumbsup | Primitive Kilt! Ancient, but nice! | Thumbs up! Kilt good! Kilt worth coin!
+153 | amazed | WOW! A Primitive Kilt fit for a chieftain! | Amazing! A museum piece!
+153 | superamazed | PRIMITIVE KILT?! The legendary kilt of the ancients! | STARS! This kilt invented value!
+537 | sad | Dull Frenzy Scale. Dull is right. | Sniff. Not even a little frenzied about this one.
+537 | thumbsdown | Dull Frenzy Scale. Thumbs down, so dull. | Zero frenzy, zero fun.
+537 | meh | Dull Frenzy Scale. Mildly interesting. | Meh. A scale. Scaly.
+537 | thumbsup | Dull Frenzy Scale! Not so dull after all! | Thumbs up! A frenzy of value!
+537 | amazed | WOW! This Frenzy Scale is anything but dull! | Amazing! I'm in a frenzy!
+537 | superamazed | DULL FRENZY SCALE?! FEEDING FRENZY OF LOOT! | STARS! The shiniest dull scale ever!
+555 | sad | Rough Vulture Feathers. The vulture got the better deal. | Aww. Picked clean of value.
+555 | thumbsdown | Rough Vulture Feathers. Thumbs down, rough indeed. | These feathers won't fly at the vendor.
+555 | meh | Rough Vulture Feathers. Light, and lightly valuable. | Meh. Feathers are feathers.
+555 | thumbsup | Rough Vulture Feathers! Fine plumage! | Thumbs up! These feathers soar!
+555 | amazed | WOW! Vulture Feathers with real value! | Amazing! We're circling a fortune!
+555 | superamazed | VULTURE FEATHERS?! They're flying off the charts! | STARS! Feathers of pure gold!
+556 | sad | Buzzard Beak. The buzzard's last laugh. | Sniff. A beak with nothing to peck.
+556 | thumbsdown | Buzzard Beak. Thumbs down, beak-off. | Not worth a peck.
+556 | meh | Buzzard Beak. Pointy. Fine. | Meh. A beak in the hand...
+556 | thumbsup | Buzzard Beak! Peck-tacular! | Thumbs up! Sharp find!
+556 | amazed | WOW! A Buzzard Beak worth bragging about! | Amazing! The beak of the year!
+556 | superamazed | BUZZARD BEAK?! Beak-a-boo, it's a fortune! | STARS! The king of beaks!
+755 | sad | Melted Candle. Its value melted away too. | Aww. Burnt out in every way.
+755 | thumbsdown | Melted Candle. Thumbs down, no spark. | It doesn't even light up my day.
+755 | meh | Melted Candle. A little glow left. | Meh. Waxy, but fine.
+755 | thumbsup | Melted Candle! Still burning bright! | Thumbs up! This candle lights the way!
+755 | amazed | WOW! This Melted Candle is lit! | Amazing! A beacon of value!
+755 | superamazed | MELTED CANDLE?! It's blazing with value! | STARS! Brightest candle in Azeroth!
+770 | sad | Pointy Crocolisk Tooth. Sharp, but not sharp business. | Sniff. Crocodile tears for this one.
+770 | thumbsdown | Pointy Crocolisk Tooth. Thumbs down, no bite. | This tooth bit off more than it could sell.
+770 | meh | Pointy Crocolisk Tooth. It'll bite the vendor a bit. | Meh. Pointy, passable.
+770 | thumbsup | Pointy Crocolisk Tooth! A biting bargain! | Thumbs up! Snap, snap, cash!
+770 | amazed | WOW! A Crocolisk Tooth with real bite! | Amazing! What a snappy find!
+770 | superamazed | CROCOLISK TOOTH?! The jaws of fortune! | STARS! The sharpest deal in the swamp!
+771 | sad | Chipped Boar Tusk. Chipped value, too. | Aww. Boar-ing.
+771 | thumbsdown | Chipped Boar Tusk. Thumbs down, so boar-ing. | A chip off the old nothing.
+771 | meh | Chipped Boar Tusk. Not boar-ing, not exciting. | Meh. A tusk is a tusk.
+771 | thumbsup | Chipped Boar Tusk! Tusk-tastic! | Thumbs up! Boar-derline great!
+771 | amazed | WOW! A Boar Tusk worth hogging! | Amazing! Hog heaven!
+771 | superamazed | CHIPPED BOAR TUSK?! Whole hog jackpot! | STARS! Never boar-ing again!
+777 | sad | Prowler Teeth. They prowled away from value. | Sniff. Toothless profits.
+777 | thumbsdown | Prowler Teeth. Thumbs down, no bite. | These teeth chew through nothing.
+777 | meh | Prowler Teeth. A modest bite. | Meh. Toothsome, barely.
+777 | thumbsup | Prowler Teeth! These bite back! | Thumbs up! A toothy treasure!
+777 | amazed | WOW! Prowler Teeth worth hunting for! | Amazing! A predator's prize!
+777 | superamazed | PROWLER TEETH?! The alpha of all fangs! | STARS! Top of the food chain!
+779 | sad | Shiny Seashell. Shiny, sure. Valuable, no. | Aww. I can hear the ocean saying 'nope'.
+779 | thumbsdown | Shiny Seashell. Thumbs down, shell shocked. | All shine, no coin.
+779 | meh | Shiny Seashell. Pretty-ish. | Meh. She sells seashells... for not much.
+779 | thumbsup | Shiny Seashell! Shell-ebrate! | Thumbs up! The sea gave us a gift!
+779 | amazed | WOW! The shiniest Seashell I've ever seen! | Amazing! Pearl-level shine!
+779 | superamazed | SHINY SEASHELL?! The treasure of the tides! | STARS! It sparkles like the sea at night!
+813 | sad | Broken Cog. Oh no... a fallen comrade. | Sniff. I knew a cog like you once.
+813 | thumbsdown | Broken Cog. Thumbs down, it doesn't turn anymore. | A broken cog. Breaks my gears too.
+813 | meh | Broken Cog. Fixable? Maybe. Meh. | Meh. Spare parts are spare parts.
+813 | thumbsup | Broken Cog! Still got some spin in it! | Thumbs up! Good parts are hard to find!
+813 | amazed | WOW! A Broken Cog worth this much?! Gears turning! | Amazing! My kind of loot!
+813 | superamazed | BROKEN COG?! Cog-tastic! My gears are racing! | STARS! The noblest cog of them all!
+878 | sad | Fist-sized Spinneret. Eww. And worthless. | Sniff. A sticky situation.
+878 | thumbsdown | Fist-sized Spinneret. Thumbs down, icky. | Gross and not even profitable.
+878 | meh | Fist-sized Spinneret. Squishy money. | Meh. It spins a modest web.
+878 | thumbsup | Fist-sized Spinneret! Gross, but great! | Thumbs up! It spun us some coin!
+878 | amazed | WOW! A Spinneret spinning gold! | Amazing! The web of wealth!
+878 | superamazed | FIST-SIZED SPINNERET?! It's spinning STARS! | STARS! The greatest goo of all!
+887 | sad | Pound of Flesh. Not even worth a pound of copper. | Aww. A heavy price for nothing.
+887 | thumbsdown | Pound of Flesh. Thumbs down, squishy. | The vendor won't want this pound.
+887 | meh | Pound of Flesh. Weighty, mildly valuable. | Meh. A fair pound.
+887 | thumbsup | Pound of Flesh! Pound for pound, a winner! | Thumbs up! Meaty money!
+887 | amazed | WOW! The priciest Pound of Flesh around! | Amazing! Worth its weight in silver!
+887 | superamazed | POUND OF FLESH?! Pound for pound the champion! | STARS! Heavyweight jackpot!
+893 | sad | Dire Wolf Fang. Dire indeed. | Sniff. A dire lack of value.
+893 | thumbsdown | Dire Wolf Fang. Thumbs down, dire. | This fang lost its bite.
+893 | meh | Dire Wolf Fang. Not so dire. | Meh. A decent fang.
+893 | thumbsup | Dire Wolf Fang! Howling good! | Thumbs up! A-wooo!
+893 | amazed | WOW! A Dire Wolf Fang worth howling about! | Amazing! Leader of the pack!
+893 | superamazed | DIRE WOLF FANG?! I'm howling at the moon! | STARS! Alpha of all fangs!
+1074 | sad | Hard Spider Leg Tip. Hard to sell, too. | Aww. Just the tip. Of nothing.
+1074 | thumbsdown | Hard Spider Leg Tip. Thumbs down, eight times. | A leg up on nothing.
+1074 | meh | Hard Spider Leg Tip. Pointy, ordinary. | Meh. One of eight. Fine.
+1074 | thumbsup | Hard Spider Leg Tip! A leg up on the competition! | Thumbs up! Leg-endary-ish!
+1074 | amazed | WOW! A Spider Leg Tip worth all eight legs! | Amazing! Truly leg-endary!
+1074 | superamazed | HARD SPIDER LEG TIP?! LEG-ENDARY! | STARS! Eight legs of pure profit!
+1175 | sad | A Gold Tooth. Gold in name, sadly. | Sniff. Not even the gold is real.
+1175 | thumbsdown | A Gold Tooth. Thumbs down, fool's gold. | All that glitters... isn't worth much.
+1175 | meh | A Gold Tooth. A bit of bling. | Meh. Somebody's smile, our modest gain.
+1175 | thumbsup | A Gold Tooth! Bling bling! | Thumbs up! What a golden grin!
+1175 | amazed | WOW! A Gold Tooth! Smile, we're rich! | Amazing! Pure golden bite!
+1175 | superamazed | A GOLD TOOTH?! The golden smile of fortune! | STARS! I'm grinning ear to ear!
+1212 | sad | Gnoll Spittle. Ew. And sad. | Aww. Even the gnoll didn't want this.
+1212 | thumbsdown | Gnoll Spittle. Thumbs down, gross. | Spit it out. Literally.
+1212 | meh | Gnoll Spittle. Gross, but sellable. | Meh. Somebody buys this?
+1212 | thumbsup | Gnoll Spittle! Gross, but good! | Thumbs up! Spit and polish!
+1212 | amazed | WOW! Valuable Gnoll Spittle! What a world! | Amazing! Liquid assets!
+1212 | superamazed | GNOLL SPITTLE?! Liquid gold! Ew, but GOLD! | STARS! The finest drool ever drooled!
+1222 | sad | Broken Tooth. Broken value too. | Sniff. That's gotta hurt.
+1222 | thumbsdown | Broken Tooth. Thumbs down, ouch. | Painful find.
+1222 | meh | Broken Tooth. A modest bite of profit. | Meh. Still a tooth.
+1222 | thumbsup | Broken Tooth! A crack find! | Thumbs up! Broken, but beautiful!
+1222 | amazed | WOW! A Broken Tooth with real value! | Amazing! The tooth fairy pays well!
+1222 | superamazed | BROKEN TOOTH?! The tooth fairy's jackpot! | STARS! Toothy treasure!
+1364 | sad | Ragged Leather Vest. Ragged price, too. | Aww. More holes than value.
+1364 | thumbsdown | Ragged Leather Vest. Thumbs down, holey. | Not even a vest-ed interest.
+1364 | meh | Ragged Leather Vest. Wearable-ish. | Meh. A vest is a vest.
+1364 | thumbsup | Ragged Leather Vest! Best vest! | Thumbs up! Ragged, but riches!
+1364 | amazed | WOW! A Ragged Vest worth investing in! | Amazing! Our best vest yet!
+1364 | superamazed | RAGGED LEATHER VEST?! Rags to RICHES! | STARS! The vest of the century!
+1366 | sad | Ragged Leather Pants. Sad pants. | Sniff. Patched beyond saving.
+1366 | thumbsdown | Ragged Leather Pants. Thumbs down, threadbare. | These pants need more than patches.
+1366 | meh | Ragged Leather Pants. They'll hold up. Mostly. | Meh. Ragged but reliable.
+1366 | thumbsup | Ragged Leather Pants! Ragged, but rich! | Thumbs up! Good pants!
+1366 | amazed | WOW! Ragged Pants with riches in the pockets! | Amazing! Rag-tastic!
+1366 | superamazed | RAGGED LEATHER PANTS?! Rags to riches story! | STARS! The richest rags around!
+1367 | sad | Ragged Leather Boots. Walked all over our hopes. | Aww. Worn out in every way.
+1367 | thumbsdown | Ragged Leather Boots. Thumbs down, holes everywhere. | These boots were made for... not selling.
+1367 | meh | Ragged Leather Boots. They'll walk to the vendor. | Meh. A modest stride.
+1367 | thumbsup | Ragged Leather Boots! Stepping up! | Thumbs up! These boots kick!
+1367 | amazed | WOW! Ragged Boots walking on gold! | Amazing! A giant leap for scrap!
+1367 | superamazed | RAGGED LEATHER BOOTS?! Strutting to riches! | STARS! The boots of fortune!
+1368 | sad | Ragged Leather Gloves. Hands off, they're sad. | Sniff. Nothing to grasp here.
+1368 | thumbsdown | Ragged Leather Gloves. Thumbs down, fingers too. | These gloves can't hold value.
+1368 | meh | Ragged Leather Gloves. Handy-ish. | Meh. Gloves.
+1368 | thumbsup | Ragged Leather Gloves! Handy find! | Thumbs up! Five fingers of profit!
+1368 | amazed | WOW! Ragged Gloves that grabbed some gold! | Amazing! What a grip!
+1368 | superamazed | RAGGED LEATHER GLOVES?! Hands down the best! | STARS! Gold-fingered gloves!
+1369 | sad | Ragged Leather Belt. Tighten our belts, I guess. | Aww. Not holding much up.
+1369 | thumbsdown | Ragged Leather Belt. Thumbs down, loose. | This belt can't buckle down on value.
+1369 | meh | Ragged Leather Belt. Holds pants. That's about it. | Meh. A belt.
+1369 | thumbsup | Ragged Leather Belt! Buckle up for profit! | Thumbs up! A belt-ter find!
+1369 | amazed | WOW! A Ragged Belt with a golden buckle! | Amazing! Champion belt!
+1369 | superamazed | RAGGED LEATHER BELT?! Title belt material! | STARS! Belt of the champions!
+1370 | sad | Ragged Leather Bracers. Brace yourself: worthless. | Sniff. Not much to brace for.
+1370 | thumbsdown | Ragged Leather Bracers. Thumbs down, flimsy. | These bracers broke under pressure.
+1370 | meh | Ragged Leather Bracers. Wrist-ably okay. | Meh. Covers wrists.
+1370 | thumbsup | Ragged Leather Bracers! Brace for profit! | Thumbs up! Wrist-tastic!
+1370 | amazed | WOW! Ragged Bracers worth bracing for! | Amazing! Wrists of wealth!
+1370 | superamazed | RAGGED LEATHER BRACERS?! Brace for GREATNESS! | STARS! Bracers of fortune!
+1372 | sad | Ragged Cloak. Ragged, and sad about it. | Aww. Cloaked in disappointment.
+1372 | thumbsdown | Ragged Cloak. Thumbs down, drafty. | This cloak hides no treasure.
+1372 | meh | Ragged Cloak. It billows. Modestly. | Meh. A cloak for a cloudy day.
+1372 | thumbsup | Ragged Cloak! Cloak and swagger! | Thumbs up! Dashing find!
+1372 | amazed | WOW! A Ragged Cloak hiding riches! | Amazing! Super-hero cape status!
+1372 | superamazed | RAGGED CLOAK?! The cape of legends! | STARS! Cloaked in glory!
+1374 | sad | Frayed Shoes. Frayed nerves, frayed value. | Sniff. These shoes have walked their last mile.
+1374 | thumbsdown | Frayed Shoes. Thumbs down, soles worn out. | No sole, no value.
+1374 | meh | Frayed Shoes. A few steps left in them. | Meh. Shoes.
+1374 | thumbsup | Frayed Shoes! Step right up! | Thumbs up! A good foot forward!
+1374 | amazed | WOW! Frayed Shoes stepping into fortune! | Amazing! What a sole-ful find!
+1374 | superamazed | FRAYED SHOES?! Dancing all the way to the bank! | STARS! Shoes of pure gold!
+1376 | sad | Frayed Cloak. It's coming apart. So am I. | Aww. Unraveling value.
+1376 | thumbsdown | Frayed Cloak. Thumbs down, threadbare. | Hanging on by a thread.
+1376 | meh | Frayed Cloak. Still mostly cloak. | Meh. It drapes.
+1376 | thumbsup | Frayed Cloak! Frayed, but fine! | Thumbs up! A sweeping success!
+1376 | amazed | WOW! A Frayed Cloak with golden threads! | Amazing! A cloak of wonder!
+1376 | superamazed | FRAYED CLOAK?! Woven from STARS! | STARS! The finest frays in the land!
+1377 | sad | Frayed Gloves. Frayed fingertips, frayed hopes. | Sniff. Not a helping hand.
+1377 | thumbsdown | Frayed Gloves. Thumbs down, through the holes. | My thumbs poke right through these.
+1377 | meh | Frayed Gloves. Handy enough. | Meh. Gloves, frayed.
+1377 | thumbsup | Frayed Gloves! A hand up! | Thumbs up! Fingers crossed it keeps up!
+1377 | amazed | WOW! Frayed Gloves with a golden touch! | Amazing! Hands full of value!
+1377 | superamazed | FRAYED GLOVES?! The Midas touch! | STARS! Golden-gloved glory!
+1378 | sad | Frayed Pants. Frayed, faded, forlorn. | Aww. Sad trousers.
+1378 | thumbsdown | Frayed Pants. Thumbs down, coming apart. | These pants are falling apart. Like my hopes.
+1378 | meh | Frayed Pants. They'll stay up. Probably. | Meh. Pants with character.
+1378 | thumbsup | Frayed Pants! Fray-tastic! | Thumbs up! Good legs on these!
+1378 | amazed | WOW! Frayed Pants with deep pockets! | Amazing! Pockets full of coin!
+1378 | superamazed | FRAYED PANTS?! Pants of prophecy! | STARS! The trousers of destiny!
+1380 | sad | Frayed Robe. A robe of sorrow. | Sniff. Threadbare and thrifty.
+1380 | thumbsdown | Frayed Robe. Thumbs down, holes in it. | Not robe-ust at all.
+1380 | meh | Frayed Robe. Comfy, kinda. | Meh. A frayed robe for a frayed day.
+1380 | thumbsup | Frayed Robe! Robe-tastic! | Thumbs up! Cozy and valuable!
+1380 | amazed | WOW! A Frayed Robe of hidden riches! | Amazing! The robe of fortune!
+1380 | superamazed | FRAYED ROBE?! Robe of the archmage... of SCRAP! | STARS! Robed in riches!
+1395 | sad | Apprentice's Pants. Apprentice-level value. | Aww. They haven't learned to be worth anything.
+1395 | thumbsdown | Apprentice's Pants. Thumbs down, needs more study. | Failed the pants exam.
+1395 | meh | Apprentice's Pants. Passing grade. | Meh. C-minus pants.
+1395 | thumbsup | Apprentice's Pants! Gold star student! | Thumbs up! Pants with potential!
+1395 | amazed | WOW! Apprentice's Pants of master quality! | Amazing! The student became the master!
+1395 | superamazed | APPRENTICE'S PANTS?! Grand master trousers! | STARS! Valedictorian of pants!
+1396 | sad | Acolyte's Pants. Pray for better loot. | Sniff. Not blessed with value.
+1396 | thumbsdown | Acolyte's Pants. Thumbs down, unholy price. | The Light abandoned these pants.
+1396 | meh | Acolyte's Pants. Faithful, if plain. | Meh. Holy-ish pants.
+1396 | thumbsup | Acolyte's Pants! Blessed trousers! | Thumbs up! Answered prayers!
+1396 | amazed | WOW! Acolyte's Pants touched by the Light! | Amazing! Holy profit!
+1396 | superamazed | ACOLYTE'S PANTS?! DIVINE INTERVENTION! | STARS! Heavenly trousers!
+1411 | sad | Withered Staff. Withered value, too. | Aww. This staff needs a staff of its own.
+1411 | thumbsdown | Withered Staff. Thumbs down, dried up. | No magic, no money.
+1411 | meh | Withered Staff. A stick with ambition. | Meh. A walking stick, basically.
+1411 | thumbsup | Withered Staff! Still got some spark! | Thumbs up! A staff of decent value!
+1411 | amazed | WOW! This Withered Staff blooms with value! | Amazing! A staff of riches!
+1411 | superamazed | WITHERED STAFF?! It sprouted GOLD! | STARS! Staff of the scrap archmage!
+1412 | sad | Crude Bastard Sword. Crude price, too. | Sniff. Rude AND crude.
+1412 | thumbsdown | Crude Bastard Sword. Thumbs down, blunt. | This sword cuts no deals.
+1412 | meh | Crude Bastard Sword. Crudely adequate. | Meh. It's sharp-ish.
+1412 | thumbsup | Crude Bastard Sword! Crude, but cool! | Thumbs up! A cutting find!
+1412 | amazed | WOW! A Crude Sword with refined value! | Amazing! Sharp profits!
+1412 | superamazed | CRUDE BASTARD SWORD?! Legendary blade of loot! | STARS! The sharpest find ever!
+1413 | sad | Feeble Sword. Feeble price, feeble me. | Aww. It couldn't cut butter.
+1413 | thumbsdown | Feeble Sword. Thumbs down, so feeble. | Weak blade, weak value.
+1413 | meh | Feeble Sword. Not totally feeble. | Meh. It's pointy at least.
+1413 | thumbsup | Feeble Sword! Feeble? Not today! | Thumbs up! Stronger than it looks!
+1413 | amazed | WOW! The Feeble Sword is mighty valuable! | Amazing! Underdog blade!
+1413 | superamazed | FEEBLE SWORD?! The mightiest feeble ever! | STARS! Feeble no more!
+1414 | sad | Cracked Sledge. Cracked under the pressure. | Sniff. Smashed hopes.
+1414 | thumbsdown | Cracked Sledge. Thumbs down, cracked. | This sledge hits nothing but disappointment.
+1414 | meh | Cracked Sledge. Still smashes a little. | Meh. Heavy, okay.
+1414 | thumbsup | Cracked Sledge! Smashing find! | Thumbs up! Hammer time!
+1414 | amazed | WOW! A Cracked Sledge that hits hard! | Amazing! Smashing value!
+1414 | superamazed | CRACKED SLEDGE?! It SMASHED the record! | STARS! The hammer of fortune!
+1415 | sad | Carpenter's Mallet. Nailed it... not. | Aww. Not even a nail's worth.
+1415 | thumbsdown | Carpenter's Mallet. Thumbs down, ouch, my thumb. | Bonked my thumbs. Thumbs down.
+1415 | meh | Carpenter's Mallet. Builds a modest profit. | Meh. Tap, tap, meh.
+1415 | thumbsup | Carpenter's Mallet! Hit the nail on the head! | Thumbs up! Well built!
+1415 | amazed | WOW! A Carpenter's Mallet that builds fortunes! | Amazing! Nailed it!
+1415 | superamazed | CARPENTER'S MALLET?! It hammered out a fortune! | STARS! Master carpenter's treasure!
+1416 | sad | Rusty Hatchet. Rusty value. | Sniff. Rust in peace.
+1416 | thumbsdown | Rusty Hatchet. Thumbs down, rusted through. | It couldn't chop a twig.
+1416 | meh | Rusty Hatchet. A little rust never hurt. | Meh. Chop chop, so so.
+1416 | thumbsup | Rusty Hatchet! Rust and riches! | Thumbs up! A chopping good find!
+1416 | amazed | WOW! A Rusty Hatchet that chops prices up! | Amazing! Rusted gold!
+1416 | superamazed | RUSTY HATCHET?! Rust never sparkled like this! | STARS! The hatchet of legends!
+1417 | sad | Beaten Battle Axe. Beaten, and beaten down. | Aww. It lost every battle.
+1417 | thumbsdown | Beaten Battle Axe. Thumbs down, battered. | Beaten by the vendor too.
+1417 | meh | Beaten Battle Axe. Battle-worn, battle-fine. | Meh. It survived. Barely.
+1417 | thumbsup | Beaten Battle Axe! Beaten, but not broken! | Thumbs up! A war hero!
+1417 | amazed | WOW! A Beaten Axe that beat the odds! | Amazing! Victory loot!
+1417 | superamazed | BEATEN BATTLE AXE?! It won the whole war! | STARS! Undefeated value!
+1418 | sad | Worn Leather Belt. Worn out, wiped out. | Sniff. A belt with no buckle-dy value.
+1418 | thumbsdown | Worn Leather Belt. Thumbs down, cracked leather. | Can't hold up pants or prices.
+1418 | meh | Worn Leather Belt. Holds things up. Mostly. | Meh. A worn belt.
+1418 | thumbsup | Worn Leather Belt! Buckle up! | Thumbs up! Worn in, not worn out!
+1418 | amazed | WOW! A Worn Belt worth notching up! | Amazing! Belt-ter than expected!
+1418 | superamazed | WORN LEATHER BELT?! A belt of champions! | STARS! Notch after notch of gold!
+1419 | sad | Worn Leather Boots. Worn down to nothing. | Aww. They walked off all their value.
+1419 | thumbsdown | Worn Leather Boots. Thumbs down, holey soles. | Not worth a step.
+1419 | meh | Worn Leather Boots. A few miles left. | Meh. Boots.
+1419 | thumbsup | Worn Leather Boots! Worn, but wonderful! | Thumbs up! Good walking!
+1419 | amazed | WOW! Worn Boots that walked into riches! | Amazing! A great stride!
+1419 | superamazed | WORN LEATHER BOOTS?! Seven-league boots of value! | STARS! Boots of the stars!
+1420 | sad | Worn Leather Bracers. Worn, weary, worthless. | Sniff. Wrist-ful thinking.
+1420 | thumbsdown | Worn Leather Bracers. Thumbs down, flimsy. | They don't brace anything.
+1420 | meh | Worn Leather Bracers. Wristy enough. | Meh. Bracers, worn.
+1420 | thumbsup | Worn Leather Bracers! Wrist-tastic! | Thumbs up! Bracing value!
+1420 | amazed | WOW! Worn Bracers holding a fortune! | Amazing! What wrists!
+1420 | superamazed | WORN LEATHER BRACERS?! Bracers of greatness! | STARS! The wrists of a king!
+1421 | sad | Worn Hide Cloak. Hide it. It's sad. | Aww. Nothing hidden in this hide.
+1421 | thumbsdown | Worn Hide Cloak. Thumbs down, moth-eaten. | Hide your disappointment.
+1421 | meh | Worn Hide Cloak. Keeps the wind off. Mostly. | Meh. A hide cloak.
+1421 | thumbsup | Worn Hide Cloak! Nothing to hide here! | Thumbs up! A cozy find!
+1421 | amazed | WOW! A Worn Hide Cloak hiding riches! | Amazing! Hide-and-seek treasure!
+1421 | superamazed | WORN HIDE CLOAK?! Hidden treasure revealed! | STARS! The hide of a legend!
+1422 | sad | Worn Leather Gloves. Worn thin, worth thin. | Sniff. Not a handy find.
+1422 | thumbsdown | Worn Leather Gloves. Thumbs down, worn through. | My thumbs poke through.
+1422 | meh | Worn Leather Gloves. Handy enough. | Meh. Gloves.
+1422 | thumbsup | Worn Leather Gloves! Handy! | Thumbs up! In good hands!
+1422 | amazed | WOW! Worn Gloves with a golden grip! | Amazing! Hands of fortune!
+1422 | superamazed | WORN LEATHER GLOVES?! The golden gauntlets! | STARS! Hands down amazing!
+1423 | sad | Worn Leather Pants. Worn out, wiped out. | Aww. Thin in the knees and the price.
+1423 | thumbsdown | Worn Leather Pants. Thumbs down, saggy. | These pants sag under their own weight.
+1423 | meh | Worn Leather Pants. Broken in, I guess. | Meh. Pants, worn.
+1423 | thumbsup | Worn Leather Pants! Comfy and coin-y! | Thumbs up! Nice pants!
+1423 | amazed | WOW! Worn Pants with pockets full of profit! | Amazing! Pants-tastic!
+1423 | superamazed | WORN LEATHER PANTS?! Pants of legend! | STARS! The finest worn pants alive!
+1425 | sad | Worn Leather Vest. Worn, and worse. | Sniff. Not my best vest.
+1425 | thumbsdown | Worn Leather Vest. Thumbs down, threadbare. | Zero vested interest.
+1425 | meh | Worn Leather Vest. It vests. | Meh. A vest.
+1425 | thumbsup | Worn Leather Vest! The best vest! | Thumbs up! Vest-ed in value!
+1425 | amazed | WOW! A Worn Vest worth investing in! | Amazing! Our best vest!
+1425 | superamazed | WORN LEATHER VEST?! INVEST-MENT OF THE YEAR! | STARS! Vest of the century!
+1427 | sad | Patchwork Shoes. Patched together, falling apart. | Aww. More patches than shoe.
+1427 | thumbsdown | Patchwork Shoes. Thumbs down, patchy. | A patchy performance.
+1427 | meh | Patchwork Shoes. Held together by hope. | Meh. Patchy, but they walk.
+1427 | thumbsup | Patchwork Shoes! Patched to perfection! | Thumbs up! Good stitching!
+1427 | amazed | WOW! Patchwork Shoes of pure value! | Amazing! Every patch pays!
+1427 | superamazed | PATCHWORK SHOES?! A masterpiece of patches! | STARS! The shoes of a scrap king!
+1429 | sad | Patchwork Cloak. More patch than cloak. | Sniff. A patchy cloak, a patchy price.
+1429 | thumbsdown | Patchwork Cloak. Thumbs down, drafty. | Patches can't fix this value.
+1429 | meh | Patchwork Cloak. Colorful, at least. | Meh. A quilt with ambitions.
+1429 | thumbsup | Patchwork Cloak! Patch-tastic! | Thumbs up! Stitched with style!
+1429 | amazed | WOW! A Patchwork Cloak of fine fortune! | Amazing! Every patch is gold!
+1429 | superamazed | PATCHWORK CLOAK?! A quilt of wonders! | STARS! The patchiest treasure ever!
+1430 | sad | Patchwork Gloves. Patchy fingers, patchy price. | Aww. Nothing to grab here.
+1430 | thumbsdown | Patchwork Gloves. Thumbs down, patched thumbs. | Even the patches are sad.
+1430 | meh | Patchwork Gloves. They do the job. | Meh. Patchy gloves.
+1430 | thumbsup | Patchwork Gloves! Handy patches! | Thumbs up! Well stitched!
+1430 | amazed | WOW! Patchwork Gloves with a golden touch! | Amazing! Patched with profit!
+1430 | superamazed | PATCHWORK GLOVES?! The gloves of greatness! | STARS! Hands full of riches!
+1431 | sad | Patchwork Pants. Patches on patches. | Sniff. Sad, patchy pants.
+1431 | thumbsdown | Patchwork Pants. Thumbs down, patchy. | Not even the patches care.
+1431 | meh | Patchwork Pants. Breezy in spots. | Meh. Patched pants.
+1431 | thumbsup | Patchwork Pants! Patch-perfect! | Thumbs up! Quality quilting!
+1431 | amazed | WOW! Patchwork Pants of prosperity! | Amazing! Pockets in every patch!
+1431 | superamazed | PATCHWORK PANTS?! The patchiest treasure! | STARS! Pants of pure profit!
+1433 | sad | Patchwork Armor. Patches won't save this price. | Aww. Armor that protects nothing. Not even value.
+1433 | thumbsdown | Patchwork Armor. Thumbs down, flimsy. | It wouldn't stop a sneeze.
+1433 | meh | Patchwork Armor. Better than nothing. Slightly. | Meh. Armor-ish.
+1433 | thumbsup | Patchwork Armor! Armored with value! | Thumbs up! Sturdy profit!
+1433 | amazed | WOW! Patchwork Armor worth its weight! | Amazing! Patched-up fortune!
+1433 | superamazed | PATCHWORK ARMOR?! Plate-grade profits! | STARS! Armor of the scrap gods!
+1464 | sad | Buzzard Talon. Grabbed nothing of value. | Sniff. A talon with no grip on profit.
+1464 | thumbsdown | Buzzard Talon. Thumbs down, clawless. | Not worth a scratch.
+1464 | meh | Buzzard Talon. Sharp-ish. | Meh. A talon.
+1464 | thumbsup | Buzzard Talon! Nice grab! | Thumbs up! Sharp find!
+1464 | amazed | WOW! A Buzzard Talon that snatched riches! | Amazing! Swooping profits!
+1464 | superamazed | BUZZARD TALON?! Talon-ted find! | STARS! A claw full of gold!

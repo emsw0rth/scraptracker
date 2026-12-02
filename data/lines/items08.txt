@@ -1,0 +1,361 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+4554 | sad | Shiny Polished Stone. Shiny, but still a rock. | Sniff. Polished poverty.
+4554 | thumbsdown | Shiny Polished Stone. Thumbs down. | All polish, no profit.
+4554 | meh | Shiny Polished Stone. Pretty pebble. | Meh. Shiny rock.
+4554 | thumbsup | Shiny Polished Stone! Gleaming! | Thumbs up! Polished profit!
+4554 | amazed | WOW! A Polished Stone shining with value! | Amazing! So shiny!
+4554 | superamazed | SHINY POLISHED STONE?! THE SHINIEST JACKPOT! | STARS! I can see my reflection in the gold!
+4555 | sad | Thick Scaly Tail. Thick tail, thin value. | Aww. Tails, we lose.
+4555 | thumbsdown | Thick Scaly Tail. Thumbs down. | A sad tale.
+4555 | meh | Thick Scaly Tail. Scaly. Fine. | Meh. Tail.
+4555 | thumbsup | Thick Scaly Tail! Tail-tastic! | Thumbs up! Scaly score!
+4555 | amazed | WOW! A Scaly Tail of real worth! | Amazing! A tail of triumph!
+4555 | superamazed | THICK SCALY TAIL?! A TALE OF TREASURE! | STARS! Legendary tail!
+4556 | sad | Speckled Shell Fragment. Fragment of a fortune. A tiny fragment. | Sniff. Shell shocked.
+4556 | thumbsdown | Speckled Shell Fragment. Thumbs down. | Cracked hopes.
+4556 | meh | Speckled Shell Fragment. Speckly. Fine. | Meh. Shell bit.
+4556 | thumbsup | Speckled Shell Fragment! Shell-ebrate! | Thumbs up! Nice piece!
+4556 | amazed | WOW! A Shell Fragment of real worth! | Amazing! Speckled riches!
+4556 | superamazed | SPECKLED SHELL FRAGMENT?! SHELL-EBRATION TIME! | STARS! A shell of gold!
+4557 | sad | Fiery Gland. Fiery, but fizzled. | Aww. Burnt out.
+4557 | thumbsdown | Fiery Gland. Thumbs down. | No spark.
+4557 | meh | Fiery Gland. Warm. Meh. | Meh. Gland.
+4557 | thumbsup | Fiery Gland! Hot stuff! | Thumbs up! On fire!
+4557 | amazed | WOW! A Fiery Gland blazing with value! | Amazing! Hot property!
+4557 | superamazed | FIERY GLAND?! RED-HOT JACKPOT! | STARS! I'm on fire!
+4558 | sad | Empty Barrel. Empty, like its value. | Sniff. Nothing inside.
+4558 | thumbsdown | Empty Barrel. Thumbs down. | Scraping the bottom of the barrel.
+4558 | meh | Empty Barrel. Empty. Fine. | Meh. Barrel.
+4558 | thumbsup | Empty Barrel! Barrel of fun! | Thumbs up! Roll it!
+4558 | amazed | WOW! An Empty Barrel full of value! | Amazing! Barrel of riches!
+4558 | superamazed | EMPTY BARREL?! A BARREL OF GOLD! | STARS! Over a barrel with joy!
+4580 | sad | Sabertooth Fang. Saber-rattling, not money-making. | Aww. Toothless.
+4580 | thumbsdown | Sabertooth Fang. Thumbs down. | Dull fang.
+4580 | meh | Sabertooth Fang. Fangy. Fine. | Meh. Fang.
+4580 | thumbsup | Sabertooth Fang! Saber-tastic! | Thumbs up! Sharp!
+4580 | amazed | WOW! A Sabertooth Fang of real worth! | Amazing! Prehistoric riches!
+4580 | superamazed | SABERTOOTH FANG?! SABER-TOOTH JACKPOT! | STARS! Fang of legend!
+4581 | sad | Patch of Fine Fur. Fine fur, poor price. | Sniff. Fluffy flop.
+4581 | thumbsdown | Patch of Fine Fur. Thumbs down. | Fuzzy failure.
+4581 | meh | Patch of Fine Fur. Fine. Fur. | Meh. Fluffy.
+4581 | thumbsup | Patch of Fine Fur! Fine indeed! | Thumbs up! Soft and sweet!
+4581 | amazed | WOW! Fine Fur of fine worth! | Amazing! Fluffy fortune!
+4581 | superamazed | PATCH OF FINE FUR?! THE FINEST FLUFF EVER! | STARS! Fur of fortune!
+4583 | sad | Thick Furry Mane. Mane-ly worthless. | Aww. Hairy sadness.
+4583 | thumbsdown | Thick Furry Mane. Thumbs down. | Mane disappointment.
+4583 | meh | Thick Furry Mane. Fluffy. | Meh. Mane.
+4583 | thumbsup | Thick Furry Mane! Mane event! | Thumbs up! Lion-hearted!
+4583 | amazed | WOW! A Furry Mane of real worth! | Amazing! The mane attraction!
+4583 | superamazed | THICK FURRY MANE?! THE MANE EVENT! | STARS! King of the jungle!
+4584 | sad | Large Trophy Paw. Not much of a trophy. | Sniff. Participation award.
+4584 | thumbsdown | Large Trophy Paw. Thumbs down. | No trophy here.
+4584 | meh | Large Trophy Paw. A modest trophy. | Meh. Paw.
+4584 | thumbsup | Large Trophy Paw! Trophy-worthy! | Thumbs up! Paws-itively good!
+4584 | amazed | WOW! A Trophy Paw of real worth! | Amazing! Grand prize!
+4584 | superamazed | LARGE TROPHY PAW?! FIRST PRIZE! | STARS! Paws-itively legendary!
+4585 | sad | Dripping Spider Mandible. Dripping with sadness. | Aww. Ew.
+4585 | thumbsdown | Dripping Spider Mandible. Thumbs down. | Drippy and dull.
+4585 | meh | Dripping Spider Mandible. Gross. Fine. | Meh. Mandible.
+4585 | thumbsup | Dripping Spider Mandible! Dripping with value! | Thumbs up! Gross gains!
+4585 | amazed | WOW! A Spider Mandible dripping riches! | Amazing! Drippy fortune!
+4585 | superamazed | DRIPPING SPIDER MANDIBLE?! DRIPPING WITH GOLD! | STARS! Gross-ly rich!
+4586 | sad | Smooth Raptor Skin. Smooth, but sad. | Sniff. Not much.
+4586 | thumbsdown | Smooth Raptor Skin. Thumbs down. | Skin-deep value.
+4586 | meh | Smooth Raptor Skin. Smooth. | Meh. Skin.
+4586 | thumbsup | Smooth Raptor Skin! Raptor-ous! | Thumbs up! Smooth find!
+4586 | amazed | WOW! Raptor Skin of real worth! | Amazing! Prehistoric riches!
+4586 | superamazed | SMOOTH RAPTOR SKIN?! RAPTOR-OUS APPLAUSE! | STARS! Jurassic jackpot!
+4587 | sad | Tribal Raptor Feathers. Feathered failure. | Aww. Light value.
+4587 | thumbsdown | Tribal Raptor Feathers. Thumbs down. | Not worth a plume.
+4587 | meh | Tribal Raptor Feathers. Feathery. | Meh. Feathers.
+4587 | thumbsup | Tribal Raptor Feathers! Fine plumage! | Thumbs up! Tribal treasure!
+4587 | amazed | WOW! Tribal Feathers of real worth! | Amazing! Feathered fortune!
+4587 | superamazed | TRIBAL RAPTOR FEATHERS?! A CHIEFTAIN'S FORTUNE! | STARS! Feathers of legend!
+4588 | sad | Pristine Raptor Skull. Pristine, but poor. | Sniff. Empty head.
+4588 | thumbsdown | Pristine Raptor Skull. Thumbs down. | No-brainer: thumbs down.
+4588 | meh | Pristine Raptor Skull. Nice skull. Meh. | Meh. Skull.
+4588 | thumbsup | Pristine Raptor Skull! Pristine find! | Thumbs up! Clever girl!
+4588 | amazed | WOW! A Pristine Skull of real worth! | Amazing! Museum quality!
+4588 | superamazed | PRISTINE RAPTOR SKULL?! MUSEUM-GRADE JACKPOT! | STARS! The perfect skull!
+4590 | sad | Curved Yellow Bill. A bill we can't pay. | Aww. Ducky disappointment.
+4590 | thumbsdown | Curved Yellow Bill. Thumbs down. | Quack. Sigh.
+4590 | meh | Curved Yellow Bill. Bill-able. | Meh. Beak.
+4590 | thumbsup | Curved Yellow Bill! Fits the bill! | Thumbs up! Quack-tastic!
+4590 | amazed | WOW! A Yellow Bill worth paying attention to! | Amazing! Big bill!
+4590 | superamazed | CURVED YELLOW BILL?! THE BIGGEST BILL EVER! | STARS! Quack-pot jackpot!
+4591 | sad | Eagle Eye. I see... no value. | Sniff. Blurry prospects.
+4591 | thumbsdown | Eagle Eye. Thumbs down. | Eye-rolling price.
+4591 | meh | Eagle Eye. Eye see. Meh. | Meh. An eye.
+4591 | thumbsup | Eagle Eye! Good eye! | Thumbs up! Keen find!
+4591 | amazed | WOW! An Eagle Eye that spotted riches! | Amazing! Eye-popping!
+4591 | superamazed | EAGLE EYE?! EYE-POPPING JACKPOT! | STARS! Seeing stars, literally!
+4757 | sad | Cracked Egg Shells. Cracked hopes. | Aww. Shell shocked.
+4757 | thumbsdown | Cracked Egg Shells. Thumbs down. | Eggs-tremely poor.
+4757 | meh | Cracked Egg Shells. Eggs-actly average. | Meh. Shells.
+4757 | thumbsup | Cracked Egg Shells! Eggs-cellent! | Thumbs up! Cracking find!
+4757 | amazed | WOW! Egg Shells of eggs-traordinary value! | Amazing! Egg-cellent!
+4757 | superamazed | CRACKED EGG SHELLS?! EGGS-TRAORDINARY JACKPOT! | STARS! The golden egg!
+4775 | sad | Cracked Bill. Cracked value. | Sniff. Bill of sadness.
+4775 | thumbsdown | Cracked Bill. Thumbs down. | Doesn't fit the bill.
+4775 | meh | Cracked Bill. Bill-ish. | Meh. Beak.
+4775 | thumbsup | Cracked Bill! Fits the bill! | Thumbs up! Nice beak!
+4775 | amazed | WOW! A Cracked Bill of real worth! | Amazing! Big bill!
+4775 | superamazed | CRACKED BILL?! A BILLION-DOLLAR BILL! | STARS! Jackpot beak!
+4776 | sad | Ruffled Feather. Ruffled, like my feelings. | Aww. Fluffy flop.
+4776 | thumbsdown | Ruffled Feather. Thumbs down. | Feathers ruffled.
+4776 | meh | Ruffled Feather. Feathery. | Meh. Feather.
+4776 | thumbsup | Ruffled Feather! Feather in our cap! | Thumbs up! Fluffy profit!
+4776 | amazed | WOW! A Ruffled Feather of real worth! | Amazing! Flying high!
+4776 | superamazed | RUFFLED FEATHER?! I'M ALL RUFFLED WITH JOY! | STARS! Feather of fortune!
+4779 | sad | Dull Kodo Tooth. Dull indeed. | Sniff. Toothless.
+4779 | thumbsdown | Dull Kodo Tooth. Thumbs down. | So dull.
+4779 | meh | Dull Kodo Tooth. Dull, fine. | Meh. Tooth.
+4779 | thumbsup | Dull Kodo Tooth! Not so dull! | Thumbs up! Kodo-tastic!
+4779 | amazed | WOW! A Kodo Tooth of real worth! | Amazing! Big bite!
+4779 | superamazed | DULL KODO TOOTH?! DULL NO MORE! | STARS! Kodo jackpot!
+4780 | sad | Kodo Horn Fragment. A fragment of nothing. | Aww. Not much horn.
+4780 | thumbsdown | Kodo Horn Fragment. Thumbs down. | No toot.
+4780 | meh | Kodo Horn Fragment. Horny bit. Fine. | Meh. Fragment.
+4780 | thumbsup | Kodo Horn Fragment! Toot toot! | Thumbs up! Nice piece!
+4780 | amazed | WOW! A Kodo Horn Fragment of real worth! | Amazing! Horn of plenty!
+4780 | superamazed | KODO HORN FRAGMENT?! HORN OF PLENTY! | STARS! Kodo jackpot!
+4784 | sad | Lifeless Stone. As lifeless as its value. | Sniff. Just a rock.
+4784 | thumbsdown | Lifeless Stone. Thumbs down. | Dead weight.
+4784 | meh | Lifeless Stone. Stony. | Meh. Rock.
+4784 | thumbsup | Lifeless Stone! Life in it yet! | Thumbs up! Rock on!
+4784 | amazed | WOW! A Lifeless Stone full of value! | Amazing! It's alive... with riches!
+4784 | superamazed | LIFELESS STONE?! IT'S ALIVE! WITH GOLD! | STARS! Rock star!
+4787 | sad | Burning Pitch. Burned our hopes. | Aww. Sticky situation.
+4787 | thumbsdown | Burning Pitch. Thumbs down. | Hot mess.
+4787 | meh | Burning Pitch. Sticky. Fine. | Meh. Pitch.
+4787 | thumbsup | Burning Pitch! Hot stuff! | Thumbs up! On fire!
+4787 | amazed | WOW! Burning Pitch blazing with value! | Amazing! Red hot!
+4787 | superamazed | BURNING PITCH?! A RED-HOT JACKPOT! | STARS! Pitch perfect!
+4813 | sad | Small Leather Collar. Small value. | Sniff. Lost puppy.
+4813 | thumbsdown | Small Leather Collar. Thumbs down. | Collared by disappointment.
+4813 | meh | Small Leather Collar. Cute. Meh. | Meh. Collar.
+4813 | thumbsup | Small Leather Collar! Good doggy! | Thumbs up! Collared value!
+4813 | amazed | WOW! A Small Collar of real worth! | Amazing! Best in show!
+4813 | superamazed | SMALL LEATHER COLLAR?! BEST IN SHOW! | STARS! Top dog jackpot!
+4814 | sad | Discolored Fang. Discolored and dismal. | Aww. Yellowed value.
+4814 | thumbsdown | Discolored Fang. Thumbs down. | Off-color.
+4814 | meh | Discolored Fang. Fangy. | Meh. Fang.
+4814 | thumbsup | Discolored Fang! Colorful value! | Thumbs up! Toothy!
+4814 | amazed | WOW! A Discolored Fang of real worth! | Amazing! Fang-tastic!
+4814 | superamazed | DISCOLORED FANG?! FANG-TASTIC JACKPOT! | STARS! Golden-colored!
+4860 | sad | Glistening Frenzy Scale. Glistening, but grim. | Sniff. All shine.
+4860 | thumbsdown | Glistening Frenzy Scale. Thumbs down. | No frenzy here.
+4860 | meh | Glistening Frenzy Scale. Glisteny. | Meh. Scale.
+4860 | thumbsup | Glistening Frenzy Scale! Glistening good! | Thumbs up! Frenzy!
+4860 | amazed | WOW! A Glistening Scale of real worth! | Amazing! Feeding frenzy!
+4860 | superamazed | GLISTENING FRENZY SCALE?! FEEDING FRENZY OF GOLD! | STARS! Glistening jackpot!
+4865 | sad | Ruined Pelt. Ruined, and so is the price. | Aww. Tattered.
+4865 | thumbsdown | Ruined Pelt. Thumbs down. | Ruined indeed.
+4865 | meh | Ruined Pelt. Furry-ish. | Meh. Pelt.
+4865 | thumbsup | Ruined Pelt! Not so ruined! | Thumbs up! Furry funds!
+4865 | amazed | WOW! A Ruined Pelt of real worth! | Amazing! Pelt of plenty!
+4865 | superamazed | RUINED PELT?! RUINED? NO! RICHES! | STARS! Pelt of legend!
+4867 | sad | Broken Scorpid Leg. Broken value. | Sniff. Leg-less.
+4867 | thumbsdown | Broken Scorpid Leg. Thumbs down. | No leg to stand on.
+4867 | meh | Broken Scorpid Leg. Leggy. | Meh. Leg.
+4867 | thumbsup | Broken Scorpid Leg! A leg up! | Thumbs up! Scorpid score!
+4867 | amazed | WOW! A Scorpid Leg of real worth! | Amazing! Leg-endary!
+4867 | superamazed | BROKEN SCORPID LEG?! LEG-ENDARY JACKPOT! | STARS! Stinging success!
+4872 | sad | Dry Scorpid Eye. Dry value. | Aww. Dried up.
+4872 | thumbsdown | Dry Scorpid Eye. Thumbs down. | Eye-rolling.
+4872 | meh | Dry Scorpid Eye. Dry. Fine. | Meh. Eye.
+4872 | thumbsup | Dry Scorpid Eye! Eye-catching! | Thumbs up! Good eye!
+4872 | amazed | WOW! A Scorpid Eye of real worth! | Amazing! Eye-popping!
+4872 | superamazed | DRY SCORPID EYE?! EYE-POPPING JACKPOT! | STARS! Seeing stars!
+4873 | sad | Dry Hardened Barnacle. Barnacled by bad luck. | Sniff. Stuck with this.
+4873 | thumbsdown | Dry Hardened Barnacle. Thumbs down. | Hard pass.
+4873 | meh | Dry Hardened Barnacle. Crusty. Fine. | Meh. Barnacle.
+4873 | thumbsup | Dry Hardened Barnacle! Stuck on a winner! | Thumbs up! Seaworthy!
+4873 | amazed | WOW! A Barnacle of real worth! | Amazing! Ocean riches!
+4873 | superamazed | DRY HARDENED BARNACLE?! A SEA OF GOLD! | STARS! Barnacle bonanza!
+4874 | sad | Clean Fishbones. Clean, and cleaned out of value. | Aww. Fishy.
+4874 | thumbsdown | Clean Fishbones. Thumbs down. | Something's fishy.
+4874 | meh | Clean Fishbones. Clean. Fine. | Meh. Bones.
+4874 | thumbsup | Clean Fishbones! Clean profit! | Thumbs up! Of-fish-ally good!
+4874 | amazed | WOW! Fishbones of real worth! | Amazing! Fin-tastic!
+4874 | superamazed | CLEAN FISHBONES?! FIN-TASTIC JACKPOT! | STARS! Catch of the century!
+4875 | sad | Slimy Bone. Slimy and sad. | Sniff. Bone dry value.
+4875 | thumbsdown | Slimy Bone. Thumbs down. | Bad to the bone.
+4875 | meh | Slimy Bone. Slimy. Fine. | Meh. Bone.
+4875 | thumbsup | Slimy Bone! Bone-anza! | Thumbs up! Slimy savings!
+4875 | amazed | WOW! A Slimy Bone of real worth! | Amazing! Bone-afide treasure!
+4875 | superamazed | SLIMY BONE?! BONE-ANZA JACKPOT! | STARS! Slime of the century!
+4876 | sad | Bloody Leather Boot. Bloody awful price. | Aww. Just one boot.
+4876 | thumbsdown | Bloody Leather Boot. Thumbs down. | Gross and cheap.
+4876 | meh | Bloody Leather Boot. One boot. Meh. | Meh. Boot.
+4876 | thumbsup | Bloody Leather Boot! Bloody good! | Thumbs up! Step up!
+4876 | amazed | WOW! A Bloody Boot of real worth! | Amazing! Booted riches!
+4876 | superamazed | BLOODY LEATHER BOOT?! BLOODY BRILLIANT! | STARS! Boot of legend!
+4877 | sad | Stone Arrowhead. Pointless. | Sniff. Stone age price.
+4877 | thumbsdown | Stone Arrowhead. Thumbs down. | Missed the point.
+4877 | meh | Stone Arrowhead. Pointy rock. | Meh. Arrowhead.
+4877 | thumbsup | Stone Arrowhead! On point! | Thumbs up! Sharp!
+4877 | amazed | WOW! A Stone Arrowhead of real worth! | Amazing! Bullseye!
+4877 | superamazed | STONE ARROWHEAD?! RIGHT ON THE POINT! | STARS! Arrow to the jackpot!
+4878 | sad | Broken Bloodstained Bow. Broken, bloody, bleak. | Aww. Missed.
+4878 | thumbsdown | Broken Bloodstained Bow. Thumbs down. | Snapped.
+4878 | meh | Broken Bloodstained Bow. Grim. Fine. | Meh. Bow.
+4878 | thumbsup | Broken Bloodstained Bow! On target! | Thumbs up! Good shot!
+4878 | amazed | WOW! A Bloodstained Bow of real worth! | Amazing! Bullseye!
+4878 | superamazed | BROKEN BLOODSTAINED BOW?! BULLSEYE JACKPOT! | STARS! Shot to the stars!
+4879 | sad | Squashed Rabbit Carcass. Squashed hopes. Poor bunny. | Sniff. Not lucky for anyone.
+4879 | thumbsdown | Squashed Rabbit Carcass. Thumbs down. | Ew. Thumbs down.
+4879 | meh | Squashed Rabbit Carcass. Grim. Sellable. | Meh. Flat bunny.
+4879 | thumbsup | Squashed Rabbit Carcass! Gross gains! | Thumbs up! Hop to the vendor!
+4879 | amazed | WOW! A Squashed Rabbit of real worth?! | Amazing! Grim riches!
+4879 | superamazed | SQUASHED RABBIT CARCASS?! HOPPING MAD JACKPOT! | STARS! Lucky after all!
+4880 | sad | Broken Spear. Broken, pointless. | Aww. Snapped.
+4880 | thumbsdown | Broken Spear. Thumbs down. | Missed the point.
+4880 | meh | Broken Spear. Half a spear. | Meh. Spear.
+4880 | thumbsup | Broken Spear! On point! | Thumbs up! Sharp find!
+4880 | amazed | WOW! A Broken Spear of real worth! | Amazing! Spear-it lifting!
+4880 | superamazed | BROKEN SPEAR?! SPEAR-TACULAR JACKPOT! | STARS! Spear of legend!
+4982 | sad | Ripped Prospector Belt. Prospects: poor. | Sniff. Ripped off.
+4982 | thumbsdown | Ripped Prospector Belt. Thumbs down. | No gold found.
+4982 | meh | Ripped Prospector Belt. Prospect-ish. | Meh. Belt.
+4982 | thumbsup | Ripped Prospector Belt! Good prospects! | Thumbs up! Struck something!
+4982 | amazed | WOW! A Prospector Belt that struck it rich! | Amazing! Gold rush!
+4982 | superamazed | RIPPED PROSPECTOR BELT?! WE STRUCK GOLD! | STARS! Mother lode!
+5113 | sad | Mark of the Syndicate. A mark of poverty. | Aww. Shady and cheap.
+5113 | thumbsdown | Mark of the Syndicate. Thumbs down. | Missed the mark.
+5113 | meh | Mark of the Syndicate. Shady. Fine. | Meh. A mark.
+5113 | thumbsup | Mark of the Syndicate! Right on the mark! | Thumbs up! Shady profit!
+5113 | amazed | WOW! A Syndicate Mark of real worth! | Amazing! Crime pays!
+5113 | superamazed | MARK OF THE SYNDICATE?! THE SYNDICATE'S FORTUNE! | STARS! Mark of a jackpot!
+5114 | sad | Severed Talon. Severed from value. | Sniff. Cut off.
+5114 | thumbsdown | Severed Talon. Thumbs down. | Not worth a scratch.
+5114 | meh | Severed Talon. Talon-ish. | Meh. Talon.
+5114 | thumbsup | Severed Talon! Talon-ted find! | Thumbs up! Sharp!
+5114 | amazed | WOW! A Severed Talon of real worth! | Amazing! Talon-ted!
+5114 | superamazed | SEVERED TALON?! TALON-TED JACKPOT! | STARS! Claw of fortune!
+5115 | sad | Broken Wishbone. Wish denied. | Aww. Unlucky.
+5115 | thumbsdown | Broken Wishbone. Thumbs down. | I wished for more.
+5115 | meh | Broken Wishbone. Half a wish. | Meh. Bone.
+5115 | thumbsup | Broken Wishbone! Wish granted! | Thumbs up! Lucky break!
+5115 | amazed | WOW! A Wishbone that granted riches! | Amazing! Wishes come true!
+5115 | superamazed | BROKEN WISHBONE?! MY WISH CAME TRUE! | STARS! Every wish granted!
+5118 | sad | Large Flat Tooth. Flat value. | Sniff. Flat out cheap.
+5118 | thumbsdown | Large Flat Tooth. Thumbs down. | Fell flat.
+5118 | meh | Large Flat Tooth. Flat. Fine. | Meh. Tooth.
+5118 | thumbsup | Large Flat Tooth! Flat-out good! | Thumbs up! Toothy!
+5118 | amazed | WOW! A Large Tooth of large worth! | Amazing! Big bite!
+5118 | superamazed | LARGE FLAT TOOTH?! FLAT-OUT JACKPOT! | STARS! Tooth of fortune!
+5119 | sad | Fine Loose Hair. Fine, loose, worthless. | Aww. Hairy situation.
+5119 | thumbsdown | Fine Loose Hair. Thumbs down. | Hair today, gone tomorrow.
+5119 | meh | Fine Loose Hair. Fine. Hair. | Meh. Hair.
+5119 | thumbsup | Fine Loose Hair! Fine indeed! | Thumbs up! Hairy profit!
+5119 | amazed | WOW! Fine Hair of fine worth! | Amazing! Hair-raising!
+5119 | superamazed | FINE LOOSE HAIR?! HAIR-RAISING JACKPOT! | STARS! Hair of gold!
+5120 | sad | Long Tail Hair. Long hair, short value. | Sniff. Tails, we lose.
+5120 | thumbsdown | Long Tail Hair. Thumbs down. | Hairy flop.
+5120 | meh | Long Tail Hair. Long. Fine. | Meh. Hair.
+5120 | thumbsup | Long Tail Hair! Tail-ented find! | Thumbs up! Long value!
+5120 | amazed | WOW! Long Tail Hair of long worth! | Amazing! Hair-raising!
+5120 | superamazed | LONG TAIL HAIR?! A LONG TALE OF TREASURE! | STARS! Golden locks!
+5121 | sad | Dirty Kodo Scale. Dirty and dismal. | Aww. Grubby.
+5121 | thumbsdown | Dirty Kodo Scale. Thumbs down. | Dirty deal.
+5121 | meh | Dirty Kodo Scale. Grubby. Fine. | Meh. Scale.
+5121 | thumbsup | Dirty Kodo Scale! Dirty money! | Thumbs up! Kodo-tastic!
+5121 | amazed | WOW! A Kodo Scale of real worth! | Amazing! Filthy rich!
+5121 | superamazed | DIRTY KODO SCALE?! FILTHY RICH! | STARS! Kodo jackpot!
+5122 | sad | Thick Kodo Hair. Thick hair, thin value. | Sniff. Hairy.
+5122 | thumbsdown | Thick Kodo Hair. Thumbs down. | Hairy flop.
+5122 | meh | Thick Kodo Hair. Thick. Fine. | Meh. Hair.
+5122 | thumbsup | Thick Kodo Hair! Thick with value! | Thumbs up! Kodo-tastic!
+5122 | amazed | WOW! Kodo Hair of real worth! | Amazing! Hair-raising!
+5122 | superamazed | THICK KODO HAIR?! HAIR-RAISING JACKPOT! | STARS! Kodo king!
+5123 | sad | Steel Arrowhead. Steel, but still cheap. | Aww. Pointless.
+5123 | thumbsdown | Steel Arrowhead. Thumbs down. | Missed the point.
+5123 | meh | Steel Arrowhead. Pointy. | Meh. Arrowhead.
+5123 | thumbsup | Steel Arrowhead! Steely value! | Thumbs up! On point!
+5123 | amazed | WOW! A Steel Arrowhead of real worth! | Amazing! Bullseye!
+5123 | superamazed | STEEL ARROWHEAD?! STEELING THE SHOW! | STARS! Arrow of fortune!
+5124 | sad | Small Raptor Tooth. Small value. | Sniff. Tiny bite.
+5124 | thumbsdown | Small Raptor Tooth. Thumbs down. | Toothless.
+5124 | meh | Small Raptor Tooth. Small, fine. | Meh. Tooth.
+5124 | thumbsup | Small Raptor Tooth! Small but sharp! | Thumbs up! Clever girl!
+5124 | amazed | WOW! A Raptor Tooth of real worth! | Amazing! Big bite!
+5124 | superamazed | SMALL RAPTOR TOOTH?! RAPTOR-OUS JACKPOT! | STARS! Jurassic riches!
+5125 | sad | Charged Scale. Charged, but drained of value. | Aww. No spark.
+5125 | thumbsdown | Charged Scale. Thumbs down. | Short circuit.
+5125 | meh | Charged Scale. Tingly. Fine. | Meh. Scale.
+5125 | thumbsup | Charged Scale! Electrifying! | Thumbs up! Shocking good!
+5125 | amazed | WOW! A Charged Scale buzzing with value! | Amazing! Fully charged!
+5125 | superamazed | CHARGED SCALE?! MY CIRCUITS ARE OVERLOADING! | STARS! Electrifying jackpot!
+5128 | sad | Shed Lizard Skin. Shed of value. | Sniff. Empty skin.
+5128 | thumbsdown | Shed Lizard Skin. Thumbs down. | Skin-deep disappointment.
+5128 | meh | Shed Lizard Skin. Skinny. Fine. | Meh. Skin.
+5128 | thumbsup | Shed Lizard Skin! Scaly score! | Thumbs up! Nice shed!
+5128 | amazed | WOW! Lizard Skin of real worth! | Amazing! Scaly riches!
+5128 | superamazed | SHED LIZARD SKIN?! A SKIN OF GOLD! | STARS! Lizard jackpot!
+5133 | sad | Seeping Gizzard. Seeping sadness. | Aww. Ew.
+5133 | thumbsdown | Seeping Gizzard. Thumbs down. | Gross and grim.
+5133 | meh | Seeping Gizzard. Gross. Fine. | Meh. Gizzard.
+5133 | thumbsup | Seeping Gizzard! Gross gains! | Thumbs up! Gutsy find!
+5133 | amazed | WOW! A Gizzard seeping value! | Amazing! Gutsy riches!
+5133 | superamazed | SEEPING GIZZARD?! SEEPING WITH GOLD! | STARS! Gross-ly rich!
+5135 | sad | Thin Black Claw. Thin value. | Sniff. Not much.
+5135 | thumbsdown | Thin Black Claw. Thumbs down. | Thin pickings.
+5135 | meh | Thin Black Claw. Clawish. | Meh. Claw.
+5135 | thumbsup | Thin Black Claw! Claw-some! | Thumbs up! Sharp!
+5135 | amazed | WOW! A Black Claw of real worth! | Amazing! Claw-tastic!
+5135 | superamazed | THIN BLACK CLAW?! CLAW-SOME JACKPOT! | STARS! Claw of fortune!
+5136 | sad | Torn Furry Ear. Torn and tiny. | Aww. I don't want to hear it.
+5136 | thumbsdown | Torn Furry Ear. Thumbs down. | Earful of nothing.
+5136 | meh | Torn Furry Ear. Ear-ish. | Meh. Ear.
+5136 | thumbsup | Torn Furry Ear! Music to my ears! | Thumbs up! Fuzzy funds!
+5136 | amazed | WOW! A Furry Ear of real worth! | Amazing! Ear-resistible!
+5136 | superamazed | TORN FURRY EAR?! MUSIC TO MY EARS! | STARS! Ear-resistible jackpot!
+5137 | sad | Bright Eyeball. Bright, but not brilliant. | Sniff. Eye-rolling.
+5137 | thumbsdown | Bright Eyeball. Thumbs down. | Eww.
+5137 | meh | Bright Eyeball. Bright-ish. | Meh. Eye.
+5137 | thumbsup | Bright Eyeball! Bright idea! | Thumbs up! Eye-catching!
+5137 | amazed | WOW! A Bright Eyeball of brilliant worth! | Amazing! Eye-popping!
+5137 | superamazed | BRIGHT EYEBALL?! EYE-POPPING JACKPOT! | STARS! Seeing stars!
+5263 | sad | Pocket Lint. Literally lint. Sniff. | Aww. The fluff of failure.
+5263 | thumbsdown | Pocket Lint. Thumbs down. | It's lint. Of course it's thumbs down.
+5263 | meh | Pocket Lint. Fluffy. Fine. | Meh. Lint happens.
+5263 | thumbsup | Pocket Lint! Valuable lint?! Thumbs up! | Who knew lint could pay?
+5263 | amazed | WOW! Pocket Lint worth something! Incredible! | Amazing! Lint-credible!
+5263 | superamazed | POCKET LINT?! LINT-CREDIBLE JACKPOT! | STARS! The fluffiest fortune!
+5268 | sad | Cracked Silithid Shell. Cracked value. | Sniff. Buggy.
+5268 | thumbsdown | Cracked Silithid Shell. Thumbs down. | Bug off.
+5268 | meh | Cracked Silithid Shell. Buggy. Fine. | Meh. Shell.
+5268 | thumbsup | Cracked Silithid Shell! Bug-tastic! | Thumbs up! Shell-ebrate!
+5268 | amazed | WOW! A Silithid Shell of real worth! | Amazing! Bug bounty!
+5268 | superamazed | CRACKED SILITHID SHELL?! THE BIGGEST BUG BOUNTY! | STARS! Shell of gold!
+5269 | sad | Silithid Ichor. Icky and cheap. | Aww. Ick.
+5269 | thumbsdown | Silithid Ichor. Thumbs down. | Ick-or.
+5269 | meh | Silithid Ichor. Gooey. Fine. | Meh. Ichor.
+5269 | thumbsup | Silithid Ichor! Liquid assets! | Thumbs up! Buggy gains!
+5269 | amazed | WOW! Silithid Ichor of real worth! | Amazing! Liquid riches!
+5269 | superamazed | SILITHID ICHOR?! LIQUID JACKPOT! | STARS! Gooey gold!
+5329 | sad | Cat Figurine. Cute, but cheap. | Sniff. Meow-ch.
+5329 | thumbsdown | Cat Figurine. Thumbs down. | Not purr-fect.
+5329 | meh | Cat Figurine. Purr-ty okay. | Meh. Kitty.
+5329 | thumbsup | Cat Figurine! Purr-fect! | Thumbs up! Meow-velous!
+5329 | amazed | WOW! A Cat Figurine of real worth! | Amazing! Purr-fectly valuable!
+5329 | superamazed | CAT FIGURINE?! THE CAT'S MEOW! | STARS! Purr-fect jackpot!
+5361 | sad | Fishbone Toothpick. Picked clean of value. | Aww. Fishy.
+5361 | thumbsdown | Fishbone Toothpick. Thumbs down. | Not my pick.
+5361 | meh | Fishbone Toothpick. Pointy. Fine. | Meh. Toothpick.
+5361 | thumbsup | Fishbone Toothpick! Good pick! | Thumbs up! Of-fish-ally nice!
+5361 | amazed | WOW! A Fishbone Toothpick of real worth! | Amazing! Pick of the litter!
+5361 | superamazed | FISHBONE TOOTHPICK?! PICK OF THE CENTURY! | STARS! Fin-tastic!
+5362 | sad | Chew Toy. Chewed up value. | Sniff. Squeak... sigh.
+5362 | thumbsdown | Chew Toy. Thumbs down. | Ruff deal.
+5362 | meh | Chew Toy. Squeaky. Fine. | Meh. Toy.
+5362 | thumbsup | Chew Toy! Squeaky clean profit! | Thumbs up! Good boy!
+5362 | amazed | WOW! A Chew Toy of real worth! | Amazing! Squeak squeak!
+5362 | superamazed | CHEW TOY?! SQUEAKY JACKPOT! | STARS! Best toy ever!
+5363 | sad | Folded Handkerchief. Folded hopes. | Aww. I'll need this for my tears.
+5363 | thumbsdown | Folded Handkerchief. Thumbs down. | Snotty value.
+5363 | meh | Folded Handkerchief. Tidy. Fine. | Meh. Hanky.
+5363 | thumbsup | Folded Handkerchief! Hanky-dandy! | Thumbs up! Neatly folded profit!
+5363 | amazed | WOW! A Handkerchief of real worth! | Amazing! Tears of joy!
+5363 | superamazed | FOLDED HANDKERCHIEF?! TEARS OF JOY! | STARS! Hanky jackpot!

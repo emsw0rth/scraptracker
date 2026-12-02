@@ -1,0 +1,361 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+1827 | sad | Meat Cleaver. Cleaved our hopes in half. | Aww. Not a cut above.
+1827 | thumbsdown | Meat Cleaver. Thumbs down, chop chop. | A cheap cut.
+1827 | meh | Meat Cleaver. A fair cut. | Meh. Chop, chop, so-so.
+1827 | thumbsup | Meat Cleaver! A prime cut! | Thumbs up! Cleaver find!
+1827 | amazed | WOW! A Meat Cleaver carving out a fortune! | Amazing! Choice cut!
+1827 | superamazed | MEAT CLEAVER?! THE CHOICEST CUT OF ALL! | STARS! Butcher's jackpot!
+1828 | sad | Stone War Axe. Stone cold worthless. | Sniff. Rocky value.
+1828 | thumbsdown | Stone War Axe. Thumbs down, so primitive. | Stone age price.
+1828 | meh | Stone War Axe. Rock solid, rock average. | Meh. Stony.
+1828 | thumbsup | Stone War Axe! Rock on! | Thumbs up! Solid as stone!
+1828 | amazed | WOW! A Stone Axe carved from riches! | Amazing! Stone-cold winner!
+1828 | superamazed | STONE WAR AXE?! THE STONE AGE OF GOLD! | STARS! Legendary rock!
+1829 | sad | Short Cutlass. Short on value. | Aww. A short, sad blade.
+1829 | thumbsdown | Short Cutlass. Thumbs down, matey. | Walk the plank, cutlass.
+1829 | meh | Short Cutlass. Piratey, passable. | Meh. Arr.
+1829 | thumbsup | Short Cutlass! Arr, that be fine loot! | Thumbs up! Yo ho ho!
+1829 | amazed | WOW! A Short Cutlass worth a pirate's ransom! | Amazing! Buried treasure!
+1829 | superamazed | SHORT CUTLASS?! PIRATE TREASURE, ARR! | STARS! X marks the jackpot!
+1830 | sad | Long Bastard Sword. Long sword, short value. | Sniff. Long face for this one.
+1830 | thumbsdown | Long Bastard Sword. Thumbs down. | Long on steel, short on coin.
+1830 | meh | Long Bastard Sword. Long. Fine. | Meh. A long sword.
+1830 | thumbsup | Long Bastard Sword! Long live this find! | Thumbs up! Big blade!
+1830 | amazed | WOW! A Long Sword with long value! | Amazing! What a reach!
+1830 | superamazed | LONG BASTARD SWORD?! LONG LIVE THE JACKPOT! | STARS! The longest legend!
+1831 | sad | Oaken War Staff. Oak-ay, it's sad. | Aww. Just wood.
+1831 | thumbsdown | Oaken War Staff. Thumbs down. | Not oak-ay.
+1831 | meh | Oaken War Staff. It's oak-ay. | Meh. A sturdy stick.
+1831 | thumbsup | Oaken War Staff! Oak-some! | Thumbs up! Strong staff!
+1831 | amazed | WOW! An Oaken Staff of mighty worth! | Amazing! From little acorns!
+1831 | superamazed | OAKEN WAR STAFF?! THE MIGHTY OAK OF RICHES! | STARS! Staff of the forest gods!
+2056 | sad | The Velvet Hammer. Velvet glove, iron disappointment. | Sniff. Soft value.
+2056 | thumbsdown | The Velvet Hammer. Thumbs down, too soft. | Velvety letdown.
+2056 | meh | The Velvet Hammer. Smooth, so-so. | Meh. Velvety bonk.
+2056 | thumbsup | The Velvet Hammer! Smooth operator! | Thumbs up! Soft touch, solid value!
+2056 | amazed | WOW! The Velvet Hammer! Smooth riches! | Amazing! Luxurious smashing!
+2056 | superamazed | THE VELVET HAMMER?! SMOOTHEST JACKPOT EVER! | STARS! Velvet and gold!
+2085 | sad | Chunk of Flesh. Eww, and cheap. | Aww. A chunk of nothing.
+2085 | thumbsdown | Chunk of Flesh. Thumbs down, squishy. | Gross and grim.
+2085 | meh | Chunk of Flesh. Meaty. Meh. | Meh. A chunk.
+2085 | thumbsup | Chunk of Flesh! Gross but good! | Thumbs up! Meaty money!
+2085 | amazed | WOW! A Chunk of Flesh worth a chunk of coin! | Amazing! Prime chunk!
+2085 | superamazed | CHUNK OF FLESH?! A CHUNK OF FORTUNE! | STARS! The meatiest treasure!
+2138 | sad | Sharpened Letter Opener. Opened a letter of bad news. | Sniff. Return to sender.
+2138 | thumbsdown | Sharpened Letter Opener. Thumbs down. | Junk mail.
+2138 | meh | Sharpened Letter Opener. Pointy paperwork. | Meh. Mail call.
+2138 | thumbsup | Sharpened Letter Opener! You've got loot! | Thumbs up! Special delivery!
+2138 | amazed | WOW! A Letter Opener that opened a fortune! | Amazing! Priority mail!
+2138 | superamazed | SHARPENED LETTER OPENER?! A LETTER FROM LADY LUCK! | STARS! First class jackpot!
+2154 | sad | The Story of Morgan Ladimore. A sad story, a sad price. | Aww. Such a tragic tale. Tragic price, too.
+2154 | thumbsdown | The Story of Morgan Ladimore. Thumbs down. | Not a bestseller.
+2154 | meh | The Story of Morgan Ladimore. A decent read. | Meh. A story worth a little.
+2154 | thumbsup | The Story of Morgan Ladimore! A page-turner! | Thumbs up! Literature pays!
+2154 | amazed | WOW! Morgan Ladimore's story is a bestseller! | Amazing! A literary treasure!
+2154 | superamazed | THE STORY OF MORGAN LADIMORE?! A MASTERPIECE! | STARS! The greatest story ever sold!
+2210 | sad | Battered Buckler. Battered and broke. | Sniff. Shielded from value.
+2210 | thumbsdown | Battered Buckler. Thumbs down. | It blocked the profits.
+2210 | meh | Battered Buckler. Dented, decent. | Meh. A shield.
+2210 | thumbsup | Battered Buckler! Buckle up! | Thumbs up! Sturdy shield!
+2210 | amazed | WOW! A Battered Buckler of real worth! | Amazing! Shielded riches!
+2210 | superamazed | BATTERED BUCKLER?! THE SHIELD OF FORTUNE! | STARS! Legendary buckler!
+2211 | sad | Bent Large Shield. Bent hopes, large disappointment. | Aww. Bent out of shape.
+2211 | thumbsdown | Bent Large Shield. Thumbs down. | Large shield, small value.
+2211 | meh | Bent Large Shield. Big and bent. | Meh. A shield.
+2211 | thumbsup | Bent Large Shield! Large value! | Thumbs up! Big protection!
+2211 | amazed | WOW! A Large Shield of large worth! | Amazing! Massive value!
+2211 | superamazed | BENT LARGE SHIELD?! LARGE AND IN CHARGE! | STARS! The shield of titans!
+2212 | sad | Cracked Buckler. Cracked under pressure. | Sniff. Not much protection for our wallet.
+2212 | thumbsdown | Cracked Buckler. Thumbs down. | Cracked value.
+2212 | meh | Cracked Buckler. Still blocks a bit. | Meh. Buckler.
+2212 | thumbsup | Cracked Buckler! Cracking good! | Thumbs up! Solid find!
+2212 | amazed | WOW! A Cracked Buckler cracking with value! | Amazing! Crack-tacular!
+2212 | superamazed | CRACKED BUCKLER?! WE CRACKED THE CODE! | STARS! A crack in the jackpot!
+2213 | sad | Worn Large Shield. Worn, large, lackluster. | Aww. Big and sad.
+2213 | thumbsdown | Worn Large Shield. Thumbs down. | Worn out its welcome.
+2213 | meh | Worn Large Shield. Big enough. | Meh. Shield.
+2213 | thumbsup | Worn Large Shield! Big and bold! | Thumbs up! Large value!
+2213 | amazed | WOW! A Worn Shield of large worth! | Amazing! A bulwark of riches!
+2213 | superamazed | WORN LARGE SHIELD?! A FORTRESS OF FORTUNE! | STARS! The biggest shield of riches!
+2214 | sad | Wooden Buckler. Wood you believe it? Worthless. | Sniff. Kindling with a handle.
+2214 | thumbsdown | Wooden Buckler. Thumbs down. | Splintery shield.
+2214 | meh | Wooden Buckler. Wood-ish. Okay. | Meh. A round board.
+2214 | thumbsup | Wooden Buckler! Wood-erful! | Thumbs up! Timber!
+2214 | amazed | WOW! A Wooden Buckler of real value! | Amazing! Wooden wonder!
+2214 | superamazed | WOODEN BUCKLER?! WOOD YOU LOOK AT THAT! | STARS! Timber treasure!
+2215 | sad | Wooden Shield. Not much of a shield, not much of a price. | Aww. A board.
+2215 | thumbsdown | Wooden Shield. Thumbs down. | Splinters and sadness.
+2215 | meh | Wooden Shield. It's wood. It shields. | Meh. Shield.
+2215 | thumbsup | Wooden Shield! Sturdy timber! | Thumbs up! Solid wood!
+2215 | amazed | WOW! A Wooden Shield worth its weight! | Amazing! Timber treasure!
+2215 | superamazed | WOODEN SHIELD?! A SHIELD FROM THE WORLD TREE! | STARS! Legendary lumber!
+2216 | sad | Simple Buckler. Simply sad. | Sniff. Simple value.
+2216 | thumbsdown | Simple Buckler. Thumbs down. | Simply disappointing.
+2216 | meh | Simple Buckler. Simple. Fine. | Meh. Simple.
+2216 | thumbsup | Simple Buckler! Simply good! | Thumbs up! Simple and solid!
+2216 | amazed | WOW! A Simple Buckler of real worth! | Amazing! Simply amazing!
+2216 | superamazed | SIMPLE BUCKLER?! SIMPLY THE BEST! | STARS! Simply spectacular!
+2217 | sad | Rectangular Shield. Square deal? Nope. | Aww. Boxed in by low value.
+2217 | thumbsdown | Rectangular Shield. Thumbs down. | Four corners of disappointment.
+2217 | meh | Rectangular Shield. Rectangular. That's all. | Meh. Shapes.
+2217 | thumbsup | Rectangular Shield! A square deal! | Thumbs up! Right angles, right value!
+2217 | amazed | WOW! A Rectangular Shield of real worth! | Amazing! Geometry pays!
+2217 | superamazed | RECTANGULAR SHIELD?! PERFECT ANGLES, PERFECT PROFIT! | STARS! The shape of fortune!
+2219 | sad | Small Round Shield. Small and round. Like our value. | Sniff. Tiny shield, tiny price.
+2219 | thumbsdown | Small Round Shield. Thumbs down. | Round and around in disappointment.
+2219 | meh | Small Round Shield. Round-ish value. | Meh. Small shield.
+2219 | thumbsup | Small Round Shield! Well rounded! | Thumbs up! Small but solid!
+2219 | amazed | WOW! A Small Shield with big value! | Amazing! Round of applause!
+2219 | superamazed | SMALL ROUND SHIELD?! A ROUND OF APPLAUSE! | STARS! Small but legendary!
+2220 | sad | Box Shield. Boxed in by sadness. | Aww. A box of nothing.
+2220 | thumbsdown | Box Shield. Thumbs down. | Think outside this box.
+2220 | meh | Box Shield. It's a box. Shield. | Meh. Boxy.
+2220 | thumbsup | Box Shield! Ticks all the boxes! | Thumbs up! Boxy and good!
+2220 | amazed | WOW! A Box Shield full of value! | Amazing! A box of treasure!
+2220 | superamazed | BOX SHIELD?! A TREASURE BOX! | STARS! Unboxing the jackpot!
+2221 | sad | Targe Shield. Missed the target on value. | Sniff. Off target.
+2221 | thumbsdown | Targe Shield. Thumbs down. | Missed the mark.
+2221 | meh | Targe Shield. On target-ish. | Meh. A targe.
+2221 | thumbsup | Targe Shield! Right on target! | Thumbs up! Bullseye!
+2221 | amazed | WOW! A Targe Shield right on the money! | Amazing! Perfect aim!
+2221 | superamazed | TARGE SHIELD?! BULLSEYE JACKPOT! | STARS! Dead center!
+2222 | sad | Tower Shield. A tower of disappointment. | Aww. Tall shield, short price.
+2222 | thumbsdown | Tower Shield. Thumbs down. | Toppled value.
+2222 | meh | Tower Shield. Big. Fine. | Meh. A tall shield.
+2222 | thumbsup | Tower Shield! Towering find! | Thumbs up! Big protection!
+2222 | amazed | WOW! A Tower Shield of towering value! | Amazing! Sky-high!
+2222 | superamazed | TOWER SHIELD?! A TOWER OF TREASURE! | STARS! Reaching the sky!
+2295 | sad | Large Boar Tusk. Large, but light on value. | Sniff. Boar-ing.
+2295 | thumbsdown | Large Boar Tusk. Thumbs down. | Hog-wash.
+2295 | meh | Large Boar Tusk. A big tusk. Fine. | Meh. Tusky.
+2295 | thumbsup | Large Boar Tusk! Large value! | Thumbs up! Tusk-tastic!
+2295 | amazed | WOW! A Large Tusk of large worth! | Amazing! Hog heaven!
+2295 | superamazed | LARGE BOAR TUSK?! WHOLE HOG JACKPOT! | STARS! The king of tusks!
+2590 | sad | Forest Spider Webbing. Tangled in sadness. | Aww. Sticky situation.
+2590 | thumbsdown | Forest Spider Webbing. Thumbs down, sticky. | Stuck to my thumbs.
+2590 | meh | Forest Spider Webbing. Webby. Fine. | Meh. Web.
+2590 | thumbsup | Forest Spider Webbing! Caught a good one! | Thumbs up! Web of wealth!
+2590 | amazed | WOW! Spider Webbing that caught a fortune! | Amazing! A web of riches!
+2590 | superamazed | FOREST SPIDER WEBBING?! THE WORLD WIDE WEB OF GOLD! | STARS! Tangled in treasure!
+2591 | sad | Dirty Trogg Cloth. Dirty and dull. | Sniff. Not even washable value.
+2591 | thumbsdown | Dirty Trogg Cloth. Thumbs down, filthy. | Ew. Thumbs down.
+2591 | meh | Dirty Trogg Cloth. Dirty, but decent. | Meh. Needs a wash.
+2591 | thumbsup | Dirty Trogg Cloth! Dirty money! | Thumbs up! Grubby gains!
+2591 | amazed | WOW! Dirty Trogg Cloth worth a clean fortune! | Amazing! Filthy rich!
+2591 | superamazed | DIRTY TROGG CLOTH?! FILTHY RICH! | STARS! The dirtiest jackpot!
+2608 | sad | Threshadon Ambergris. Smells like disappointment. | Aww. Fishy value.
+2608 | thumbsdown | Threshadon Ambergris. Thumbs down, stinky. | My sensors object.
+2608 | meh | Threshadon Ambergris. Fragrant-ish. | Meh. Whiff.
+2608 | thumbsup | Threshadon Ambergris! Smells like money! | Thumbs up! Perfume-grade!
+2608 | amazed | WOW! Threshadon Ambergris! Liquid luxury! | Amazing! Smells like riches!
+2608 | superamazed | THRESHADON AMBERGRIS?! THE SCENT OF FORTUNE! | STARS! Deep sea jackpot!
+2635 | sad | Loose Chain Belt. Loose links, loose change. | Sniff. Slipping away.
+2635 | thumbsdown | Loose Chain Belt. Thumbs down. | Too loose to matter.
+2635 | meh | Loose Chain Belt. A bit loose. Meh. | Meh. Belt.
+2635 | thumbsup | Loose Chain Belt! Loose but lucrative! | Thumbs up! Buckle up!
+2635 | amazed | WOW! A Loose Belt with tight value! | Amazing! Linked riches!
+2635 | superamazed | LOOSE CHAIN BELT?! UNLEASHED FORTUNE! | STARS! Champion belt!
+2642 | sad | Loose Chain Boots. Loose and lost. | Aww. Rattling regrets.
+2642 | thumbsdown | Loose Chain Boots. Thumbs down. | They fall right off.
+2642 | meh | Loose Chain Boots. Clanky. Okay. | Meh. Boots.
+2642 | thumbsup | Loose Chain Boots! Stepping up! | Thumbs up! Clinky good!
+2642 | amazed | WOW! Loose Chain Boots of real worth! | Amazing! Strutting riches!
+2642 | superamazed | LOOSE CHAIN BOOTS?! BOOTS OF FORTUNE! | STARS! Legendary links!
+2643 | sad | Loose Chain Bracers. Loose links, lost value. | Sniff. Slipping off.
+2643 | thumbsdown | Loose Chain Bracers. Thumbs down. | Not tight enough to matter.
+2643 | meh | Loose Chain Bracers. Loose but fine. | Meh. Bracers.
+2643 | thumbsup | Loose Chain Bracers! Wrist-worthy! | Thumbs up! Solid links!
+2643 | amazed | WOW! Loose Bracers of real value! | Amazing! Wrist riches!
+2643 | superamazed | LOOSE CHAIN BRACERS?! UNCHAINED FORTUNE! | STARS! Wrists of gold!
+2644 | sad | Loose Chain Cloak. A rattly, sad cape. | Aww. Clinky cape.
+2644 | thumbsdown | Loose Chain Cloak. Thumbs down. | Doesn't even swish.
+2644 | meh | Loose Chain Cloak. Odd, okay. | Meh. Cloak.
+2644 | thumbsup | Loose Chain Cloak! Chain chic! | Thumbs up! Nice cape!
+2644 | amazed | WOW! A Loose Chain Cloak of real worth! | Amazing! Linked luxury!
+2644 | superamazed | LOOSE CHAIN CLOAK?! THE CAPE OF CHAMPIONS! | STARS! Legendary links!
+2645 | sad | Loose Chain Gloves. Loose grip on value. | Sniff. Slips off.
+2645 | thumbsdown | Loose Chain Gloves. Thumbs down. | Can't hold anything.
+2645 | meh | Loose Chain Gloves. Grippy-ish. | Meh. Gloves.
+2645 | thumbsup | Loose Chain Gloves! Handy! | Thumbs up! Good grip!
+2645 | amazed | WOW! Loose Gloves grabbing gold! | Amazing! Golden grip!
+2645 | superamazed | LOOSE CHAIN GLOVES?! GAUNTLETS OF GLORY! | STARS! Hands of a hero!
+2646 | sad | Loose Chain Pants. Loose pants, loose change. | Aww. Falling down.
+2646 | thumbsdown | Loose Chain Pants. Thumbs down. | Needs a belt. And value.
+2646 | meh | Loose Chain Pants. Baggy, but fine. | Meh. Pants.
+2646 | thumbsup | Loose Chain Pants! Loose and lucrative! | Thumbs up! Clinky trousers!
+2646 | amazed | WOW! Loose Pants with deep pockets! | Amazing! Linked riches!
+2646 | superamazed | LOOSE CHAIN PANTS?! PANTS OF PLENTY! | STARS! Legendary legwear!
+2648 | sad | Loose Chain Vest. Loose, lost, lackluster. | Sniff. Not the best vest.
+2648 | thumbsdown | Loose Chain Vest. Thumbs down. | A vest with no interest.
+2648 | meh | Loose Chain Vest. Baggy vest. | Meh. Vest.
+2648 | thumbsup | Loose Chain Vest! Vest-ed! | Thumbs up! Best vest!
+2648 | amazed | WOW! A Loose Vest of real worth! | Amazing! Chest of riches!
+2648 | superamazed | LOOSE CHAIN VEST?! THE VEST OF VICTORY! | STARS! Invest-ment of a lifetime!
+2649 | sad | Flimsy Chain Belt. Flimsy value. | Aww. Barely holding together.
+2649 | thumbsdown | Flimsy Chain Belt. Thumbs down. | Too flimsy to care.
+2649 | meh | Flimsy Chain Belt. Flimsy, fine. | Meh. Belt.
+2649 | thumbsup | Flimsy Chain Belt! Not so flimsy! | Thumbs up! Buckle up!
+2649 | amazed | WOW! A Flimsy Belt of sturdy value! | Amazing! Links of luck!
+2649 | superamazed | FLIMSY CHAIN BELT?! FLIMSY NO MORE! | STARS! The belt of champions!
+2650 | sad | Flimsy Chain Boots. Flimsy footing. | Sniff. Wobbly steps.
+2650 | thumbsdown | Flimsy Chain Boots. Thumbs down. | They'll fall apart.
+2650 | meh | Flimsy Chain Boots. Barely boots. | Meh. Boots.
+2650 | thumbsup | Flimsy Chain Boots! Sturdier than they look! | Thumbs up! Step up!
+2650 | amazed | WOW! Flimsy Boots of solid worth! | Amazing! Stomping value!
+2650 | superamazed | FLIMSY CHAIN BOOTS?! BOOTS OF DESTINY! | STARS! Unbelievable boots!
+2651 | sad | Flimsy Chain Bracers. Flimsy wrists. | Aww. Barely there.
+2651 | thumbsdown | Flimsy Chain Bracers. Thumbs down. | Flimsy fail.
+2651 | meh | Flimsy Chain Bracers. Wristy enough. | Meh. Bracers.
+2651 | thumbsup | Flimsy Chain Bracers! Better than flimsy! | Thumbs up! Wrist-worthy!
+2651 | amazed | WOW! Flimsy Bracers of real value! | Amazing! Wrist riches!
+2651 | superamazed | FLIMSY CHAIN BRACERS?! MIGHTY WRISTS! | STARS! Bracers of brilliance!
+2652 | sad | Flimsy Chain Cloak. Flimsy and forlorn. | Sniff. Fluttering failure.
+2652 | thumbsdown | Flimsy Chain Cloak. Thumbs down. | Flimsy flop.
+2652 | meh | Flimsy Chain Cloak. A cloak. Barely. | Meh. Cloak.
+2652 | thumbsup | Flimsy Chain Cloak! Fluttering fortune! | Thumbs up! Nice cape!
+2652 | amazed | WOW! A Flimsy Cloak of real worth! | Amazing! Cape of coin!
+2652 | superamazed | FLIMSY CHAIN CLOAK?! THE CAPE OF LEGEND! | STARS! Flimsy? Fabulous!
+2653 | sad | Flimsy Chain Gloves. Flimsy fingers. | Aww. Can't hold value.
+2653 | thumbsdown | Flimsy Chain Gloves. Thumbs down. | Flimsy thumbs.
+2653 | meh | Flimsy Chain Gloves. Gloves, ish. | Meh. Gloves.
+2653 | thumbsup | Flimsy Chain Gloves! Handy! | Thumbs up! Good grip!
+2653 | amazed | WOW! Flimsy Gloves grabbing gold! | Amazing! Golden fingers!
+2653 | superamazed | FLIMSY CHAIN GLOVES?! GAUNTLETS OF GLORY! | STARS! Hands of a hero!
+2654 | sad | Flimsy Chain Pants. Flimsy legs. | Sniff. Not much pants.
+2654 | thumbsdown | Flimsy Chain Pants. Thumbs down. | Flimsy flop pants.
+2654 | meh | Flimsy Chain Pants. Pants. Technically. | Meh. Pants.
+2654 | thumbsup | Flimsy Chain Pants! Sturdy profit! | Thumbs up! Nice trousers!
+2654 | amazed | WOW! Flimsy Pants with real pockets! | Amazing! Linked riches!
+2654 | superamazed | FLIMSY CHAIN PANTS?! PANTS OF POWER! | STARS! Legendary legwear!
+2656 | sad | Flimsy Chain Vest. Flimsy chest. | Aww. Not the best vest.
+2656 | thumbsdown | Flimsy Chain Vest. Thumbs down. | Flimsy failure.
+2656 | meh | Flimsy Chain Vest. A vest-ish. | Meh. Vest.
+2656 | thumbsup | Flimsy Chain Vest! Best vest! | Thumbs up! Vest-ed!
+2656 | amazed | WOW! A Flimsy Vest of real worth! | Amazing! Chest of riches!
+2656 | superamazed | FLIMSY CHAIN VEST?! THE VEST OF VICTORY! | STARS! Mighty vest!
+2763 | sad | Fisherman Knife. The one that got away: value. | Sniff. Fishy price.
+2763 | thumbsdown | Fisherman Knife. Thumbs down. | Not a keeper.
+2763 | meh | Fisherman Knife. A fair catch. | Meh. Fishy.
+2763 | thumbsup | Fisherman Knife! Good catch! | Thumbs up! Reeled in value!
+2763 | amazed | WOW! A Fisherman Knife that caught a big one! | Amazing! Catch of the day!
+2763 | superamazed | FISHERMAN KNIFE?! CATCH OF THE CENTURY! | STARS! A whale of a find!
+2764 | sad | Small Dagger. Small value. | Aww. Tiny and teeny.
+2764 | thumbsdown | Small Dagger. Thumbs down. | Small stabs, small sales.
+2764 | meh | Small Dagger. Small, fine. | Meh. Stabby.
+2764 | thumbsup | Small Dagger! Small but sharp! | Thumbs up! Pointy profits!
+2764 | amazed | WOW! A Small Dagger with big value! | Amazing! Sharp find!
+2764 | superamazed | SMALL DAGGER?! SMALL BLADE, HUGE JACKPOT! | STARS! The mightiest tiny dagger!
+2765 | sad | Hunting Knife. Hunted for value. Found none. | Sniff. A dull hunt.
+2765 | thumbsdown | Hunting Knife. Thumbs down. | The hunt failed.
+2765 | meh | Hunting Knife. Sharp enough. | Meh. A knife.
+2765 | thumbsup | Hunting Knife! A good hunt! | Thumbs up! Sharp find!
+2765 | amazed | WOW! A Hunting Knife that bagged a fortune! | Amazing! Trophy find!
+2765 | superamazed | HUNTING KNIFE?! THE HUNT OF A LIFETIME! | STARS! Big game jackpot!
+2766 | sad | Deft Stiletto. Deftly dodged value. | Aww. Pointy and poor.
+2766 | thumbsdown | Deft Stiletto. Thumbs down. | Not so deft.
+2766 | meh | Deft Stiletto. Deft-ish. | Meh. Stabby.
+2766 | thumbsup | Deft Stiletto! Deftly done! | Thumbs up! Sharp!
+2766 | amazed | WOW! A Deft Stiletto with deep value! | Amazing! Sneaky riches!
+2766 | superamazed | DEFT STILETTO?! THE DEFTEST JACKPOT! | STARS! A rogue's dream!
+2773 | sad | Cracked Shortbow. Cracked and short on value. | Sniff. Missed the mark.
+2773 | thumbsdown | Cracked Shortbow. Thumbs down. | Snapped value.
+2773 | meh | Cracked Shortbow. Still twangs. | Meh. A bow.
+2773 | thumbsup | Cracked Shortbow! On target! | Thumbs up! Twang-tastic!
+2773 | amazed | WOW! A Cracked Shortbow hitting the bullseye! | Amazing! Straight shot!
+2773 | superamazed | CRACKED SHORTBOW?! BULLSEYE OF THE CENTURY! | STARS! Legendary aim!
+2774 | sad | Rust-covered Blunderbuss. A real blunder. | Aww. Rusty bust.
+2774 | thumbsdown | Rust-covered Blunderbuss. Thumbs down. | It misfired on value.
+2774 | meh | Rust-covered Blunderbuss. Boom-ish. | Meh. Rusty boomstick.
+2774 | thumbsup | Rust-covered Blunderbuss! Boom! | Thumbs up! Rusty riches!
+2774 | amazed | WOW! A Blunderbuss blasting out value! | Amazing! Ka-boom!
+2774 | superamazed | RUST-COVERED BLUNDERBUSS?! KA-BOOM, JACKPOT! | STARS! Explosive profit!
+2777 | sad | Feeble Shortbow. Feeble shot, feeble price. | Sniff. Weak string.
+2777 | thumbsdown | Feeble Shortbow. Thumbs down. | Couldn't hit a barn.
+2777 | meh | Feeble Shortbow. It shoots. Sort of. | Meh. Bow.
+2777 | thumbsup | Feeble Shortbow! Not so feeble! | Thumbs up! Good shot!
+2777 | amazed | WOW! A Feeble Bow with mighty value! | Amazing! Bullseye!
+2777 | superamazed | FEEBLE SHORTBOW?! THE MIGHTIEST FEEBLE BOW! | STARS! Shot to the stars!
+2778 | sad | Cheap Blunderbuss. Cheap by name, cheap by nature. | Aww. Cheap shot.
+2778 | thumbsdown | Cheap Blunderbuss. Thumbs down. | A cheap blunder.
+2778 | meh | Cheap Blunderbuss. Cheap, but boomy. | Meh. Boom.
+2778 | thumbsup | Cheap Blunderbuss! Not so cheap! | Thumbs up! Boom boom!
+2778 | amazed | WOW! A Cheap Blunderbuss with pricey value! | Amazing! Big bang!
+2778 | superamazed | CHEAP BLUNDERBUSS?! CHEAP NO MORE! | STARS! Explosive jackpot!
+2780 | sad | Light Hunting Bow. Light on value. | Sniff. Lightweight loot.
+2780 | thumbsdown | Light Hunting Bow. Thumbs down. | Missed again.
+2780 | meh | Light Hunting Bow. Light, fine. | Meh. Bow.
+2780 | thumbsup | Light Hunting Bow! Bullseye! | Thumbs up! Good hunting!
+2780 | amazed | WOW! A Light Bow with heavy value! | Amazing! Straight to the heart!
+2780 | superamazed | LIGHT HUNTING BOW?! HEAVYWEIGHT JACKPOT! | STARS! Hunter's dream!
+2781 | sad | Dirty Blunderbuss. Dirty and dud. | Aww. Grimy gun.
+2781 | thumbsdown | Dirty Blunderbuss. Thumbs down. | Needs a clean. And value.
+2781 | meh | Dirty Blunderbuss. Grubby boom. | Meh. Dirty.
+2781 | thumbsup | Dirty Blunderbuss! Dirty money! | Thumbs up! Grimy gains!
+2781 | amazed | WOW! A Dirty Blunderbuss of clean value! | Amazing! Filthy rich!
+2781 | superamazed | DIRTY BLUNDERBUSS?! FILTHY RICH, BOOM! | STARS! Explosive dirt!
+2782 | sad | Mishandled Recurve Bow. Mishandled value too. | Sniff. Poor thing.
+2782 | thumbsdown | Mishandled Recurve Bow. Thumbs down. | Handled badly, sells badly.
+2782 | meh | Mishandled Recurve Bow. A little bent. | Meh. Bow.
+2782 | thumbsup | Mishandled Recurve Bow! Handled well by us! | Thumbs up! Good curve!
+2782 | amazed | WOW! A Recurve Bow with soaring value! | Amazing! Curved to riches!
+2782 | superamazed | MISHANDLED RECURVE BOW?! HANDLED LIKE A PRO! | STARS! Recurve jackpot!
+2783 | sad | Shoddy Blunderbuss. Shoddy and sad. | Aww. A dud.
+2783 | thumbsdown | Shoddy Blunderbuss. Thumbs down. | Shoddy shot.
+2783 | meh | Shoddy Blunderbuss. Shoddy-ish. | Meh. Boom-ish.
+2783 | thumbsup | Shoddy Blunderbuss! Not so shoddy! | Thumbs up! Boom!
+2783 | amazed | WOW! A Shoddy Blunderbuss with solid value! | Amazing! Ka-ching!
+2783 | superamazed | SHODDY BLUNDERBUSS?! SHODDY TO SHOW-STOPPER! | STARS! Explosive!
+2785 | sad | Stiff Recurve Bow. Stiff price... stiffly low. | Sniff. Stiff and sad.
+2785 | thumbsdown | Stiff Recurve Bow. Thumbs down. | Too stiff to love.
+2785 | meh | Stiff Recurve Bow. Stiff, fine. | Meh. Bow.
+2785 | thumbsup | Stiff Recurve Bow! Strong draw! | Thumbs up! Good tension!
+2785 | amazed | WOW! A Stiff Bow with flexible profits! | Amazing! Powerful shot!
+2785 | superamazed | STIFF RECURVE BOW?! A SHOT TO THE STARS! | STARS! Legendary draw!
+2786 | sad | Oiled Blunderbuss. Slick, but sad. | Aww. Slippery value.
+2786 | thumbsdown | Oiled Blunderbuss. Thumbs down. | It slid right off the value chart.
+2786 | meh | Oiled Blunderbuss. Well-oiled, so-so. | Meh. Boom.
+2786 | thumbsup | Oiled Blunderbuss! Smooth shooter! | Thumbs up! Well oiled!
+2786 | amazed | WOW! An Oiled Blunderbuss of slick value! | Amazing! Smooth riches!
+2786 | superamazed | OILED BLUNDERBUSS?! A WELL-OILED JACKPOT! | STARS! Slick and spectacular!
+2940 | sad | Bloody Bear Paw. Bloody awful price. | Sniff. Unbearable.
+2940 | thumbsdown | Bloody Bear Paw. Thumbs down. | Paws-itively poor.
+2940 | meh | Bloody Bear Paw. Bear-ly okay. | Meh. A paw.
+2940 | thumbsup | Bloody Bear Paw! Paws-itively good! | Thumbs up! Bear-y nice!
+2940 | amazed | WOW! A Bear Paw worth a bear hug! | Amazing! Un-bear-lievable!
+2940 | superamazed | BLOODY BEAR PAW?! UN-BEAR-LIEVABLE! | STARS! Paws-itively legendary!
+3010 | sad | Fine Sand. Fine, but not fine value. | Aww. It's coarse and gets everywhere.
+3010 | thumbsdown | Fine Sand. Thumbs down. | Sand in my gears.
+3010 | meh | Fine Sand. It's fine. Fine. | Meh. Sand.
+3010 | thumbsup | Fine Sand! Very fine indeed! | Thumbs up! Sandy savings!
+3010 | amazed | WOW! Fine Sand worth its weight in gold! | Amazing! Golden grains!
+3010 | superamazed | FINE SAND?! A BEACH OF TREASURE! | STARS! Every grain is gold!
+3167 | sad | Thick Spider Hair. Thick hair, thin value. | Sniff. Hairy situation.
+3167 | thumbsdown | Thick Spider Hair. Thumbs down. | Creepy and cheap.
+3167 | meh | Thick Spider Hair. Hairy, okay. | Meh. Spider hair.
+3167 | thumbsup | Thick Spider Hair! Hair-raising! | Thumbs up! Fuzzy profits!
+3167 | amazed | WOW! Spider Hair worth a fortune! | Amazing! Hair-raising value!
+3167 | superamazed | THICK SPIDER HAIR?! HAIR-RAISING JACKPOT! | STARS! The finest fuzz!
+3168 | sad | Chipped Scale. Chipped value. | Aww. Off the scale... at the bottom.
+3168 | thumbsdown | Chipped Scale. Thumbs down. | Doesn't scale well.
+3168 | meh | Chipped Scale. Scaled down, okay. | Meh. A scale.
+3168 | thumbsup | Chipped Scale! Scaling up! | Thumbs up! Nice scale!
+3168 | amazed | WOW! A Chipped Scale that tipped the scales! | Amazing! Off the charts!
+3168 | superamazed | CHIPPED SCALE?! OFF THE SCALE! | STARS! Tipping the scales!
+3169 | sad | Chipped Bear Tooth. Bear-ly worth anything. | Sniff. Unbearable.
+3169 | thumbsdown | Chipped Bear Tooth. Thumbs down. | Chipped and cheap.
+3169 | meh | Chipped Bear Tooth. Bear-able. | Meh. A tooth.
+3169 | thumbsup | Chipped Bear Tooth! Bear-y nice! | Thumbs up! Toothy!
+3169 | amazed | WOW! A Bear Tooth with real bite! | Amazing! Un-bear-lievable!
+3169 | superamazed | CHIPPED BEAR TOOTH?! UN-BEAR-LIEVABLE! | STARS! The tooth of fortune!
+3170 | sad | Large Bear Tooth. Large tooth, small value. | Aww. Bear-ly anything.
+3170 | thumbsdown | Large Bear Tooth. Thumbs down. | Toothless profits.
+3170 | meh | Large Bear Tooth. Big bite. Meh. | Meh. Toothy.
+3170 | thumbsup | Large Bear Tooth! Large value! | Thumbs up! Big bite!
+3170 | amazed | WOW! A Large Tooth with large worth! | Amazing! Bear-y valuable!
+3170 | superamazed | LARGE BEAR TOOTH?! GRIZZLY JACKPOT! | STARS! King of the bears!
+3171 | sad | Broken Boar Tusk. Broken, boar-ing. | Sniff. Very boar-ing.
+3171 | thumbsdown | Broken Boar Tusk. Thumbs down. | Hog-wash.
+3171 | meh | Broken Boar Tusk. Boar-derline okay. | Meh. Tusky.
+3171 | thumbsup | Broken Boar Tusk! Not boar-ing! | Thumbs up! Tusk-tastic!
+3171 | amazed | WOW! A Broken Tusk of whole value! | Amazing! Hog heaven!
+3171 | superamazed | BROKEN BOAR TUSK?! WHOLE HOG FORTUNE! | STARS! Never boar-ing!

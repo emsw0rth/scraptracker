@@ -5,6 +5,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Changed
+- Scrappie now judges each find against the most valuable junk your character has looted so far, so his reactions grow with you instead of assuming a max-level character. While your best item is under 1.5g: sad (under 16% of it), thumbs down (16–35%), meh (36–50%), thumbs up (51–65%), amazed (66–90%), super amazed (91% and up). From 1.5g: sad (under 5%), thumbs down (5–9%), meh (10–32%), thumbs up (33–45%), amazed (46–75%), super amazed (76% and up).
+- A new most-valuable item makes Scrappie fall in love and announce the new record. The Balanced War Axe and Bulky Maul still always get the in-love face.
+- Every item now has at least two lines for every face (almost 10,000 lines), since any item can now get any face.
+- `/scrap bot test <itemID> [best]` takes an optional best-item price in copper, and prints which face it picked.
+
 ## [1.0.0] - 2026-11-30
 
 ### Added

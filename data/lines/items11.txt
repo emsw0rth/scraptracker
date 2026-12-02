@@ -1,0 +1,361 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+11385 | sad | Basilisk Scale. Stone-cold cheap. | Sniff. Not much on the scale.
+11385 | thumbsdown | Basilisk Scale. Thumbs down. | Petrifyingly poor.
+11385 | meh | Basilisk Scale. Scaly. Fine. | Meh. Scale.
+11385 | thumbsup | Basilisk Scale! Rock solid! | Thumbs up! Scaly score!
+11385 | amazed | WOW! A Basilisk Scale of real worth! | Amazing! Petrified with joy!
+11385 | superamazed | BASILISK SCALE?! OFF THE SCALE! | STARS! Stone-cold jackpot!
+11386 | sad | Squishy Basilisk Eye. Squishy and sad. | Aww. Eww.
+11386 | thumbsdown | Squishy Basilisk Eye. Thumbs down. | Don't look into it.
+11386 | meh | Squishy Basilisk Eye. Squishy. Fine. | Meh. Eye.
+11386 | thumbsup | Squishy Basilisk Eye! Eye-catching! | Thumbs up! Good eye!
+11386 | amazed | WOW! A Basilisk Eye of real worth! | Amazing! Eye-popping!
+11386 | superamazed | SQUISHY BASILISK EYE?! I'M PETRIFIED WITH JOY! | STARS! Eye-popping jackpot!
+11387 | sad | Basilisk Heart. Heartbreaking price. | Sniff. Stone-hearted.
+11387 | thumbsdown | Basilisk Heart. Thumbs down. | Heartless value.
+11387 | meh | Basilisk Heart. Hearty. Fine. | Meh. Heart.
+11387 | thumbsup | Basilisk Heart! Heart-warming! | Thumbs up! Hearty find!
+11387 | amazed | WOW! A Basilisk Heart of real worth! | Amazing! Heart of gold!
+11387 | superamazed | BASILISK HEART?! A HEART OF GOLD! | STARS! My heart-gear skips!
+11388 | sad | Basilisk Venom. Toxic price. | Aww. Poisoned value.
+11388 | thumbsdown | Basilisk Venom. Thumbs down. | Venomous letdown.
+11388 | meh | Basilisk Venom. Poisony. Fine. | Meh. Venom.
+11388 | thumbsup | Basilisk Venom! Potent profit! | Thumbs up! Toxic treasure!
+11388 | amazed | WOW! Basilisk Venom of real worth! | Amazing! Deadly good!
+11388 | superamazed | BASILISK VENOM?! TOXICALLY RICH! | STARS! Venom of victory!
+11389 | sad | Shimmering Basilisk Skin. Shimmering, but shabby price. | Sniff. All shimmer.
+11389 | thumbsdown | Shimmering Basilisk Skin. Thumbs down. | Shimmery flop.
+11389 | meh | Shimmering Basilisk Skin. Shimmery. Fine. | Meh. Skin.
+11389 | thumbsup | Shimmering Basilisk Skin! Shimmering profit! | Thumbs up! So shiny!
+11389 | amazed | WOW! Shimmering Skin of real worth! | Amazing! Glittering riches!
+11389 | superamazed | SHIMMERING BASILISK SKIN?! SHIMMERING JACKPOT! | STARS! Dazzling!
+11390 | sad | Broken Bat Fang. Broken and batty. | Aww. Toothless.
+11390 | thumbsdown | Broken Bat Fang. Thumbs down. | No bite.
+11390 | meh | Broken Bat Fang. Fangy. Fine. | Meh. Fang.
+11390 | thumbsup | Broken Bat Fang! Bat-tastic! | Thumbs up! Still bites!
+11390 | amazed | WOW! A Bat Fang of real worth! | Amazing! Bat-tastic riches!
+11390 | superamazed | BROKEN BAT FANG?! BAT-TASTIC JACKPOT! | STARS! Going batty!
+11391 | sad | Spined Bat Wing. Spineless value. | Sniff. Grounded.
+11391 | thumbsdown | Spined Bat Wing. Thumbs down. | Won't fly.
+11391 | meh | Spined Bat Wing. Wingy. Fine. | Meh. Wing.
+11391 | thumbsup | Spined Bat Wing! Taking flight! | Thumbs up! Bat-tastic!
+11391 | amazed | WOW! A Bat Wing of real worth! | Amazing! Flying high!
+11391 | superamazed | SPINED BAT WING?! SKY-HIGH JACKPOT! | STARS! Batty with joy!
+11392 | sad | Severed Bat Claw. Severed from value. | Aww. Batty.
+11392 | thumbsdown | Severed Bat Claw. Thumbs down. | Not worth a scratch.
+11392 | meh | Severed Bat Claw. Clawy. Fine. | Meh. Claw.
+11392 | thumbsup | Severed Bat Claw! Claw-some! | Thumbs up! Bat-tastic!
+11392 | amazed | WOW! A Bat Claw of real worth! | Amazing! Claw-tastic!
+11392 | superamazed | SEVERED BAT CLAW?! CLAW-SOME JACKPOT! | STARS! Going batty!
+11393 | sad | Small Bat Skull. Small and empty. | Sniff. No-brainer.
+11393 | thumbsdown | Small Bat Skull. Thumbs down. | Bone-headed price.
+11393 | meh | Small Bat Skull. Spooky. Fine. | Meh. Skull.
+11393 | thumbsup | Small Bat Skull! Skull-tastic! | Thumbs up! Spooky profit!
+11393 | amazed | WOW! A Bat Skull of real worth! | Amazing! Head of the class!
+11393 | superamazed | SMALL BAT SKULL?! A HEADY JACKPOT! | STARS! Going batty!
+11394 | sad | Bat Heart. Heartbreaking. | Aww. Batty and sad.
+11394 | thumbsdown | Bat Heart. Thumbs down. | Heartless price.
+11394 | meh | Bat Heart. Hearty. Fine. | Meh. Heart.
+11394 | thumbsup | Bat Heart! Heart-warming! | Thumbs up! Bat-tastic!
+11394 | amazed | WOW! A Bat Heart of real worth! | Amazing! Heart of gold!
+11394 | superamazed | BAT HEART?! A HEART OF GOLD! | STARS! My heart-gear flutters!
+11395 | sad | Bat Ear. I don't want to hear it. | Sniff. Earful of nothing.
+11395 | thumbsdown | Bat Ear. Thumbs down. | Fell on deaf ears.
+11395 | meh | Bat Ear. Ear-ish. Fine. | Meh. Ear.
+11395 | thumbsup | Bat Ear! Music to my ears! | Thumbs up! Bat-tastic!
+11395 | amazed | WOW! A Bat Ear of real worth! | Amazing! Ear-resistible!
+11395 | superamazed | BAT EAR?! MUSIC TO MY EARS! | STARS! Ear-resistible jackpot!
+11402 | sad | Sleek Bat Pelt. Sleek, but cheap. | Aww. Batty.
+11402 | thumbsdown | Sleek Bat Pelt. Thumbs down. | Not so sleek.
+11402 | meh | Sleek Bat Pelt. Sleek. Fine. | Meh. Pelt.
+11402 | thumbsup | Sleek Bat Pelt! Sleek profit! | Thumbs up! Bat-tastic!
+11402 | amazed | WOW! A Sleek Pelt of real worth! | Amazing! Sleek riches!
+11402 | superamazed | SLEEK BAT PELT?! SLEEK JACKPOT! | STARS! Going batty!
+11403 | sad | Large Bat Fang. Large fang, small value. | Sniff. Toothless.
+11403 | thumbsdown | Large Bat Fang. Thumbs down. | No bite.
+11403 | meh | Large Bat Fang. Fangy. Fine. | Meh. Fang.
+11403 | thumbsup | Large Bat Fang! Big bite! | Thumbs up! Fang-tastic!
+11403 | amazed | WOW! A Large Fang of large worth! | Amazing! Bat-tastic!
+11403 | superamazed | LARGE BAT FANG?! FANG-TASTIC JACKPOT! | STARS! Going batty!
+11406 | sad | Rotting Bear Carcass. Rotten value. | Aww. Stinky.
+11406 | thumbsdown | Rotting Bear Carcass. Thumbs down. | Un-bear-able smell.
+11406 | meh | Rotting Bear Carcass. Smelly. Fine. | Meh. Bear.
+11406 | thumbsup | Rotting Bear Carcass! Bear-y good! | Thumbs up! Stinky profit!
+11406 | amazed | WOW! A Bear Carcass of real worth! | Amazing! Un-bear-lievable!
+11406 | superamazed | ROTTING BEAR CARCASS?! UN-BEAR-LIEVABLE JACKPOT! | STARS! Rotten riches!
+11408 | sad | Bear Jaw. Jaw-droppingly cheap. | Sniff. Bear-ly anything.
+11408 | thumbsdown | Bear Jaw. Thumbs down. | No bite.
+11408 | meh | Bear Jaw. Jawsome? No. Fine. | Meh. Jaw.
+11408 | thumbsup | Bear Jaw! Jaw-some! | Thumbs up! Bear-y nice!
+11408 | amazed | WOW! A Bear Jaw of jaw-dropping worth! | Amazing! Jaw-dropping!
+11408 | superamazed | BEAR JAW?! MY JAW DROPPED! | STARS! Jaw-dropping jackpot!
+11409 | sad | Bear Flank. Flanked by sadness. | Aww. Bear-ly anything.
+11409 | thumbsdown | Bear Flank. Thumbs down. | Out-flanked.
+11409 | meh | Bear Flank. Meaty. Fine. | Meh. Flank.
+11409 | thumbsup | Bear Flank! Bear-y good! | Thumbs up! Meaty money!
+11409 | amazed | WOW! A Bear Flank of real worth! | Amazing! Un-bear-lievable!
+11409 | superamazed | BEAR FLANK?! UN-BEAR-LIEVABLE! | STARS! Prime cut jackpot!
+11410 | sad | Savage Bear Claw. Savagely cheap. | Sniff. Clawless.
+11410 | thumbsdown | Savage Bear Claw. Thumbs down. | Savage disappointment.
+11410 | meh | Savage Bear Claw. Clawy. Fine. | Meh. Claw.
+11410 | thumbsup | Savage Bear Claw! Savage find! | Thumbs up! Claw-some!
+11410 | amazed | WOW! A Savage Claw of real worth! | Amazing! Savage riches!
+11410 | superamazed | SAVAGE BEAR CLAW?! SAVAGELY RICH! | STARS! Claw of fortune!
+11411 | sad | Large Bear Bone. Bad to the bone. | Aww. Bear-ly anything.
+11411 | thumbsdown | Large Bear Bone. Thumbs down. | Bone-dry value.
+11411 | meh | Large Bear Bone. Bony. Fine. | Meh. Bone.
+11411 | thumbsup | Large Bear Bone! Bone-anza! | Thumbs up! Bear-y good!
+11411 | amazed | WOW! A Large Bone of large worth! | Amazing! Bone-afide treasure!
+11411 | superamazed | LARGE BEAR BONE?! BONE-ANZA JACKPOT! | STARS! Un-bear-lievable!
+11414 | sad | Grizzled Mane. Grizzled and grim. | Sniff. Old and cheap.
+11414 | thumbsdown | Grizzled Mane. Thumbs down. | Mane disappointment.
+11414 | meh | Grizzled Mane. Hairy. Fine. | Meh. Mane.
+11414 | thumbsup | Grizzled Mane! Mane event! | Thumbs up! Grizzled gold!
+11414 | amazed | WOW! A Grizzled Mane of real worth! | Amazing! The mane attraction!
+11414 | superamazed | GRIZZLED MANE?! THE MANE EVENT! | STARS! Grizzled jackpot!
+11416 | sad | Delicate Ribcage. Delicate value. | Aww. Rib-tickling... not.
+11416 | thumbsdown | Delicate Ribcage. Thumbs down. | Bony.
+11416 | meh | Delicate Ribcage. Bony. Fine. | Meh. Ribs.
+11416 | thumbsup | Delicate Ribcage! Rib-tickling! | Thumbs up! Bone-anza!
+11416 | amazed | WOW! A Ribcage of real worth! | Amazing! Rib-tickling riches!
+11416 | superamazed | DELICATE RIBCAGE?! RIB-TICKLING JACKPOT! | STARS! Bone-anza!
+11417 | sad | Feathery Wing. Featherweight value. | Sniff. Grounded.
+11417 | thumbsdown | Feathery Wing. Thumbs down. | Won't fly.
+11417 | meh | Feathery Wing. Feathery. Fine. | Meh. Wing.
+11417 | thumbsup | Feathery Wing! Taking flight! | Thumbs up! Soaring!
+11417 | amazed | WOW! A Feathery Wing of real worth! | Amazing! Flying high!
+11417 | superamazed | FEATHERY WING?! SKY-HIGH JACKPOT! | STARS! Soaring to the stars!
+11418 | sad | Hollow Wing Bone. Hollow value. | Aww. Empty.
+11418 | thumbsdown | Hollow Wing Bone. Thumbs down. | Hollow victory.
+11418 | meh | Hollow Wing Bone. Light. Fine. | Meh. Bone.
+11418 | thumbsup | Hollow Wing Bone! Light and lucrative! | Thumbs up! Bone-anza!
+11418 | amazed | WOW! A Hollow Bone full of value! | Amazing! Flying high!
+11418 | superamazed | HOLLOW WING BONE?! FULL OF FORTUNE! | STARS! Bone-anza jackpot!
+11419 | sad | Mysterious Unhatched Egg. The mystery: why so cheap? | Sniff. Nothing hatched.
+11419 | thumbsdown | Mysterious Unhatched Egg. Thumbs down. | A rotten egg.
+11419 | meh | Mysterious Unhatched Egg. Mysterious. Meh. | Meh. Egg.
+11419 | thumbsup | Mysterious Unhatched Egg! Eggs-citing! | Thumbs up! Mystery solved: profit!
+11419 | amazed | WOW! A Mysterious Egg of real worth! | Amazing! Eggs-traordinary!
+11419 | superamazed | MYSTERIOUS UNHATCHED EGG?! THE GOLDEN EGG! | STARS! Eggs-traordinary jackpot!
+11420 | sad | Elegant Writing Tool. Elegant, but cheap. | Aww. Write it off.
+11420 | thumbsdown | Elegant Writing Tool. Thumbs down. | Not worth the ink.
+11420 | meh | Elegant Writing Tool. Elegant. Fine. | Meh. Pen.
+11420 | thumbsup | Elegant Writing Tool! Write on! | Thumbs up! Elegant profit!
+11420 | amazed | WOW! An Elegant Writing Tool of real worth! | Amazing! Penmanship pays!
+11420 | superamazed | ELEGANT WRITING TOOL?! WRITTEN IN GOLD! | STARS! The mightiest pen!
+11939 | sad | Shiny Bracelet. Shiny, but cheap. | Sniff. All shine.
+11939 | thumbsdown | Shiny Bracelet. Thumbs down. | Tarnished.
+11939 | meh | Shiny Bracelet. Shiny. Fine. | Meh. Bling-ish.
+11939 | thumbsup | Shiny Bracelet! Bling! | Thumbs up! So shiny!
+11939 | amazed | WOW! A Shiny Bracelet of real worth! | Amazing! Bling bling!
+11939 | superamazed | SHINY BRACELET?! THE SHINIEST JACKPOT! | STARS! Blinded by bling!
+11940 | sad | Sparkly Necklace. Sparkly, but sad price. | Aww. Fake sparkle.
+11940 | thumbsdown | Sparkly Necklace. Thumbs down. | Lost its sparkle.
+11940 | meh | Sparkly Necklace. Sparkly. Fine. | Meh. Necklace.
+11940 | thumbsup | Sparkly Necklace! Sparkle sparkle! | Thumbs up! Bling!
+11940 | amazed | WOW! A Sparkly Necklace of real worth! | Amazing! Sparkling riches!
+11940 | superamazed | SPARKLY NECKLACE?! SPARKLING JACKPOT! | STARS! Sparkles everywhere!
+11941 | sad | False Documents. False hopes, too. | Sniff. Forged and cheap.
+11941 | thumbsdown | False Documents. Thumbs down. | Fake news.
+11941 | meh | False Documents. Fake. Fine. | Meh. Paperwork.
+11941 | thumbsup | False Documents! Real profit! | Thumbs up! Shady gains!
+11941 | amazed | WOW! False Documents of real worth! | Amazing! Forged fortune!
+11941 | superamazed | FALSE DOCUMENTS?! A REAL JACKPOT! | STARS! No forgery, pure gold!
+11942 | sad | Legal Documents. Legally worthless. | Aww. Red tape.
+11942 | thumbsdown | Legal Documents. Thumbs down. | Objection!
+11942 | meh | Legal Documents. Legal. Fine. | Meh. Paperwork.
+11942 | thumbsup | Legal Documents! Legally profitable! | Thumbs up! Case closed!
+11942 | amazed | WOW! Legal Documents of real worth! | Amazing! Winning case!
+11942 | superamazed | LEGAL DOCUMENTS?! THE COURT RULES: JACKPOT! | STARS! Case won!
+11943 | sad | Deed to Thandol Span. A bridge to nowhere. | Sniff. Deed-ful.
+11943 | thumbsdown | Deed to Thandol Span. Thumbs down. | Burned bridges.
+11943 | meh | Deed to Thandol Span. A bridge. Meh. | Meh. Deed.
+11943 | thumbsup | Deed to Thandol Span! We own a bridge! | Thumbs up! Bridge to profit!
+11943 | amazed | WOW! The Deed to Thandol Span! Real estate! | Amazing! Property mogul!
+11943 | superamazed | DEED TO THANDOL SPAN?! WE'RE BRIDGE BARONS! | STARS! A bridge to riches!
+11944 | sad | Dark Iron Baby Booties. Tiny booties, tiny price. | Aww. So small, so sad.
+11944 | thumbsdown | Dark Iron Baby Booties. Thumbs down. | Baby steps backward.
+11944 | meh | Dark Iron Baby Booties. Cute. Fine. | Meh. Booties.
+11944 | thumbsup | Dark Iron Baby Booties! Adorable profit! | Thumbs up! Baby steps to riches!
+11944 | amazed | WOW! Dark Iron Baby Booties of real worth! | Amazing! So cute and costly!
+11944 | superamazed | DARK IRON BABY BOOTIES?! THE CUTEST JACKPOT! | STARS! Tiny boots, huge fortune!
+12468 | sad | Chilton Wand. Chilly price. | Sniff. Cold magic.
+12468 | thumbsdown | Chilton Wand. Thumbs down. | Frosty flop.
+12468 | meh | Chilton Wand. Chilly. Fine. | Meh. Wand.
+12468 | thumbsup | Chilton Wand! Cool find! | Thumbs up! Ice ice baby!
+12468 | amazed | WOW! A Chilton Wand of real worth! | Amazing! Chillingly good!
+12468 | superamazed | CHILTON WAND?! THE COOLEST JACKPOT! | STARS! Frozen with joy!
+13362 | sad | Letter from the Front. Bad news from the front. | Aww. Sad letter.
+13362 | thumbsdown | Letter from the Front. Thumbs down. | Return to sender.
+13362 | meh | Letter from the Front. News. Meh. | Meh. Letter.
+13362 | thumbsup | Letter from the Front! Good news! | Thumbs up! Victory mail!
+13362 | amazed | WOW! A Letter from the Front of real worth! | Amazing! Front-page news!
+13362 | superamazed | LETTER FROM THE FRONT?! VICTORY! JACKPOT! | STARS! Headline news!
+13363 | sad | Municipal Proclamation. Proclaiming poverty. | Sniff. Official sadness.
+13363 | thumbsdown | Municipal Proclamation. Thumbs down. | Hear ye, hear ye: thumbs down.
+13363 | meh | Municipal Proclamation. Official. Meh. | Meh. Paperwork.
+13363 | thumbsup | Municipal Proclamation! Hear ye! Profit! | Thumbs up! Official gains!
+13363 | amazed | WOW! A Proclamation of real worth! | Amazing! Proclaimed rich!
+13363 | superamazed | MUNICIPAL PROCLAMATION?! WE PROCLAIM: JACKPOT! | STARS! Hear ye, hear ye!
+13364 | sad | Ezra Grimm's Advertisement. Grim indeed. | Aww. Junk mail.
+13364 | thumbsdown | Ezra Grimm's Advertisement. Thumbs down. | Unsubscribe.
+13364 | meh | Ezra Grimm's Advertisement. An ad. Meh. | Meh. Flyer.
+13364 | thumbsup | Ezra Grimm's Advertisement! Good deal! | Thumbs up! Not so grim!
+13364 | amazed | WOW! Ezra Grimm's Ad is worth something! | Amazing! Best ad ever!
+13364 | superamazed | EZRA GRIMM'S ADVERTISEMENT?! NOT GRIM AT ALL! JACKPOT! | STARS! Limited time offer: RICHES!
+13365 | sad | Town Meeting Notice. Notice: it's cheap. | Sniff. Boring meeting.
+13365 | thumbsdown | Town Meeting Notice. Thumbs down. | Meeting adjourned.
+13365 | meh | Town Meeting Notice. Civic duty. Meh. | Meh. Notice.
+13365 | thumbsup | Town Meeting Notice! Good turnout! | Thumbs up! Noticeable profit!
+13365 | amazed | WOW! A Town Meeting Notice of real worth! | Amazing! Noteworthy!
+13365 | superamazed | TOWN MEETING NOTICE?! NOTICE THIS: JACKPOT! | STARS! The town is rich!
+13366 | sad | Ingenious Toy. Ingenious, but inexpensive. | Aww. Broken toy.
+13366 | thumbsdown | Ingenious Toy. Thumbs down. | Not so ingenious.
+13366 | meh | Ingenious Toy. Clever. Fine. | Meh. Toy.
+13366 | thumbsup | Ingenious Toy! Ingenious profit! | Thumbs up! Fun find!
+13366 | amazed | WOW! An Ingenious Toy of real worth! | Amazing! Genius!
+13366 | superamazed | INGENIOUS TOY?! INGENIOUS JACKPOT! | STARS! The best toy ever!
+13367 | sad | Wrapped Gift. Unwrapped: disappointment. | Sniff. Socks again.
+13367 | thumbsdown | Wrapped Gift. Thumbs down. | Re-gift it.
+13367 | meh | Wrapped Gift. It's the thought that counts. | Meh. A gift.
+13367 | thumbsup | Wrapped Gift! A gift of profit! | Thumbs up! Thank you!
+13367 | amazed | WOW! A Wrapped Gift of real worth! | Amazing! Best present!
+13367 | superamazed | WRAPPED GIFT?! THE GIFT THAT KEEPS ON GIVING! | STARS! Winter Veil came early!
+13816 | sad | Fine Longsword. Fine, but not fine value. | Aww. Long and lame.
+13816 | thumbsdown | Fine Longsword. Thumbs down. | Not so fine.
+13816 | meh | Fine Longsword. Fine. Long. Sword. | Meh. A sword.
+13816 | thumbsup | Fine Longsword! Very fine! | Thumbs up! Sharp find!
+13816 | amazed | WOW! A Fine Longsword of fine worth! | Amazing! Fine riches!
+13816 | superamazed | FINE LONGSWORD?! THE FINEST JACKPOT! | STARS! A blade of legend!
+13817 | sad | Tapered Greatsword. Tapered value. | Sniff. Not so great.
+13817 | thumbsdown | Tapered Greatsword. Thumbs down. | Tapered off.
+13817 | meh | Tapered Greatsword. Great-ish. | Meh. Big sword.
+13817 | thumbsup | Tapered Greatsword! Great sword! | Thumbs up! Big blade!
+13817 | amazed | WOW! A Tapered Greatsword of great worth! | Amazing! Greatness!
+13817 | superamazed | TAPERED GREATSWORD?! THE GREATEST JACKPOT! | STARS! A blade of legend!
+13818 | sad | Jagged Axe. Jagged and junky. | Aww. Rough cut.
+13818 | thumbsdown | Jagged Axe. Thumbs down. | Jagged disappointment.
+13818 | meh | Jagged Axe. Jaggy. Fine. | Meh. Axe.
+13818 | thumbsup | Jagged Axe! Edgy! | Thumbs up! Chop!
+13818 | amazed | WOW! A Jagged Axe of real worth! | Amazing! Cutting-edge riches!
+13818 | superamazed | JAGGED AXE?! SO CLOSE TO MY BELOVED WAR AXE! JACKPOT! | STARS! Jagged jackpot!
+13820 | sad | Clout Mace. No clout. | Sniff. Bonked hopes.
+13820 | thumbsdown | Clout Mace. Thumbs down. | Lost its clout.
+13820 | meh | Clout Mace. Some clout. | Meh. Mace.
+13820 | thumbsup | Clout Mace! Major clout! | Thumbs up! Bonk!
+13820 | amazed | WOW! A Clout Mace of real clout! | Amazing! Heavy hitter!
+13820 | superamazed | CLOUT MACE?! MAXIMUM CLOUT! | STARS! Bonk of legend!
+13822 | sad | Spiked Dagger. Spiked hopes, dull price. | Aww. Pointless.
+13822 | thumbsdown | Spiked Dagger. Thumbs down. | Ouch.
+13822 | meh | Spiked Dagger. Spiky. Fine. | Meh. Dagger.
+13822 | thumbsup | Spiked Dagger! Spike-tacular! | Thumbs up! Sharp!
+13822 | amazed | WOW! A Spiked Dagger of real worth! | Amazing! Pointed riches!
+13822 | superamazed | SPIKED DAGGER?! A SPIKE IN PROFITS! | STARS! Dagger of legend!
+13823 | sad | Stout War Staff. Stout, but small value. | Sniff. Sad staff.
+13823 | thumbsdown | Stout War Staff. Thumbs down. | Stout disappointment.
+13823 | meh | Stout War Staff. Sturdy. Fine. | Meh. Staff.
+13823 | thumbsup | Stout War Staff! Stout and strong! | Thumbs up! Solid staff!
+13823 | amazed | WOW! A Stout War Staff of real worth! | Amazing! Staff of riches!
+13823 | superamazed | STOUT WAR STAFF?! STAFF OF LEGEND! | STARS! Stout jackpot!
+13824 | sad | Recurve Long Bow. Recurving away from value. | Aww. Missed.
+13824 | thumbsdown | Recurve Long Bow. Thumbs down. | Off target.
+13824 | meh | Recurve Long Bow. Curvy. Fine. | Meh. Bow.
+13824 | thumbsup | Recurve Long Bow! On target! | Thumbs up! Bullseye!
+13824 | amazed | WOW! A Recurve Bow of real worth! | Amazing! Sharpshooter!
+13824 | superamazed | RECURVE LONG BOW?! BULLSEYE JACKPOT! | STARS! Shot to the stars!
+13825 | sad | Primed Musket. Primed for disappointment. | Sniff. Misfire.
+13825 | thumbsdown | Primed Musket. Thumbs down. | Fizzled.
+13825 | meh | Primed Musket. Primed. Fine. | Meh. Musket.
+13825 | thumbsup | Primed Musket! Primed for profit! | Thumbs up! Bang!
+13825 | amazed | WOW! A Primed Musket of real worth! | Amazing! Locked and loaded!
+13825 | superamazed | PRIMED MUSKET?! LOCKED, LOADED, LOADED WITH GOLD! | STARS! Bang bang jackpot!
+15793 | sad | A Chewed Bone. Chewed up value. | Aww. Gnawed.
+15793 | thumbsdown | A Chewed Bone. Thumbs down. | Bad to the bone.
+15793 | meh | A Chewed Bone. Chewy. Fine. | Meh. Bone.
+15793 | thumbsup | A Chewed Bone! Bone-anza! | Thumbs up! Good doggy!
+15793 | amazed | WOW! A Chewed Bone of real worth! | Amazing! Bone-afide treasure!
+15793 | superamazed | A CHEWED BONE?! BONE-ANZA JACKPOT! | STARS! Best bone ever!
+15794 | sad | Ripped Ogre Loincloth. Ripped and rough. | Sniff. Ew.
+15794 | thumbsdown | Ripped Ogre Loincloth. Thumbs down. | I'm not touching that.
+15794 | meh | Ripped Ogre Loincloth. Big. Fine. | Meh. Loincloth.
+15794 | thumbsup | Ripped Ogre Loincloth! Ogre-whelmingly good! | Thumbs up! Big profit!
+15794 | amazed | WOW! An Ogre Loincloth of real worth! | Amazing! Ogre-sized riches!
+15794 | superamazed | RIPPED OGRE LOINCLOTH?! OGRE-WHELMING JACKPOT! | STARS! Ogre-the-top!
+15798 | sad | Chipped Ogre Teeth. Chipped value. | Aww. Toothless.
+15798 | thumbsdown | Chipped Ogre Teeth. Thumbs down. | Ogre-rated.
+15798 | meh | Chipped Ogre Teeth. Toothy. Fine. | Meh. Teeth.
+15798 | thumbsup | Chipped Ogre Teeth! Ogre-some! | Thumbs up! Big bite!
+15798 | amazed | WOW! Ogre Teeth of real worth! | Amazing! Ogre-sized riches!
+15798 | superamazed | CHIPPED OGRE TEETH?! OGRE-THE-TOP JACKPOT! | STARS! Ogre-whelming!
+16747 | sad | Broken Lock. Locked out of value. | Sniff. Broken security.
+16747 | thumbsdown | Broken Lock. Thumbs down. | Key-less.
+16747 | meh | Broken Lock. Lockish. Fine. | Meh. Lock.
+16747 | thumbsup | Broken Lock! Unlocked profit! | Thumbs up! Key find!
+16747 | amazed | WOW! A Broken Lock of real worth! | Amazing! Unlocked riches!
+16747 | superamazed | BROKEN LOCK?! UNLOCKED THE JACKPOT! | STARS! The key to fortune!
+16748 | sad | Padded Lining. Padded sadness. | Aww. Fluffy flop.
+16748 | thumbsdown | Padded Lining. Thumbs down. | No silver lining.
+16748 | meh | Padded Lining. Padded. Fine. | Meh. Lining.
+16748 | thumbsup | Padded Lining! A silver lining! | Thumbs up! Cozy profit!
+16748 | amazed | WOW! Padded Lining of real worth! | Amazing! Golden lining!
+16748 | superamazed | PADDED LINING?! A GOLDEN LINING! | STARS! Every cloud has one!
+18222 | sad | Thorny Vine. Thorny and thrifty. | Sniff. Ouch.
+18222 | thumbsdown | Thorny Vine. Thumbs down. | Pricked my thumbs.
+18222 | meh | Thorny Vine. Thorny. Fine. | Meh. Vine.
+18222 | thumbsup | Thorny Vine! Vine-tastic! | Thumbs up! Growing profit!
+18222 | amazed | WOW! A Thorny Vine of real worth! | Amazing! Blooming riches!
+18222 | superamazed | THORNY VINE?! VINE-TASTIC JACKPOT! | STARS! Growing gold!
+18223 | sad | Serrated Petal. Sharp petal, dull price. | Aww. Wilted.
+18223 | thumbsdown | Serrated Petal. Thumbs down. | Petal-ty poor.
+18223 | meh | Serrated Petal. Pretty-ish. | Meh. Petal.
+18223 | thumbsup | Serrated Petal! Petal power! | Thumbs up! Blooming good!
+18223 | amazed | WOW! A Serrated Petal of real worth! | Amazing! Flower power!
+18223 | superamazed | SERRATED PETAL?! BLOOMING JACKPOT! | STARS! Petal of fortune!
+18224 | sad | Lasher Root. Lashed by low prices. | Sniff. Rooted in sadness.
+18224 | thumbsdown | Lasher Root. Thumbs down. | Uprooted.
+18224 | meh | Lasher Root. Rooty. Fine. | Meh. Root.
+18224 | thumbsup | Lasher Root! Rooting for it! | Thumbs up! Growing profit!
+18224 | amazed | WOW! A Lasher Root of real worth! | Amazing! Rooted in riches!
+18224 | superamazed | LASHER ROOT?! ROOTED IN GOLD! | STARS! The root of all riches!
+18225 | sad | Worn Running Shoes. Ran out of value. | Aww. Worn out.
+18225 | thumbsdown | Worn Running Shoes. Thumbs down. | Running on empty.
+18225 | meh | Worn Running Shoes. Runny. Fine. | Meh. Shoes.
+18225 | thumbsup | Worn Running Shoes! Running to riches! | Thumbs up! Speedy!
+18225 | amazed | WOW! Worn Running Shoes of real worth! | Amazing! Marathon profit!
+18225 | superamazed | WORN RUNNING SHOES?! RUNNING TO THE JACKPOT! | STARS! First place!
+18226 | sad | A Sealed Pact. Sealed with sadness. | Sniff. Bad deal.
+18226 | thumbsdown | A Sealed Pact. Thumbs down. | Deal breaker.
+18226 | meh | A Sealed Pact. Official. Meh. | Meh. Pact.
+18226 | thumbsup | A Sealed Pact! Sealed the deal! | Thumbs up! Good pact!
+18226 | amazed | WOW! A Sealed Pact of real worth! | Amazing! Deal of the day!
+18226 | superamazed | A SEALED PACT?! SEALED THE JACKPOT! | STARS! Deal of the century!
+18227 | sad | Nubless Pacifier. Can't pacify my sadness. | Aww. Baby's sad.
+18227 | thumbsdown | Nubless Pacifier. Thumbs down. | Waaah.
+18227 | meh | Nubless Pacifier. Pacifying. Fine. | Meh. Pacifier.
+18227 | thumbsup | Nubless Pacifier! Pacified! | Thumbs up! Happy baby!
+18227 | amazed | WOW! A Pacifier of real worth! | Amazing! Goo goo gold!
+18227 | superamazed | NUBLESS PACIFIER?! GOO GOO GA JACKPOT! | STARS! Happiest baby ever!
+18228 | sad | Autographed Picture of Tigule. Even the autograph won't help. | Sniff. Fan mail fail.
+18228 | thumbsdown | Autographed Picture of Tigule. Thumbs down. | Not a collector's item.
+18228 | meh | Autographed Picture of Tigule. Signed. Fine. | Meh. A picture.
+18228 | thumbsup | Autographed Picture of Tigule! A celebrity! | Thumbs up! Collector's item!
+18228 | amazed | WOW! A signed Tigule picture! Famous! | Amazing! Star power!
+18228 | superamazed | AUTOGRAPHED PICTURE OF TIGULE?! A LEGENDARY AUTOGRAPH! | STARS! I'm starstruck!
+18229 | sad | Nat Pagle's Guide to Extreme Anglin'. Extremely cheap. | Aww. The one that got away.
+18229 | thumbsdown | Nat Pagle's Guide to Extreme Anglin'. Thumbs down. | Fishy.
+18229 | meh | Nat Pagle's Guide to Extreme Anglin'. A decent read. | Meh. Fishy facts.
+18229 | thumbsup | Nat Pagle's Guide! Extreme profit! | Thumbs up! Reel it in!
+18229 | amazed | WOW! Nat Pagle's Guide of real worth! | Amazing! Extreme value!
+18229 | superamazed | NAT PAGLE'S GUIDE?! EXTREME JACKPOT! | STARS! Catch of the century!
+18230 | sad | Broken I.W.I.N. Button. I lose. | Sniff. Not winning.
+18230 | thumbsdown | Broken I.W.I.N. Button. Thumbs down. | I.L.O.S.E.
+18230 | meh | Broken I.W.I.N. Button. I.M.E.H. | Meh. A button.
+18230 | thumbsup | Broken I.W.I.N. Button! I win a little! | Thumbs up! Winning!
+18230 | amazed | WOW! The I.W.I.N. Button! We WIN! | Amazing! Winner winner!
+18230 | superamazed | BROKEN I.W.I.N. BUTTON?! I WIN! I WIN! | STARS! Total victory!
+18231 | sad | Sleeveless T-Shirt. Sleeveless and valueless. | Aww. Arm-less value.
+18231 | thumbsdown | Sleeveless T-Shirt. Thumbs down. | Lost its sleeves and value.
+18231 | meh | Sleeveless T-Shirt. Breezy. Fine. | Meh. A tee.
+18231 | thumbsup | Sleeveless T-Shirt! Gun show! | Thumbs up! Tee-rific!
+18231 | amazed | WOW! A Sleeveless T-Shirt of real worth! | Amazing! Tee-rific riches!
+18231 | superamazed | SLEEVELESS T-SHIRT?! TEE-RIFIC JACKPOT! | STARS! Fashion legend!

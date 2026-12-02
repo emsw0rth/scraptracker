@@ -1,0 +1,4 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+# Scrappie's favourites always get the in-love face, whatever the character has looted before.
+13819 | inlove | Balanced War Axe! Wow, that's the best gray in the game! Congrats! | The Balanced War Axe... my heart-gears are going clickety-clack! | Look at that perfect balance... I think I'm in love!
+13821 | inlove | The Bulky Maul! Be still, my beating pistons! | A Bulky Maul... so big, so heavy, so beautiful. I'm in love!

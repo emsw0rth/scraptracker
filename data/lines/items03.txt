@@ -1,0 +1,361 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+1760 | sad | Reinforced Chain Shoulderpads. Heavy shoulders, light value. | Aww. A sturdy shrug.
+1760 | thumbsdown | Reinforced Chain Shoulderpads. Thumbs down. | Too heavy for too little.
+1760 | meh | Reinforced Chain Shoulderpads. Solid shoulders. Meh. | Meh. *clanky shrug*
+1760 | thumbsup | Reinforced Chain Shoulderpads! Shoulders of steel! | Thumbs up! Broad and bold!
+1760 | amazed | WOW! Reinforced Shoulderpads bearing riches! | Amazing! Shoulders of fortune!
+1760 | superamazed | REINFORCED CHAIN SHOULDERPADS?! TITANIC SHOULDERS! | STARS! Shoulders of a legend!
+1761 | sad | Reinforced Chain Vest. Reinforced, but rueful. | Sniff. Sturdy sadness.
+1761 | thumbsdown | Reinforced Chain Vest. Thumbs down. | Not the best vest.
+1761 | meh | Reinforced Chain Vest. Tough enough. | Meh. A vest.
+1761 | thumbsup | Reinforced Chain Vest! Best vest! | Thumbs up! Ironclad chest!
+1761 | amazed | WOW! A Reinforced Vest of real riches! | Amazing! Chest full of value!
+1761 | superamazed | REINFORCED CHAIN VEST?! UNBREAKABLE INVESTMENT! | STARS! The vest of victory!
+1764 | sad | Canvas Shoes. Blank canvas, blank value. | Aww. Not a masterpiece.
+1764 | thumbsdown | Canvas Shoes. Thumbs down, flimsy. | These shoes are a rough sketch.
+1764 | meh | Canvas Shoes. Simple steps. | Meh. Canvas.
+1764 | thumbsup | Canvas Shoes! A work of art! | Thumbs up! Nice kicks!
+1764 | amazed | WOW! Canvas Shoes worthy of a gallery! | Amazing! A masterpiece!
+1764 | superamazed | CANVAS SHOES?! A MASTERPIECE OF FOOTWEAR! | STARS! Priceless art!
+1766 | sad | Canvas Cloak. A drab drape. | Sniff. Nothing painted on this canvas.
+1766 | thumbsdown | Canvas Cloak. Thumbs down, plain. | Unfinished painting.
+1766 | meh | Canvas Cloak. It's a canvas. Meh. | Meh. Cloak.
+1766 | thumbsup | Canvas Cloak! Picture perfect! | Thumbs up! Artsy!
+1766 | amazed | WOW! A Canvas Cloak worth framing! | Amazing! Museum quality!
+1766 | superamazed | CANVAS CLOAK?! A PRICELESS MASTERPIECE! | STARS! The Mona Lisa of cloaks!
+1767 | sad | Canvas Gloves. Plain hands, plain sad. | Aww. Not much here.
+1767 | thumbsdown | Canvas Gloves. Thumbs down, flimsy. | A rough draft of gloves.
+1767 | meh | Canvas Gloves. Fine fingers. | Meh. Gloves.
+1767 | thumbsup | Canvas Gloves! Handy art! | Thumbs up! Nice touch!
+1767 | amazed | WOW! Canvas Gloves with a masterful touch! | Amazing! Artisan hands!
+1767 | superamazed | CANVAS GLOVES?! THE HANDS OF A MASTER! | STARS! Priceless gloves!
+1768 | sad | Canvas Pants. Plain, pale, pitiful. | Sniff. Blank pants.
+1768 | thumbsdown | Canvas Pants. Thumbs down, scratchy. | Itchy and cheap.
+1768 | meh | Canvas Pants. Practical-ish. | Meh. Pants.
+1768 | thumbsup | Canvas Pants! Pants-tastic art! | Thumbs up! Sturdy trousers!
+1768 | amazed | WOW! Canvas Pants painted with profit! | Amazing! Gallery trousers!
+1768 | superamazed | CANVAS PANTS?! A MASTERPIECE OF PANTS! | STARS! Priceless pants!
+1769 | sad | Canvas Shoulderpads. Shrug. Sad shrug. | Aww. Not much on these shoulders.
+1769 | thumbsdown | Canvas Shoulderpads. Thumbs down, floppy. | Floppy shoulders.
+1769 | meh | Canvas Shoulderpads. Shoulder-adjacent. | Meh. *shrug*
+1769 | thumbsup | Canvas Shoulderpads! Shoulders up! | Thumbs up! Nice padding!
+1769 | amazed | WOW! Canvas Shoulderpads carrying riches! | Amazing! Broad canvas, broad value!
+1769 | superamazed | CANVAS SHOULDERPADS?! SHOULDERS OF ART! | STARS! Masterpiece shoulders!
+1770 | sad | Canvas Vest. A blank vest. | Sniff. Nothing to see here.
+1770 | thumbsdown | Canvas Vest. Thumbs down, flimsy. | Not my best vest.
+1770 | meh | Canvas Vest. Simple. Okay. | Meh. Vest.
+1770 | thumbsup | Canvas Vest! Best vest! | Thumbs up! Vest-ed with value!
+1770 | amazed | WOW! A Canvas Vest painted in gold! | Amazing! What a vest!
+1770 | superamazed | CANVAS VEST?! THE MASTERPIECE VEST! | STARS! Priceless!
+1772 | sad | Brocade Shoes. Fancy pattern, poor price. | Aww. All frills, no fortune.
+1772 | thumbsdown | Brocade Shoes. Thumbs down, faded frills. | Fancy, but not fancy enough.
+1772 | meh | Brocade Shoes. Mildly fancy. | Meh. Shoes with flair.
+1772 | thumbsup | Brocade Shoes! Fancy feet! | Thumbs up! Classy steps!
+1772 | amazed | WOW! Brocade Shoes fit for nobility! | Amazing! Royal footwear!
+1772 | superamazed | BROCADE SHOES?! SHOES FIT FOR A KING! | STARS! The fanciest feet ever!
+1774 | sad | Brocade Cloak. Fancy, but frail. | Sniff. Frills without fortune.
+1774 | thumbsdown | Brocade Cloak. Thumbs down, fraying frills. | Faded finery.
+1774 | meh | Brocade Cloak. A bit fancy. | Meh. Fancy-ish cloak.
+1774 | thumbsup | Brocade Cloak! Classy cape! | Thumbs up! Swish in style!
+1774 | amazed | WOW! A Brocade Cloak of royal value! | Amazing! Noble fabric!
+1774 | superamazed | BROCADE CLOAK?! THE CAPE OF ROYALTY! | STARS! Fit for a queen!
+1775 | sad | Brocade Gloves. Fancy fingers, flimsy price. | Aww. Not a handy find.
+1775 | thumbsdown | Brocade Gloves. Thumbs down, faded. | Finery gone fusty.
+1775 | meh | Brocade Gloves. Classy-ish. | Meh. Gloves.
+1775 | thumbsup | Brocade Gloves! Fancy hands! | Thumbs up! Classy grip!
+1775 | amazed | WOW! Brocade Gloves of noble worth! | Amazing! Hands of nobility!
+1775 | superamazed | BROCADE GLOVES?! ROYAL GLOVES! | STARS! A king's grip!
+1776 | sad | Brocade Pants. Fancy pants, sad price. | Sniff. Mr. Fancy Pants, Mr. Cheap Pants.
+1776 | thumbsdown | Brocade Pants. Thumbs down, frayed frills. | Fancy pants, fancy disappointment.
+1776 | meh | Brocade Pants. Fancy-ish pants. | Meh. Pants with a pattern.
+1776 | thumbsup | Brocade Pants! Literal fancy pants! | Thumbs up! Classy trousers!
+1776 | amazed | WOW! Brocade Pants of noble wealth! | Amazing! The fanciest pants!
+1776 | superamazed | BROCADE PANTS?! THE FANCIEST PANTS IN THE REALM! | STARS! Royal trousers!
+1777 | sad | Brocade Shoulderpads. A fancy shrug. Sad. | Aww. Frilly and flimsy.
+1777 | thumbsdown | Brocade Shoulderpads. Thumbs down. | All frills, no thrills.
+1777 | meh | Brocade Shoulderpads. Classy shrug. | Meh. *fancy shrug*
+1777 | thumbsup | Brocade Shoulderpads! Shoulders with style! | Thumbs up! Classy padding!
+1777 | amazed | WOW! Brocade Shoulderpads of royal worth! | Amazing! Noble shoulders!
+1777 | superamazed | BROCADE SHOULDERPADS?! SHOULDERS OF A MONARCH! | STARS! Regal radiance!
+1778 | sad | Brocade Vest. Fancy vest, frail value. | Sniff. Not the best vest.
+1778 | thumbsdown | Brocade Vest. Thumbs down, faded. | Fancy fail.
+1778 | meh | Brocade Vest. Fancy enough. | Meh. A vest.
+1778 | thumbsup | Brocade Vest! Best fancy vest! | Thumbs up! Dapper!
+1778 | amazed | WOW! A Brocade Vest of noble value! | Amazing! A royal vest!
+1778 | superamazed | BROCADE VEST?! THE VEST OF ROYALTY! | STARS! Majestic!
+1780 | sad | Cross-stitched Sandals. Stitched together with sadness. | Aww. Breezy and broke.
+1780 | thumbsdown | Cross-stitched Sandals. Thumbs down, cross indeed. | I'm cross about these.
+1780 | meh | Cross-stitched Sandals. Airy, average. | Meh. Sandals.
+1780 | thumbsup | Cross-stitched Sandals! Sandal-tastic! | Thumbs up! Breezy profit!
+1780 | amazed | WOW! Cross-stitched Sandals of real value! | Amazing! Stitched with gold!
+1780 | superamazed | CROSS-STITCHED SANDALS?! THE SANDALS OF SAGES! | STARS! Legendary sandals!
+1782 | sad | Cross-stitched Cloak. Cross and cheap. | Sniff. Stitches without riches.
+1782 | thumbsdown | Cross-stitched Cloak. Thumbs down. | It's making me cross.
+1782 | meh | Cross-stitched Cloak. Neatly average. | Meh. Cloak.
+1782 | thumbsup | Cross-stitched Cloak! Stitch-tastic! | Thumbs up! Neat work!
+1782 | amazed | WOW! A Cross-stitched Cloak of fine worth! | Amazing! Every stitch shines!
+1782 | superamazed | CROSS-STITCHED CLOAK?! STITCHED FROM STARS! | STARS! A masterwork cloak!
+1783 | sad | Cross-stitched Gloves. Stitched, but sad. | Aww. No grip on value.
+1783 | thumbsdown | Cross-stitched Gloves. Thumbs down. | Cross-stitched, double-crossed.
+1783 | meh | Cross-stitched Gloves. Neat enough. | Meh. Gloves.
+1783 | thumbsup | Cross-stitched Gloves! Handy stitching! | Thumbs up! Fine fingers!
+1783 | amazed | WOW! Cross-stitched Gloves of real worth! | Amazing! Golden stitches!
+1783 | superamazed | CROSS-STITCHED GLOVES?! STITCHED WITH GLORY! | STARS! Hands of a master!
+1784 | sad | Cross-stitched Pants. Stitched with sorrow. | Sniff. Sad pants.
+1784 | thumbsdown | Cross-stitched Pants. Thumbs down. | These pants make me cross.
+1784 | meh | Cross-stitched Pants. Tidy trousers. | Meh. Pants.
+1784 | thumbsup | Cross-stitched Pants! Stitch in time! | Thumbs up! Neat pants!
+1784 | amazed | WOW! Cross-stitched Pants of real value! | Amazing! Golden thread!
+1784 | superamazed | CROSS-STITCHED PANTS?! STITCHED WITH STARS! | STARS! Legendary trousers!
+1785 | sad | Cross-stitched Shoulderpads. A stitched shrug. | Aww. Not much here.
+1785 | thumbsdown | Cross-stitched Shoulderpads. Thumbs down. | Cross shoulders.
+1785 | meh | Cross-stitched Shoulderpads. Neat-ish. | Meh. *shrug*
+1785 | thumbsup | Cross-stitched Shoulderpads! Proud shoulders! | Thumbs up! Nice stitching!
+1785 | amazed | WOW! Cross-stitched Shoulderpads of fine worth! | Amazing! Broad value!
+1785 | superamazed | CROSS-STITCHED SHOULDERPADS?! SHOULDERS OF SPLENDOR! | STARS! Stitched to perfection!
+1786 | sad | Cross-stitched Vest. Stitched, but sad. | Sniff. Not my best vest.
+1786 | thumbsdown | Cross-stitched Vest. Thumbs down. | A cross vest.
+1786 | meh | Cross-stitched Vest. A neat vest. | Meh. Vest.
+1786 | thumbsup | Cross-stitched Vest! Stitched with style! | Thumbs up! Best vest!
+1786 | amazed | WOW! A Cross-stitched Vest of real value! | Amazing! Golden stitches!
+1786 | superamazed | CROSS-STITCHED VEST?! A VEST OF WONDER! | STARS! Stitched by the stars!
+1787 | sad | Patched Leather Belt. Patches can't fix this price. | Aww. A patchy belt.
+1787 | thumbsdown | Patched Leather Belt. Thumbs down, patchy. | Holding up nothing.
+1787 | meh | Patched Leather Belt. Patched, passable. | Meh. A belt.
+1787 | thumbsup | Patched Leather Belt! Patch-tastic! | Thumbs up! Buckle up!
+1787 | amazed | WOW! A Patched Belt of real worth! | Amazing! Patched with profit!
+1787 | superamazed | PATCHED LEATHER BELT?! CHAMPION'S BELT! | STARS! Legendary patches!
+1788 | sad | Patched Leather Boots. Patched soles, sad souls. | Sniff. Not much left.
+1788 | thumbsdown | Patched Leather Boots. Thumbs down, leaky. | They let the rain in. And the value out.
+1788 | meh | Patched Leather Boots. They'll walk. | Meh. Boots.
+1788 | thumbsup | Patched Leather Boots! Walking tall! | Thumbs up! Sturdy steps!
+1788 | amazed | WOW! Patched Boots walking into wealth! | Amazing! What a stride!
+1788 | superamazed | PATCHED LEATHER BOOTS?! BOOTS OF DESTINY! | STARS! Every patch is gold!
+1789 | sad | Patched Leather Bracers. Patchy wrists. | Aww. Not worth much.
+1789 | thumbsdown | Patched Leather Bracers. Thumbs down. | Patchy and poor.
+1789 | meh | Patched Leather Bracers. They'll brace. | Meh. Bracers.
+1789 | thumbsup | Patched Leather Bracers! Wrist-worthy! | Thumbs up! Nice patches!
+1789 | amazed | WOW! Patched Bracers of real value! | Amazing! Wrist riches!
+1789 | superamazed | PATCHED LEATHER BRACERS?! WRISTS OF WEALTH! | STARS! Bracers of brilliance!
+1790 | sad | Patched Cloak. More patch than cloak. | Sniff. A patchy cape.
+1790 | thumbsdown | Patched Cloak. Thumbs down, drafty. | Holes in the patches.
+1790 | meh | Patched Cloak. It flaps. | Meh. Cloak.
+1790 | thumbsup | Patched Cloak! Patched with pride! | Thumbs up! Nice cape!
+1790 | amazed | WOW! A Patched Cloak hiding riches! | Amazing! Cape of coin!
+1790 | superamazed | PATCHED CLOAK?! THE CAPE OF A HERO! | STARS! Patchwork perfection!
+1791 | sad | Patched Leather Gloves. Patched palms, poor price. | Aww. No grip on value.
+1791 | thumbsdown | Patched Leather Gloves. Thumbs down. | Patched thumbs, sad thumbs.
+1791 | meh | Patched Leather Gloves. Handy enough. | Meh. Gloves.
+1791 | thumbsup | Patched Leather Gloves! Handy! | Thumbs up! Solid grip!
+1791 | amazed | WOW! Patched Gloves with a golden touch! | Amazing! Hands of fortune!
+1791 | superamazed | PATCHED LEATHER GLOVES?! GOLDEN GAUNTLETS! | STARS! Hands of a hero!
+1792 | sad | Patched Leather Pants. Patched and pitiful. | Sniff. Sad pants.
+1792 | thumbsdown | Patched Leather Pants. Thumbs down, patchy. | Too many patches, too little value.
+1792 | meh | Patched Leather Pants. Patched, practical. | Meh. Pants.
+1792 | thumbsup | Patched Leather Pants! Patch-perfect pants! | Thumbs up! Good legs!
+1792 | amazed | WOW! Patched Pants with pockets of profit! | Amazing! Trousers of treasure!
+1792 | superamazed | PATCHED LEATHER PANTS?! PANTS OF PROPHECY! | STARS! Legendary legwear!
+1793 | sad | Patched Leather Shoulderpads. A patchy shrug. | Aww. Shoulders slumped.
+1793 | thumbsdown | Patched Leather Shoulderpads. Thumbs down. | Not worth shouldering.
+1793 | meh | Patched Leather Shoulderpads. Shoulders, patched. | Meh. *shrug*
+1793 | thumbsup | Patched Leather Shoulderpads! Proud shoulders! | Thumbs up! Nice pads!
+1793 | amazed | WOW! Patched Shoulderpads carrying riches! | Amazing! Broad value!
+1793 | superamazed | PATCHED LEATHER SHOULDERPADS?! TITAN SHOULDERS! | STARS! Shoulders of legend!
+1794 | sad | Patched Leather Jerkin. A jerky jerkin. | Sniff. Patched and poor.
+1794 | thumbsdown | Patched Leather Jerkin. Thumbs down. | A jerkin that jerks me around.
+1794 | meh | Patched Leather Jerkin. It's a jerkin. Meh. | Meh. Covers the chest.
+1794 | thumbsup | Patched Leather Jerkin! Jerkin-tastic! | Thumbs up! Solid chest!
+1794 | amazed | WOW! A Patched Jerkin of real worth! | Amazing! Chest of treasure!
+1794 | superamazed | PATCHED LEATHER JERKIN?! THE JERKIN OF LEGEND! | STARS! Jerkin of the gods!
+1795 | sad | Rawhide Belt. Raw deal. | Aww. Raw and rough.
+1795 | thumbsdown | Rawhide Belt. Thumbs down, raw deal. | Too raw to be worth anything.
+1795 | meh | Rawhide Belt. Rough, ready, ordinary. | Meh. A belt.
+1795 | thumbsup | Rawhide Belt! Raw talent! | Thumbs up! Buckle up!
+1795 | amazed | WOW! A Rawhide Belt of real riches! | Amazing! Raw power!
+1795 | superamazed | RAWHIDE BELT?! RAW, UNFILTERED GLORY! | STARS! The belt of beasts!
+1796 | sad | Rawhide Boots. Raw deal for our feet. | Sniff. Rough steps.
+1796 | thumbsdown | Rawhide Boots. Thumbs down, rough. | Raw and ragged.
+1796 | meh | Rawhide Boots. They walk. | Meh. Boots.
+1796 | thumbsup | Rawhide Boots! Rugged and right! | Thumbs up! Sturdy steps!
+1796 | amazed | WOW! Rawhide Boots of real value! | Amazing! Stomping riches!
+1796 | superamazed | RAWHIDE BOOTS?! BOOTS OF THE WILD! | STARS! Legendary leather!
+1797 | sad | Rawhide Bracers. Raw wrists, raw deal. | Aww. Not much here.
+1797 | thumbsdown | Rawhide Bracers. Thumbs down. | Rough and cheap.
+1797 | meh | Rawhide Bracers. Rugged-ish. | Meh. Bracers.
+1797 | thumbsup | Rawhide Bracers! Raw strength! | Thumbs up! Wrist-worthy!
+1797 | amazed | WOW! Rawhide Bracers of real worth! | Amazing! Wild wrists!
+1797 | superamazed | RAWHIDE BRACERS?! BRACERS OF THE BEAST! | STARS! Wrists of a legend!
+1798 | sad | Rawhide Cloak. A raw, rough cape. | Sniff. Hide this one.
+1798 | thumbsdown | Rawhide Cloak. Thumbs down. | Raw and drafty.
+1798 | meh | Rawhide Cloak. Rugged cape. | Meh. Cloak.
+1798 | thumbsup | Rawhide Cloak! Rugged style! | Thumbs up! Wild cape!
+1798 | amazed | WOW! A Rawhide Cloak of real value! | Amazing! Cape of the wilds!
+1798 | superamazed | RAWHIDE CLOAK?! THE CAPE OF THE WILD! | STARS! Legendary hide!
+1799 | sad | Rawhide Gloves. Raw hands, raw deal. | Aww. No grip on value.
+1799 | thumbsdown | Rawhide Gloves. Thumbs down. | Rough on the thumbs.
+1799 | meh | Rawhide Gloves. Grippy. | Meh. Gloves.
+1799 | thumbsup | Rawhide Gloves! Rugged grip! | Thumbs up! Handy!
+1799 | amazed | WOW! Rawhide Gloves grabbing riches! | Amazing! Wild hands!
+1799 | superamazed | RAWHIDE GLOVES?! GAUNTLETS OF THE WILD! | STARS! Golden grip!
+1800 | sad | Rawhide Pants. Raw deal, raw legs. | Sniff. Rough pants.
+1800 | thumbsdown | Rawhide Pants. Thumbs down, chafey. | Raw in all the wrong places.
+1800 | meh | Rawhide Pants. Rugged trousers. | Meh. Pants.
+1800 | thumbsup | Rawhide Pants! Rugged riches! | Thumbs up! Wild pants!
+1800 | amazed | WOW! Rawhide Pants of real value! | Amazing! Trousers of the wild!
+1800 | superamazed | RAWHIDE PANTS?! PANTS OF THE PRIMAL! | STARS! Legendary leather pants!
+1801 | sad | Rawhide Shoulderpads. Raw shrug. | Aww. Slumped shoulders.
+1801 | thumbsdown | Rawhide Shoulderpads. Thumbs down. | Rough shoulders, rough price.
+1801 | meh | Rawhide Shoulderpads. Shouldery. | Meh. *shrug*
+1801 | thumbsup | Rawhide Shoulderpads! Strong shoulders! | Thumbs up! Rugged pads!
+1801 | amazed | WOW! Rawhide Shoulderpads carrying riches! | Amazing! Broad value!
+1801 | superamazed | RAWHIDE SHOULDERPADS?! SHOULDERS OF THE BEAST! | STARS! Wild glory!
+1802 | sad | Rawhide Tunic. Raw tune, sad tunic. | Sniff. Off-key.
+1802 | thumbsdown | Rawhide Tunic. Thumbs down. | Raw and rough.
+1802 | meh | Rawhide Tunic. Covers the chest. | Meh. Tunic.
+1802 | thumbsup | Rawhide Tunic! Rugged tunic! | Thumbs up! Wild style!
+1802 | amazed | WOW! A Rawhide Tunic of real worth! | Amazing! Chest of the wilds!
+1802 | superamazed | RAWHIDE TUNIC?! THE TUNIC OF THE PRIMAL! | STARS! Legendary leather!
+1803 | sad | Tough Leather Belt. Tough luck. | Aww. Tough to sell.
+1803 | thumbsdown | Tough Leather Belt. Thumbs down, tough break. | Tough, and cheap.
+1803 | meh | Tough Leather Belt. Tough enough. | Meh. A belt.
+1803 | thumbsup | Tough Leather Belt! Tough stuff! | Thumbs up! Buckle up!
+1803 | amazed | WOW! A Tough Belt of real riches! | Amazing! Toughest belt around!
+1803 | superamazed | TOUGH LEATHER BELT?! TOUGHEST TREASURE EVER! | STARS! Champion's belt!
+1804 | sad | Tough Leather Boots. Tough luck, tough steps. | Sniff. Not much to them.
+1804 | thumbsdown | Tough Leather Boots. Thumbs down. | Tough to love.
+1804 | meh | Tough Leather Boots. Sturdy. Fine. | Meh. Boots.
+1804 | thumbsup | Tough Leather Boots! Tough and terrific! | Thumbs up! Strong steps!
+1804 | amazed | WOW! Tough Boots of real value! | Amazing! Stomping riches!
+1804 | superamazed | TOUGH LEATHER BOOTS?! UNSTOPPABLE BOOTS! | STARS! The toughest treasure!
+1805 | sad | Tough Leather Bracers. Tough break. | Aww. Not much here.
+1805 | thumbsdown | Tough Leather Bracers. Thumbs down. | Tough on the wallet.
+1805 | meh | Tough Leather Bracers. Sturdy wrists. | Meh. Bracers.
+1805 | thumbsup | Tough Leather Bracers! Tough wrists! | Thumbs up! Solid!
+1805 | amazed | WOW! Tough Bracers of real worth! | Amazing! Mighty wrists!
+1805 | superamazed | TOUGH LEATHER BRACERS?! BRACERS OF STEEL! | STARS! Toughest treasure!
+1806 | sad | Tough Cloak. Tough luck. | Sniff. A tough sell.
+1806 | thumbsdown | Tough Cloak. Thumbs down. | Tough to like.
+1806 | meh | Tough Cloak. Durable drape. | Meh. Cloak.
+1806 | thumbsup | Tough Cloak! Tough and terrific! | Thumbs up! Sturdy cape!
+1806 | amazed | WOW! A Tough Cloak of real value! | Amazing! Cape of courage!
+1806 | superamazed | TOUGH CLOAK?! THE TOUGHEST CAPE IN THE LAND! | STARS! Heroic cape!
+1807 | sad | Tough Leather Gloves. Tough luck for our hands. | Aww. No grip on value.
+1807 | thumbsdown | Tough Leather Gloves. Thumbs down. | Tough on the thumbs.
+1807 | meh | Tough Leather Gloves. Grippy. | Meh. Gloves.
+1807 | thumbsup | Tough Leather Gloves! Tough grip! | Thumbs up! Handy!
+1807 | amazed | WOW! Tough Gloves grabbing riches! | Amazing! Iron grip!
+1807 | superamazed | TOUGH LEATHER GLOVES?! GAUNTLETS OF GREATNESS! | STARS! Golden grip!
+1808 | sad | Tough Leather Pants. Tough luck, sad pants. | Sniff. Tough to sell.
+1808 | thumbsdown | Tough Leather Pants. Thumbs down. | Tough break.
+1808 | meh | Tough Leather Pants. Durable trousers. | Meh. Pants.
+1808 | thumbsup | Tough Leather Pants! Tough trousers! | Thumbs up! Solid legs!
+1808 | amazed | WOW! Tough Pants with deep pockets! | Amazing! Trousers of treasure!
+1808 | superamazed | TOUGH LEATHER PANTS?! UNBREAKABLE PANTS! | STARS! Legendary legwear!
+1809 | sad | Tough Leather Shoulderpads. Tough shrug. | Aww. Slumped.
+1809 | thumbsdown | Tough Leather Shoulderpads. Thumbs down. | Not worth shouldering.
+1809 | meh | Tough Leather Shoulderpads. Sturdy shoulders. | Meh. *shrug*
+1809 | thumbsup | Tough Leather Shoulderpads! Strong shoulders! | Thumbs up! Tough pads!
+1809 | amazed | WOW! Tough Shoulderpads carrying riches! | Amazing! Broad value!
+1809 | superamazed | TOUGH LEATHER SHOULDERPADS?! TITAN SHOULDERS! | STARS! Shoulders of steel!
+1810 | sad | Tough Leather Armor. Tough luck. | Sniff. Armor that can't protect its price.
+1810 | thumbsdown | Tough Leather Armor. Thumbs down. | Tough to sell.
+1810 | meh | Tough Leather Armor. Sturdy, so-so. | Meh. Armor.
+1810 | thumbsup | Tough Leather Armor! Tough stuff! | Thumbs up! Solid protection!
+1810 | amazed | WOW! Tough Armor of real worth! | Amazing! Armored riches!
+1810 | superamazed | TOUGH LEATHER ARMOR?! ARMOR OF LEGEND! | STARS! Toughest treasure ever!
+1811 | sad | Blunt Claymore. Blunt truth: not worth much. | Aww. Dull blade, dull price.
+1811 | thumbsdown | Blunt Claymore. Thumbs down, no edge. | Can't cut a deal.
+1811 | meh | Blunt Claymore. Blunt, but big. | Meh. A big dull sword.
+1811 | thumbsup | Blunt Claymore! Big sword, big value! | Thumbs up! Bluntly good!
+1811 | amazed | WOW! A Blunt Claymore with sharp value! | Amazing! Claymore-tastic!
+1811 | superamazed | BLUNT CLAYMORE?! BLUNTLY, IT'S AMAZING! | STARS! The mightiest blade!
+1812 | sad | Short-handled Battle Axe. Short on value too. | Sniff. Short and sad.
+1812 | thumbsdown | Short-handled Battle Axe. Thumbs down. | Comes up short.
+1812 | meh | Short-handled Battle Axe. Short, okay. | Meh. Chop.
+1812 | thumbsup | Short-handled Battle Axe! Short but sweet! | Thumbs up! Axe-cellent!
+1812 | amazed | WOW! A Short Axe with long value! | Amazing! Chop chop riches!
+1812 | superamazed | SHORT-HANDLED BATTLE AXE?! BIG, BIG VALUE! | STARS! The axe of legends!
+1813 | sad | Chipped Quarterstaff. Chipped value. | Aww. A quarter of a staff's worth.
+1813 | thumbsdown | Chipped Quarterstaff. Thumbs down. | Splintered hopes.
+1813 | meh | Chipped Quarterstaff. A sturdy stick. | Meh. Staff.
+1813 | thumbsup | Chipped Quarterstaff! Chip, chip, hooray! | Thumbs up! A solid staff!
+1813 | amazed | WOW! A Quarterstaff worth a full fortune! | Amazing! Staff of riches!
+1813 | superamazed | CHIPPED QUARTERSTAFF?! QUARTER-STAFF, FULL JACKPOT! | STARS! Staff of legend!
+1814 | sad | Battered Mallet. Battered and broke. | Sniff. Beaten down.
+1814 | thumbsdown | Battered Mallet. Thumbs down. | Battered hopes.
+1814 | meh | Battered Mallet. Still bonks. | Meh. Mallet.
+1814 | thumbsup | Battered Mallet! Battered but bold! | Thumbs up! Hits the spot!
+1814 | amazed | WOW! A Battered Mallet of real value! | Amazing! Smashing!
+1814 | superamazed | BATTERED MALLET?! IT SMASHED ALL RECORDS! | STARS! The mallet of might!
+1815 | sad | Ornamental Mace. Just for show. Sadly. | Aww. Pretty, but poor.
+1815 | thumbsdown | Ornamental Mace. Thumbs down. | All ornament, no value.
+1815 | meh | Ornamental Mace. Decorative. Decent. | Meh. A fancy club.
+1815 | thumbsup | Ornamental Mace! Fancy whacker! | Thumbs up! Stylish smashing!
+1815 | amazed | WOW! An Ornamental Mace of real worth! | Amazing! A royal mace!
+1815 | superamazed | ORNAMENTAL MACE?! THE CROWN JEWEL OF MACES! | STARS! Majestic mace!
+1816 | sad | Unbalanced Axe. Unbalanced value. | Sniff. Wobbly and worthless.
+1816 | thumbsdown | Unbalanced Axe. Thumbs down, wobbly. | Off-balance and off-putting.
+1816 | meh | Unbalanced Axe. A little lopsided. | Meh. It chops crooked.
+1816 | thumbsup | Unbalanced Axe! Balanced in our favor! | Thumbs up! Wobbly winner!
+1816 | amazed | WOW! An Unbalanced Axe that tipped the scales! | Amazing! Off-balance fortune!
+1816 | superamazed | UNBALANCED AXE?! IT TIPPED THE SCALES OF FATE! | STARS! Almost as good as the Balanced one!
+1817 | sad | Stock Shortsword. Stock value: low. | Aww. Plain and poor.
+1817 | thumbsdown | Stock Shortsword. Thumbs down. | Out of stock on value.
+1817 | meh | Stock Shortsword. Standard. Meh. | Meh. Stock stuff.
+1817 | thumbsup | Stock Shortsword! Stocks are up! | Thumbs up! Good investment!
+1817 | amazed | WOW! A Stock Shortsword with soaring value! | Amazing! Stocks to the moon!
+1817 | superamazed | STOCK SHORTSWORD?! THE MARKET IS BOOMING! | STARS! Blue chip blade!
+1818 | sad | Standard Claymore. Standard sadness. | Sniff. Nothing special.
+1818 | thumbsdown | Standard Claymore. Thumbs down. | Below standard.
+1818 | meh | Standard Claymore. Standard, as advertised. | Meh. It's a sword.
+1818 | thumbsup | Standard Claymore! Above standard! | Thumbs up! Big blade!
+1818 | amazed | WOW! A Standard Claymore of extraordinary value! | Amazing! Sets the standard!
+1818 | superamazed | STANDARD CLAYMORE?! THE GOLD STANDARD! | STARS! Raising the bar!
+1819 | sad | Gouging Pick. Gouged on the price. | Aww. Picked clean.
+1819 | thumbsdown | Gouging Pick. Thumbs down. | Not my pick.
+1819 | meh | Gouging Pick. Pointy. Fine. | Meh. A pick.
+1819 | thumbsup | Gouging Pick! Pick of the litter! | Thumbs up! Good pick!
+1819 | amazed | WOW! A Gouging Pick that struck gold! | Amazing! Mining for riches!
+1819 | superamazed | GOUGING PICK?! WE STRUCK THE MOTHER LODE! | STARS! Pick of the century!
+1820 | sad | Wooden Maul. Wood you believe it's worthless? | Sniff. Kindling.
+1820 | thumbsdown | Wooden Maul. Thumbs down, splintery. | Splinters and sighs.
+1820 | meh | Wooden Maul. Big stick. Okay. | Meh. Thonk.
+1820 | thumbsup | Wooden Maul! Wood-erful! | Thumbs up! Solid timber!
+1820 | amazed | WOW! A Wooden Maul worth its weight! | Amazing! Timber treasure!
+1820 | superamazed | WOODEN MAUL?! WOOD YOU LOOK AT THAT! | STARS! The mightiest maul!
+1821 | sad | Warped Blade. Warped value. | Aww. Bent out of shape.
+1821 | thumbsdown | Warped Blade. Thumbs down, crooked. | Can't cut straight. Can't sell high.
+1821 | meh | Warped Blade. A little bendy. | Meh. Wonky sword.
+1821 | thumbsup | Warped Blade! Warped in a good way! | Thumbs up! Twisted treasure!
+1821 | amazed | WOW! A Warped Blade that bent the odds! | Amazing! Twisty riches!
+1821 | superamazed | WARPED BLADE?! WARP SPEED TO RICHES! | STARS! Blade from beyond!
+1822 | sad | Cedar Walking Stick. Walked away from value. | Sniff. Just a stick.
+1822 | thumbsdown | Cedar Walking Stick. Thumbs down. | Stick it somewhere else.
+1822 | meh | Cedar Walking Stick. Smells nice. Meh. | Meh. A stick for walking.
+1822 | thumbsup | Cedar Walking Stick! Stick-tacular! | Thumbs up! Walking tall!
+1822 | amazed | WOW! A Cedar Stick worth its weight! | Amazing! Strolling to riches!
+1822 | superamazed | CEDAR WALKING STICK?! WALKING ON SUNSHINE! | STARS! The stick of legends!
+1823 | sad | Bludgeoning Cudgel. Bludgeoned by the price. | Aww. Bonked hopes.
+1823 | thumbsdown | Bludgeoning Cudgel. Thumbs down. | Ouch. And meh-minus.
+1823 | meh | Bludgeoning Cudgel. Bonks fine. | Meh. A club.
+1823 | thumbsup | Bludgeoning Cudgel! Bonk-tastic! | Thumbs up! Smashing!
+1823 | amazed | WOW! A Cudgel that clubbed in riches! | Amazing! Heavy hitter!
+1823 | superamazed | BLUDGEONING CUDGEL?! BONKED THE JACKPOT! | STARS! The cudgel of champions!
+1824 | sad | Shiny War Axe. Shiny, but sad. | Sniff. All shine, no gold.
+1824 | thumbsdown | Shiny War Axe. Thumbs down. | Shiny disappointment.
+1824 | meh | Shiny War Axe. Shiny-ish. | Meh. It gleams a bit.
+1824 | thumbsup | Shiny War Axe! Shiny and spiffy! | Thumbs up! Gleaming find!
+1824 | amazed | WOW! A Shiny War Axe gleaming with value! | Amazing! So shiny!
+1824 | superamazed | SHINY WAR AXE?! SO SHINY I'M SEEING STARS! | STARS! The shiniest axe in Azeroth!
+1825 | sad | Bulky Bludgeon. Bulky, but not big on value. | Aww. Heavy and humble.
+1825 | thumbsdown | Bulky Bludgeon. Thumbs down. | Too bulky for this price.
+1825 | meh | Bulky Bludgeon. Bulky, okay. | Meh. Thump.
+1825 | thumbsup | Bulky Bludgeon! Big and beautiful! | Thumbs up! Heavy hitter!
+1825 | amazed | WOW! A Bulky Bludgeon of bulky value! | Amazing! Big bonks, big bucks!
+1825 | superamazed | BULKY BLUDGEON?! BULK BUY OF THE CENTURY! | STARS! The bludgeon of legends!
+1826 | sad | Rock Maul. Rock bottom value. | Sniff. Hard luck.
+1826 | thumbsdown | Rock Maul. Thumbs down. | Rocky road.
+1826 | meh | Rock Maul. Solid as a rock. Meh. | Meh. Rocks.
+1826 | thumbsup | Rock Maul! It rocks! | Thumbs up! Rock solid!
+1826 | amazed | WOW! A Rock Maul that rocks my world! | Amazing! Rock star!
+1826 | superamazed | ROCK MAUL?! WE ROCK! | STARS! Rock and roll riches!

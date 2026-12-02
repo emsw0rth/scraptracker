@@ -1,0 +1,361 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+3175 | sad | Ruined Dragonhide. Ruined is right. | Sniff. Not much dragon left in it.
+3175 | thumbsdown | Ruined Dragonhide. Thumbs down. | The dragon would be embarrassed.
+3175 | meh | Ruined Dragonhide. Still a bit dragony. | Meh. Scorched scraps.
+3175 | thumbsup | Ruined Dragonhide! Dragon loot! | Thumbs up! Still fiery!
+3175 | amazed | WOW! Dragonhide with dragon-sized value! | Amazing! A hoard-worthy hide!
+3175 | superamazed | RUINED DRAGONHIDE?! A DRAGON'S HOARD! | STARS! Dragon-sized jackpot!
+3176 | sad | Small Claw. Small value. | Aww. Teeny-tiny claw.
+3176 | thumbsdown | Small Claw. Thumbs down. | Barely a scratch.
+3176 | meh | Small Claw. Small, fine. | Meh. Clawish.
+3176 | thumbsup | Small Claw! Small but mighty! | Thumbs up! Claw-some!
+3176 | amazed | WOW! A Small Claw with big value! | Amazing! Mighty little claw!
+3176 | superamazed | SMALL CLAW?! TINY CLAW, GIANT JACKPOT! | STARS! The mightiest small claw!
+3177 | sad | Tiny Fang. Tiny value. | Sniff. A baby fang.
+3177 | thumbsdown | Tiny Fang. Thumbs down. | Barely a nibble.
+3177 | meh | Tiny Fang. Tiny, fine. | Meh. A little bite.
+3177 | thumbsup | Tiny Fang! Tiny but toothy! | Thumbs up! Cute and costly!
+3177 | amazed | WOW! A Tiny Fang with a big bite! | Amazing! Small but fierce!
+3177 | superamazed | TINY FANG?! TINY FANG, TITANIC TREASURE! | STARS! Fang-tastic!
+3179 | sad | Cracked Dragon Molting. Cracked and cheap. | Aww. Dragon dandruff.
+3179 | thumbsdown | Cracked Dragon Molting. Thumbs down. | Shed, and shed of value.
+3179 | meh | Cracked Dragon Molting. Dragony bits. | Meh. Molted.
+3179 | thumbsup | Cracked Dragon Molting! Dragon scraps! | Thumbs up! Scaly score!
+3179 | amazed | WOW! Dragon Molting with dragon value! | Amazing! Hoard material!
+3179 | superamazed | CRACKED DRAGON MOLTING?! A DRAGON'S FORTUNE! | STARS! Shed scales, gained gold!
+3180 | sad | Flecked Raptor Scale. Flecked with sadness. | Sniff. Not much on the scale.
+3180 | thumbsdown | Flecked Raptor Scale. Thumbs down. | Rapt-or? Nope.
+3180 | meh | Flecked Raptor Scale. Speckled, okay. | Meh. A scale.
+3180 | thumbsup | Flecked Raptor Scale! Raptor-ous! | Thumbs up! Clever girl!
+3180 | amazed | WOW! A Raptor Scale of real value! | Amazing! Prehistoric riches!
+3180 | superamazed | FLECKED RAPTOR SCALE?! RAPTOR-OUS APPLAUSE! | STARS! Jurassic jackpot!
+3181 | sad | Partially Digested Meat. Partially worthless too. | Aww. Ew.
+3181 | thumbsdown | Partially Digested Meat. Thumbs down, so gross. | My sensors need a shower.
+3181 | meh | Partially Digested Meat. Gross, but sellable. | Meh. Somebody wants it.
+3181 | thumbsup | Partially Digested Meat! Gross gains! | Thumbs up! Don't ask, just sell!
+3181 | amazed | WOW! Digested Meat with undigested value! | Amazing! Gross-ly profitable!
+3181 | superamazed | PARTIALLY DIGESTED MEAT?! GROSS-LY RICH! | STARS! The grossest jackpot!
+3299 | sad | Fractured Canine. Fractured value. | Sniff. Broken tooth, broken dreams.
+3299 | thumbsdown | Fractured Canine. Thumbs down. | Doggone it.
+3299 | meh | Fractured Canine. Toothy, okay. | Meh. A fang.
+3299 | thumbsup | Fractured Canine! Doggone good! | Thumbs up! Good boy!
+3299 | amazed | WOW! A Fractured Canine of real worth! | Amazing! Top dog!
+3299 | superamazed | FRACTURED CANINE?! TOP DOG JACKPOT! | STARS! Fang-tastic!
+3300 | sad | Rabbit's Foot. Not lucky for us. | Aww. Unlucky price.
+3300 | thumbsdown | Rabbit's Foot. Thumbs down. | So much for luck.
+3300 | meh | Rabbit's Foot. A little lucky. | Meh. Lucky-ish.
+3300 | thumbsup | Rabbit's Foot! Lucky us! | Thumbs up! Hop hop hooray!
+3300 | amazed | WOW! A Rabbit's Foot! Luck pays! | Amazing! Our lucky day!
+3300 | superamazed | RABBIT'S FOOT?! LUCKIEST FIND EVER! | STARS! Lady Luck smiles!
+3301 | sad | Sharp Canine. Sharp tooth, dull price. | Sniff. Toothless value.
+3301 | thumbsdown | Sharp Canine. Thumbs down. | Not sharp enough.
+3301 | meh | Sharp Canine. Sharp-ish. | Meh. Fang.
+3301 | thumbsup | Sharp Canine! Sharp find! | Thumbs up! Toothy treasure!
+3301 | amazed | WOW! A Sharp Canine with sharp value! | Amazing! Bite-sized riches!
+3301 | superamazed | SHARP CANINE?! RAZOR-SHARP JACKPOT! | STARS! Fang of fortune!
+3363 | sad | Frayed Belt. Frayed, falling apart. | Aww. Barely a belt.
+3363 | thumbsdown | Frayed Belt. Thumbs down. | Hanging by a thread.
+3363 | meh | Frayed Belt. Holds up. Mostly. | Meh. Belt.
+3363 | thumbsup | Frayed Belt! Fray-tastic! | Thumbs up! Buckle up!
+3363 | amazed | WOW! A Frayed Belt of real value! | Amazing! Golden threads!
+3363 | superamazed | FRAYED BELT?! THE BELT OF CHAMPIONS! | STARS! Frayed to perfection!
+3365 | sad | Frayed Bracers. Frayed wrists. | Sniff. Not much here.
+3365 | thumbsdown | Frayed Bracers. Thumbs down. | Fraying away.
+3365 | meh | Frayed Bracers. Wristy. | Meh. Bracers.
+3365 | thumbsup | Frayed Bracers! Wrist-worthy! | Thumbs up! Nice!
+3365 | amazed | WOW! Frayed Bracers of real worth! | Amazing! Wrist riches!
+3365 | superamazed | FRAYED BRACERS?! BRACERS OF BRILLIANCE! | STARS! Wrists of gold!
+3370 | sad | Patchwork Belt. More patch than belt. | Aww. Patchy price.
+3370 | thumbsdown | Patchwork Belt. Thumbs down. | Patched-up nothing.
+3370 | meh | Patchwork Belt. Holds pants. | Meh. Belt.
+3370 | thumbsup | Patchwork Belt! Patch-tastic! | Thumbs up! Buckle up!
+3370 | amazed | WOW! A Patchwork Belt of real worth! | Amazing! Patched profit!
+3370 | superamazed | PATCHWORK BELT?! A QUILT OF GOLD! | STARS! Champion patches!
+3373 | sad | Patchwork Bracers. Patchy wrists. | Sniff. Not worth a patch.
+3373 | thumbsdown | Patchwork Bracers. Thumbs down. | Patchy fail.
+3373 | meh | Patchwork Bracers. Patched, fine. | Meh. Bracers.
+3373 | thumbsup | Patchwork Bracers! Nice patches! | Thumbs up! Wrist-worthy!
+3373 | amazed | WOW! Patchwork Bracers of real value! | Amazing! Patched riches!
+3373 | superamazed | PATCHWORK BRACERS?! WRISTS OF WEALTH! | STARS! Legendary patches!
+3374 | sad | Calico Belt. Cute, but cheap. | Aww. Barely a belt.
+3374 | thumbsdown | Calico Belt. Thumbs down. | Faded fashion.
+3374 | meh | Calico Belt. Calico. Fine. | Meh. Belt.
+3374 | thumbsup | Calico Belt! Calico cool! | Thumbs up! Stylish!
+3374 | amazed | WOW! A Calico Belt of real value! | Amazing! Fashion fortune!
+3374 | superamazed | CALICO BELT?! THE BELT OF FASHION! | STARS! Runway riches!
+3375 | sad | Calico Bracers. Cute wrists, sad price. | Sniff. Barely there.
+3375 | thumbsdown | Calico Bracers. Thumbs down. | Flimsy fabric.
+3375 | meh | Calico Bracers. Soft wrists. | Meh. Bracers.
+3375 | thumbsup | Calico Bracers! Comfy and coin-y! | Thumbs up! Wrist-worthy!
+3375 | amazed | WOW! Calico Bracers of real worth! | Amazing! Fancy wrists!
+3375 | superamazed | CALICO BRACERS?! FASHION JACKPOT! | STARS! Wrists of wonder!
+3376 | sad | Canvas Belt. Blank belt, blank value. | Aww. Plain and poor.
+3376 | thumbsdown | Canvas Belt. Thumbs down. | Not much art here.
+3376 | meh | Canvas Belt. Simple. | Meh. Belt.
+3376 | thumbsup | Canvas Belt! Belt of art! | Thumbs up! Nice work!
+3376 | amazed | WOW! A Canvas Belt worth framing! | Amazing! Masterpiece belt!
+3376 | superamazed | CANVAS BELT?! A PRICELESS MASTERPIECE! | STARS! Gallery gold!
+3377 | sad | Canvas Bracers. Plain and pitiful. | Sniff. Not much.
+3377 | thumbsdown | Canvas Bracers. Thumbs down. | Unfinished art.
+3377 | meh | Canvas Bracers. Simple wrists. | Meh. Bracers.
+3377 | thumbsup | Canvas Bracers! Artsy wrists! | Thumbs up! Nice!
+3377 | amazed | WOW! Canvas Bracers of real worth! | Amazing! Art pays!
+3377 | superamazed | CANVAS BRACERS?! MASTERPIECE WRISTS! | STARS! Priceless!
+3378 | sad | Brocade Belt. Fancy, but frail. | Aww. Fancy fail.
+3378 | thumbsdown | Brocade Belt. Thumbs down. | Frills, no thrills.
+3378 | meh | Brocade Belt. Fancy-ish. | Meh. Belt.
+3378 | thumbsup | Brocade Belt! Fancy buckle! | Thumbs up! Classy!
+3378 | amazed | WOW! A Brocade Belt of noble value! | Amazing! Royal belt!
+3378 | superamazed | BROCADE BELT?! THE BELT OF ROYALTY! | STARS! Regal riches!
+3379 | sad | Brocade Bracers. Fancy wrists, sad price. | Sniff. Faded finery.
+3379 | thumbsdown | Brocade Bracers. Thumbs down. | Not fancy enough.
+3379 | meh | Brocade Bracers. A bit fancy. | Meh. Bracers.
+3379 | thumbsup | Brocade Bracers! Classy wrists! | Thumbs up! Fancy!
+3379 | amazed | WOW! Brocade Bracers of noble worth! | Amazing! Royal wrists!
+3379 | superamazed | BROCADE BRACERS?! ROYAL JACKPOT! | STARS! Majestic!
+3380 | sad | Cross-stitched Belt. Cross and cheap. | Aww. Stitched sadness.
+3380 | thumbsdown | Cross-stitched Belt. Thumbs down. | I'm cross.
+3380 | meh | Cross-stitched Belt. Neat enough. | Meh. Belt.
+3380 | thumbsup | Cross-stitched Belt! Stitched with style! | Thumbs up! Neat!
+3380 | amazed | WOW! A Cross-stitched Belt of real worth! | Amazing! Golden stitches!
+3380 | superamazed | CROSS-STITCHED BELT?! STITCHED FROM STARS! | STARS! Belt of brilliance!
+3381 | sad | Cross-stitched Bracers. Stitched, but sad. | Sniff. Not much.
+3381 | thumbsdown | Cross-stitched Bracers. Thumbs down. | Cross wrists.
+3381 | meh | Cross-stitched Bracers. Tidy. | Meh. Bracers.
+3381 | thumbsup | Cross-stitched Bracers! Neat wrists! | Thumbs up! Nice stitching!
+3381 | amazed | WOW! Cross-stitched Bracers of real value! | Amazing! Golden thread!
+3381 | superamazed | CROSS-STITCHED BRACERS?! MASTERWORK WRISTS! | STARS! Stitched to perfection!
+3399 | sad | Vulture Talon. The vulture picked it clean of value. | Aww. Scavenged scraps.
+3399 | thumbsdown | Vulture Talon. Thumbs down. | Scavenger's scraps.
+3399 | meh | Vulture Talon. Sharp-ish. | Meh. Talon.
+3399 | thumbsup | Vulture Talon! Swooping find! | Thumbs up! Nice grab!
+3399 | amazed | WOW! A Vulture Talon that grabbed riches! | Amazing! Circling a fortune!
+3399 | superamazed | VULTURE TALON?! SWOOPED A JACKPOT! | STARS! Talon-ted!
+3401 | sad | Rough Crocolisk Scale. Rough deal. | Sniff. Crocodile tears.
+3401 | thumbsdown | Rough Crocolisk Scale. Thumbs down. | Rough and cheap.
+3401 | meh | Rough Crocolisk Scale. Scaly, fine. | Meh. A scale.
+3401 | thumbsup | Rough Crocolisk Scale! Snappy find! | Thumbs up! Scaly score!
+3401 | amazed | WOW! A Crocolisk Scale of real value! | Amazing! Swamp riches!
+3401 | superamazed | ROUGH CROCOLISK SCALE?! SWAMP JACKPOT! | STARS! The king of scales!
+3402 | sad | Soft Patch of Fur. Soft value. | Aww. Fluffy but frugal.
+3402 | thumbsdown | Soft Patch of Fur. Thumbs down. | Fuzzy failure.
+3402 | meh | Soft Patch of Fur. Soft. Nice. Meh. | Meh. Fluffy.
+3402 | thumbsup | Soft Patch of Fur! Fluffy funds! | Thumbs up! So soft!
+3402 | amazed | WOW! A Patch of Fur worth a fortune! | Amazing! Fluffy riches!
+3402 | superamazed | SOFT PATCH OF FUR?! THE FLUFFIEST JACKPOT! | STARS! Fur of fortune!
+3403 | sad | Ivory Boar Tusk. Ivory, but not pricey. | Sniff. Boar-ing.
+3403 | thumbsdown | Ivory Boar Tusk. Thumbs down. | Hog-wash.
+3403 | meh | Ivory Boar Tusk. Pretty-ish. | Meh. Tusk.
+3403 | thumbsup | Ivory Boar Tusk! Ivory treasure! | Thumbs up! Tusk-tastic!
+3403 | amazed | WOW! An Ivory Tusk of real value! | Amazing! Polished riches!
+3403 | superamazed | IVORY BOAR TUSK?! IVORY JACKPOT! | STARS! The tusk of legend!
+3669 | sad | Gelatinous Goo. Gooey and gloomy. | Aww. Slimy value.
+3669 | thumbsdown | Gelatinous Goo. Thumbs down, sticky. | Goo on my thumbs.
+3669 | meh | Gelatinous Goo. Jiggly, okay. | Meh. Goo.
+3669 | thumbsup | Gelatinous Goo! Goo-d stuff! | Thumbs up! Jiggly riches!
+3669 | amazed | WOW! Gelatinous Goo of great worth! | Amazing! Goo-ld!
+3669 | superamazed | GELATINOUS GOO?! GOO-LDEN JACKPOT! | STARS! The goo of the gods!
+3670 | sad | Large Slimy Bone. Slimy and sad. | Sniff. Bone-dry value.
+3670 | thumbsdown | Large Slimy Bone. Thumbs down. | Bad to the bone.
+3670 | meh | Large Slimy Bone. Big, slimy, okay. | Meh. Bone.
+3670 | thumbsup | Large Slimy Bone! Bone-anza! | Thumbs up! Slimy but sweet!
+3670 | amazed | WOW! A Slimy Bone with solid value! | Amazing! Bone-afide treasure!
+3670 | superamazed | LARGE SLIMY BONE?! BONE-ANZA JACKPOT! | STARS! The bone of fortune!
+3671 | sad | Lifeless Skull. Lifeless value. | Aww. Grim.
+3671 | thumbsdown | Lifeless Skull. Thumbs down. | No-brainer: thumbs down.
+3671 | meh | Lifeless Skull. Spooky, okay. | Meh. Skull.
+3671 | thumbsup | Lifeless Skull! Skull-tastic! | Thumbs up! Spooky profit!
+3671 | amazed | WOW! A Lifeless Skull full of life-changing value! | Amazing! Spooky riches!
+3671 | superamazed | LIFELESS SKULL?! A SKULL FULL OF GOLD! | STARS! Head and shoulders above!
+3673 | sad | Broken Arrow. Broken, pointless. | Sniff. Missed.
+3673 | thumbsdown | Broken Arrow. Thumbs down. | Off target.
+3673 | meh | Broken Arrow. Half an arrow. Meh. | Meh. Snapped.
+3673 | thumbsup | Broken Arrow! Still on target! | Thumbs up! Bullseye!
+3673 | amazed | WOW! A Broken Arrow hitting the mark! | Amazing! Straight to the gold!
+3673 | superamazed | BROKEN ARROW?! BULLSEYE JACKPOT! | STARS! Arrow to the heart!
+3674 | sad | Decomposed Boot. Decomposed value. | Aww. Stinky and sad.
+3674 | thumbsdown | Decomposed Boot. Thumbs down, smelly. | My sensors gag.
+3674 | meh | Decomposed Boot. Smelly, sellable. | Meh. A boot. Kinda.
+3674 | thumbsup | Decomposed Boot! Stinky profit! | Thumbs up! One boot closer to riches!
+3674 | amazed | WOW! A Decomposed Boot worth a fortune! | Amazing! Smelly riches!
+3674 | superamazed | DECOMPOSED BOOT?! THE STINKIEST JACKPOT! | STARS! Rotten riches!
+3675 | sad | Burnt Out Torch. Burnt out, like me. | Sniff. No spark.
+3675 | thumbsdown | Burnt Out Torch. Thumbs down. | Extinguished value.
+3675 | meh | Burnt Out Torch. A little glow. | Meh. Smoky.
+3675 | thumbsup | Burnt Out Torch! Still burning bright! | Thumbs up! Lit!
+3675 | amazed | WOW! A Burnt Out Torch blazing with value! | Amazing! On fire!
+3675 | superamazed | BURNT OUT TORCH?! BLAZING JACKPOT! | STARS! Fire in my eyes!
+3676 | sad | Slimy Ichor. Slimy and sorry. | Aww. Gooey gloom.
+3676 | thumbsdown | Slimy Ichor. Thumbs down. | Ichor? Ick-or.
+3676 | meh | Slimy Ichor. Slimy, sellable. | Meh. Ichor.
+3676 | thumbsup | Slimy Ichor! Liquid assets! | Thumbs up! Slimy savings!
+3676 | amazed | WOW! Slimy Ichor of real value! | Amazing! Gooey gold!
+3676 | superamazed | SLIMY ICHOR?! LIQUID JACKPOT! | STARS! Slime of the century!
+3702 | sad | Bear Gall Bladder. Gall-ing price. | Sniff. Bear-ly anything.
+3702 | thumbsdown | Bear Gall Bladder. Thumbs down. | The gall of it!
+3702 | meh | Bear Gall Bladder. Gross, okay. | Meh. Organ.
+3702 | thumbsup | Bear Gall Bladder! Gross gains! | Thumbs up! Bear-y nice!
+3702 | amazed | WOW! A Bear Gall Bladder of real worth! | Amazing! Un-bear-lievable!
+3702 | superamazed | BEAR GALL BLADDER?! THE GALL OF THIS JACKPOT! | STARS! Bear-y legendary!
+3722 | sad | Familiar Hide. Familiar sadness. | Aww. Seen it before. Still sad.
+3722 | thumbsdown | Familiar Hide. Thumbs down. | Familiar disappointment.
+3722 | meh | Familiar Hide. Familiar, fine. | Meh. Seems familiar.
+3722 | thumbsup | Familiar Hide! A familiar friend! | Thumbs up! Nice hide!
+3722 | amazed | WOW! A Familiar Hide of unfamiliar value! | Amazing! Familiar riches!
+3722 | superamazed | FAMILIAR HIDE?! NEVER SEEN VALUE LIKE THIS! | STARS! Unfamiliarly amazing!
+3723 | sad | Familiar Fang. Familiar letdown. | Sniff. Déjà vu, sad edition.
+3723 | thumbsdown | Familiar Fang. Thumbs down. | Not this fang again.
+3723 | meh | Familiar Fang. Seen it. Meh. | Meh. Fang.
+3723 | thumbsup | Familiar Fang! An old friend! | Thumbs up! Fang-tastic!
+3723 | amazed | WOW! A Familiar Fang with fresh value! | Amazing! Bite of fortune!
+3723 | superamazed | FAMILIAR FANG?! A FANG OF FORTUNE! | STARS! Fang-tastic jackpot!
+3724 | sad | Familiar Claw. Familiar sadness. | Aww. Clawless value.
+3724 | thumbsdown | Familiar Claw. Thumbs down. | Not this claw again.
+3724 | meh | Familiar Claw. Familiar, fine. | Meh. Claw.
+3724 | thumbsup | Familiar Claw! Claw-some! | Thumbs up! Nice grab!
+3724 | amazed | WOW! A Familiar Claw with real value! | Amazing! Claw-tastic!
+3724 | superamazed | FAMILIAR CLAW?! THE CLAW OF FORTUNE! | STARS! Claw-some jackpot!
+3725 | sad | Familiar Horn. Familiar flop. | Sniff. Not worth tooting.
+3725 | thumbsdown | Familiar Horn. Thumbs down. | No toot.
+3725 | meh | Familiar Horn. Hornish. | Meh. Horn.
+3725 | thumbsup | Familiar Horn! Toot toot! | Thumbs up! Horn of plenty!
+3725 | amazed | WOW! A Familiar Horn of real worth! | Amazing! Toot your horn!
+3725 | superamazed | FAMILIAR HORN?! HORN OF PLENTY! | STARS! Toot-tastic!
+3766 | sad | Gryphon Feather Quill. Writes a sad story. | Aww. Feathery and frugal.
+3766 | thumbsdown | Gryphon Feather Quill. Thumbs down. | Not worth the ink.
+3766 | meh | Gryphon Feather Quill. Writes fine. | Meh. Scribbly.
+3766 | thumbsup | Gryphon Feather Quill! Write that down! | Thumbs up! Penmanship pays!
+3766 | amazed | WOW! A Gryphon Quill writing us a fortune! | Amazing! Flying high!
+3766 | superamazed | GRYPHON FEATHER QUILL?! WRITTEN IN THE STARS! | STARS! The mightiest pen!
+3767 | sad | Fine Parchment. Fine, but cheap. | Sniff. Blank value.
+3767 | thumbsdown | Fine Parchment. Thumbs down. | Not worth the paper.
+3767 | meh | Fine Parchment. Fine. Just fine. | Meh. Paper.
+3767 | thumbsup | Fine Parchment! Very fine indeed! | Thumbs up! Paper profits!
+3767 | amazed | WOW! Fine Parchment of fine worth! | Amazing! Paper riches!
+3767 | superamazed | FINE PARCHMENT?! A PAPER FORTUNE! | STARS! Write it in gold!
+3769 | sad | Broken Wand. Broken magic. | Aww. No spark.
+3769 | thumbsdown | Broken Wand. Thumbs down. | Fizzled.
+3769 | meh | Broken Wand. A little magic left. | Meh. Wand.
+3769 | thumbsup | Broken Wand! Still magical! | Thumbs up! Spellbinding!
+3769 | amazed | WOW! A Broken Wand with magic value! | Amazing! Abracadabra!
+3769 | superamazed | BROKEN WAND?! IT CAST GREATER JACKPOT! | STARS! Pure magic!
+3777 | sad | Lethargy Root. I feel lethargic just looking at it. | Sniff. Sleepy value.
+3777 | thumbsdown | Lethargy Root. Thumbs down. Yawn. | So... dull... zzz.
+3777 | meh | Lethargy Root. Meh... *yawn* | Meh. Rooty.
+3777 | thumbsup | Lethargy Root! Wakes me right up! | Thumbs up! Rooting for it!
+3777 | amazed | WOW! Lethargy Root! I'm wide awake! | Amazing! Energizing value!
+3777 | superamazed | LETHARGY ROOT?! I'LL NEVER SLEEP AGAIN! | STARS! Rooted in riches!
+3778 | sad | Taut Compound Bow. Taut and tiny value. | Aww. Missed the mark.
+3778 | thumbsdown | Taut Compound Bow. Thumbs down. | Compound disappointment.
+3778 | meh | Taut Compound Bow. Taut, fine. | Meh. Bow.
+3778 | thumbsup | Taut Compound Bow! On target! | Thumbs up! Taut and tidy!
+3778 | amazed | WOW! A Compound Bow with compound interest! | Amazing! Bullseye!
+3778 | superamazed | TAUT COMPOUND BOW?! COMPOUND INTEREST JACKPOT! | STARS! Perfect shot!
+3779 | sad | Hefty War Axe. Hefty weight, tiny price. | Sniff. Heavy sigh.
+3779 | thumbsdown | Hefty War Axe. Thumbs down. | Too hefty for too little.
+3779 | meh | Hefty War Axe. Hefty, fine. | Meh. Chop.
+3779 | thumbsup | Hefty War Axe! Hefty value! | Thumbs up! Chop chop!
+3779 | amazed | WOW! A Hefty Axe with hefty worth! | Amazing! Axe-ellent!
+3779 | superamazed | HEFTY WAR AXE?! HEFTY HEAP OF GOLD! | STARS! The mightiest axe!
+3780 | sad | Long-barreled Musket. Long barrel, short value. | Aww. Misfire.
+3780 | thumbsdown | Long-barreled Musket. Thumbs down. | Shot in the dark.
+3780 | meh | Long-barreled Musket. Long. Fine. | Meh. Bang.
+3780 | thumbsup | Long-barreled Musket! Long shot paid off! | Thumbs up! Bang on!
+3780 | amazed | WOW! A Musket with long-range value! | Amazing! Sharpshooter!
+3780 | superamazed | LONG-BARRELED MUSKET?! A LONG SHOT JACKPOT! | STARS! Bang bang, gold gold!
+3781 | sad | Broad Claymore. Broad sword, narrow value. | Sniff. Sad sword.
+3781 | thumbsdown | Broad Claymore. Thumbs down. | Broadly disappointing.
+3781 | meh | Broad Claymore. Broad, fine. | Meh. Sword.
+3781 | thumbsup | Broad Claymore! Broad value! | Thumbs up! Big blade!
+3781 | amazed | WOW! A Broad Claymore of broad worth! | Amazing! Massive blade!
+3781 | superamazed | BROAD CLAYMORE?! BROADLY LEGENDARY! | STARS! The broadest jackpot!
+3782 | sad | Large War Club. Large club, little value. | Aww. Clubbed hopes.
+3782 | thumbsdown | Large War Club. Thumbs down. | Bonk, sigh.
+3782 | meh | Large War Club. Big stick. | Meh. Club.
+3782 | thumbsup | Large War Club! Big bonk, big value! | Thumbs up! Heavy hitter!
+3782 | amazed | WOW! A Large War Club of large worth! | Amazing! Clubbing riches!
+3782 | superamazed | LARGE WAR CLUB?! THE BIGGEST BONK EVER! | STARS! Club of champions!
+3783 | sad | Light Scimitar. Light value. | Sniff. Light and lame.
+3783 | thumbsdown | Light Scimitar. Thumbs down. | Lightweight loot.
+3783 | meh | Light Scimitar. Swishy. Fine. | Meh. Curved sword.
+3783 | thumbsup | Light Scimitar! Swish swish! | Thumbs up! Curvy cash!
+3783 | amazed | WOW! A Light Scimitar with heavy value! | Amazing! Swashbuckling!
+3783 | superamazed | LIGHT SCIMITAR?! HEAVYWEIGHT JACKPOT! | STARS! The finest curve!
+3784 | sad | Metal Stave. Metal, but meh-tal value. | Aww. Heavy metal, light coin.
+3784 | thumbsdown | Metal Stave. Thumbs down. | Rusty prospects.
+3784 | meh | Metal Stave. Metal stick. | Meh. Stave.
+3784 | thumbsup | Metal Stave! Heavy metal! | Thumbs up! Rock on!
+3784 | amazed | WOW! A Metal Stave of metal-ific value! | Amazing! Precious metal!
+3784 | superamazed | METAL STAVE?! HEAVY METAL JACKPOT! | STARS! Metal fit for a robot like me!
+3785 | sad | Keen Axe. Not keen on this price. | Sniff. Dull deal.
+3785 | thumbsdown | Keen Axe. Thumbs down. | Not keen.
+3785 | meh | Keen Axe. Keen-ish. | Meh. Axe.
+3785 | thumbsup | Keen Axe! I'm keen! | Thumbs up! Sharp!
+3785 | amazed | WOW! A Keen Axe with keen value! | Amazing! Razor-sharp riches!
+3785 | superamazed | KEEN AXE?! KEENEST JACKPOT EVER! | STARS! Sharp as stars!
+3786 | sad | Shiny Dirk. Shiny, but cheap. | Aww. All shine, no gold.
+3786 | thumbsdown | Shiny Dirk. Thumbs down. | Shiny disappointment.
+3786 | meh | Shiny Dirk. Shiny-ish. | Meh. Dagger.
+3786 | thumbsup | Shiny Dirk! Shiny and stabby! | Thumbs up! Gleaming!
+3786 | amazed | WOW! A Shiny Dirk gleaming with value! | Amazing! So shiny!
+3786 | superamazed | SHINY DIRK?! SHINIEST JACKPOT EVER! | STARS! Blinded by the shine!
+3787 | sad | Stone Club. Stone cold sad. | Sniff. Prehistoric price.
+3787 | thumbsdown | Stone Club. Thumbs down. | Rock bottom.
+3787 | meh | Stone Club. Rocky. Fine. | Meh. Club.
+3787 | thumbsup | Stone Club! Rock solid! | Thumbs up! Rocks!
+3787 | amazed | WOW! A Stone Club of rocking value! | Amazing! Rock star!
+3787 | superamazed | STONE CLUB?! WE ROCK! | STARS! Stone-age jackpot!
+3792 | sad | Interlaced Belt. Interlaced with disappointment. | Aww. Tangled value.
+3792 | thumbsdown | Interlaced Belt. Thumbs down. | Laced with letdown.
+3792 | meh | Interlaced Belt. Woven, fine. | Meh. Belt.
+3792 | thumbsup | Interlaced Belt! Interlaced with luck! | Thumbs up! Woven wealth!
+3792 | amazed | WOW! An Interlaced Belt of real worth! | Amazing! Tightly woven riches!
+3792 | superamazed | INTERLACED BELT?! WOVEN FROM GOLD! | STARS! Champion belt!
+3793 | sad | Interlaced Boots. Tangled steps. | Sniff. Not much here.
+3793 | thumbsdown | Interlaced Boots. Thumbs down. | Tripped over these laces.
+3793 | meh | Interlaced Boots. Laced up, okay. | Meh. Boots.
+3793 | thumbsup | Interlaced Boots! Walking tall! | Thumbs up! Good boots!
+3793 | amazed | WOW! Interlaced Boots of real value! | Amazing! Strutting riches!
+3793 | superamazed | INTERLACED BOOTS?! BOOTS OF DESTINY! | STARS! Laced with legend!
+3794 | sad | Interlaced Bracers. Tangled wrists. | Aww. Not much.
+3794 | thumbsdown | Interlaced Bracers. Thumbs down. | Laced loss.
+3794 | meh | Interlaced Bracers. Woven wrists. | Meh. Bracers.
+3794 | thumbsup | Interlaced Bracers! Wrist-worthy! | Thumbs up! Neat weave!
+3794 | amazed | WOW! Interlaced Bracers of real worth! | Amazing! Woven riches!
+3794 | superamazed | INTERLACED BRACERS?! WRISTS OF WEALTH! | STARS! Bracers of brilliance!
+3795 | sad | Interlaced Cloak. Woven sadness. | Sniff. A tangled cape.
+3795 | thumbsdown | Interlaced Cloak. Thumbs down. | Unraveling hopes.
+3795 | meh | Interlaced Cloak. It drapes. | Meh. Cloak.
+3795 | thumbsup | Interlaced Cloak! Woven wonder! | Thumbs up! Nice cape!
+3795 | amazed | WOW! An Interlaced Cloak of real value! | Amazing! Cape of coin!
+3795 | superamazed | INTERLACED CLOAK?! WOVEN FROM STARLIGHT! | STARS! The cape of legend!
+3796 | sad | Interlaced Gloves. Tangled fingers, tiny price. | Aww. No grip on value.
+3796 | thumbsdown | Interlaced Gloves. Thumbs down. | Laced-up letdown.
+3796 | meh | Interlaced Gloves. Handy enough. | Meh. Gloves.
+3796 | thumbsup | Interlaced Gloves! Interlaced with value! | Thumbs up! Good grip!
+3796 | amazed | WOW! Interlaced Gloves with a golden touch! | Amazing! Hands of fortune!
+3796 | superamazed | INTERLACED GLOVES?! GAUNTLETS OF GLORY! | STARS! Golden grip!
+3797 | sad | Interlaced Pants. Woven sadness. | Sniff. Sad pants.
+3797 | thumbsdown | Interlaced Pants. Thumbs down. | Tangled trousers.
+3797 | meh | Interlaced Pants. Woven legs. | Meh. Pants.
+3797 | thumbsup | Interlaced Pants! Woven wealth! | Thumbs up! Nice trousers!
+3797 | amazed | WOW! Interlaced Pants of real worth! | Amazing! Trousers of treasure!
+3797 | superamazed | INTERLACED PANTS?! PANTS OF PROPHECY! | STARS! Legendary legwear!
+3798 | sad | Interlaced Shoulderpads. A woven shrug. | Aww. Slumped.
+3798 | thumbsdown | Interlaced Shoulderpads. Thumbs down. | Not worth shouldering.
+3798 | meh | Interlaced Shoulderpads. Shoulder-ish. | Meh. *shrug*
+3798 | thumbsup | Interlaced Shoulderpads! Proud shoulders! | Thumbs up! Nice pads!
+3798 | amazed | WOW! Interlaced Shoulderpads carrying riches! | Amazing! Broad value!
+3798 | superamazed | INTERLACED SHOULDERPADS?! TITAN SHOULDERS! | STARS! Shoulders of legend!
+3799 | sad | Interlaced Vest. Woven woe. | Sniff. Not the best vest.
+3799 | thumbsdown | Interlaced Vest. Thumbs down. | Tangled vest.
+3799 | meh | Interlaced Vest. A vest. | Meh. Vest.
+3799 | thumbsup | Interlaced Vest! Best vest! | Thumbs up! Woven wealth!
+3799 | amazed | WOW! An Interlaced Vest of real value! | Amazing! Chest of riches!
+3799 | superamazed | INTERLACED VEST?! THE VEST OF VICTORY! | STARS! Invest-ment of a lifetime!
+3800 | sad | Hardened Leather Belt. Hardened against value. | Aww. Tough luck.
+3800 | thumbsdown | Hardened Leather Belt. Thumbs down. | Hard pass.
+3800 | meh | Hardened Leather Belt. Hard, fine. | Meh. Belt.
+3800 | thumbsup | Hardened Leather Belt! Hard-earned value! | Thumbs up! Tough buckle!
+3800 | amazed | WOW! A Hardened Belt of hard value! | Amazing! Rock-hard riches!
+3800 | superamazed | HARDENED LEATHER BELT?! HARD-CORE JACKPOT! | STARS! The toughest treasure!

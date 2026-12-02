@@ -1,0 +1,361 @@
+# Scrappie lines: itemID | face | line 1 | line 2   (never use the pipe character inside a line)
+3977 | sad | Strapped Belt. Strapped for cash, aren't we? | Sniff. Not much here.
+3977 | thumbsdown | Strapped Belt. Thumbs down. | Strapped with sadness.
+3977 | meh | Strapped Belt. Strappy. Fine. | Meh. Belt.
+3977 | thumbsup | Strapped Belt! Strap in for profit! | Thumbs up! Buckle up!
+3977 | amazed | WOW! A Strapped Belt of real worth! | Amazing! No longer strapped for cash!
+3977 | superamazed | STRAPPED BELT?! NEVER STRAPPED FOR CASH AGAIN! | STARS! Champion belt!
+3978 | sad | Strapped Boots. Strapped to sadness. | Aww. Sad boots.
+3978 | thumbsdown | Strapped Boots. Thumbs down. | Tangled straps.
+3978 | meh | Strapped Boots. Strappy steps. | Meh. Boots.
+3978 | thumbsup | Strapped Boots! Strapped for success! | Thumbs up! Solid steps!
+3978 | amazed | WOW! Strapped Boots of real value! | Amazing! Strutting riches!
+3978 | superamazed | STRAPPED BOOTS?! STRAPPED INTO GLORY! | STARS! Boots of legend!
+3979 | sad | Strapped Bracers. Strapped for value. | Sniff. Not much.
+3979 | thumbsdown | Strapped Bracers. Thumbs down. | Strappy sadness.
+3979 | meh | Strapped Bracers. Strappy wrists. | Meh. Bracers.
+3979 | thumbsup | Strapped Bracers! Strap-tastic! | Thumbs up! Wrist-worthy!
+3979 | amazed | WOW! Strapped Bracers of real worth! | Amazing! Wrist riches!
+3979 | superamazed | STRAPPED BRACERS?! WRISTS OF WEALTH! | STARS! Bracers of brilliance!
+3980 | sad | Strapped Cloak. A strappy sad cape. | Aww. Strapped for value.
+3980 | thumbsdown | Strapped Cloak. Thumbs down. | Tangled cape.
+3980 | meh | Strapped Cloak. Strappy. | Meh. Cloak.
+3980 | thumbsup | Strapped Cloak! Strap-tastic cape! | Thumbs up! Swish!
+3980 | amazed | WOW! A Strapped Cloak of real value! | Amazing! Cape of coin!
+3980 | superamazed | STRAPPED CLOAK?! THE CAPE OF CHAMPIONS! | STARS! Cape of legend!
+3981 | sad | Strapped Gloves. Strapped hands, sad price. | Sniff. No grip.
+3981 | thumbsdown | Strapped Gloves. Thumbs down. | Strapped thumbs.
+3981 | meh | Strapped Gloves. Grippy. | Meh. Gloves.
+3981 | thumbsup | Strapped Gloves! Handy straps! | Thumbs up! Good grip!
+3981 | amazed | WOW! Strapped Gloves grabbing gold! | Amazing! Golden grip!
+3981 | superamazed | STRAPPED GLOVES?! GAUNTLETS OF GLORY! | STARS! Hands of a hero!
+3982 | sad | Strapped Pants. Strapped for cash. | Aww. Sad pants.
+3982 | thumbsdown | Strapped Pants. Thumbs down. | Tangled trousers.
+3982 | meh | Strapped Pants. Strappy legs. | Meh. Pants.
+3982 | thumbsup | Strapped Pants! Strapped with success! | Thumbs up! Nice trousers!
+3982 | amazed | WOW! Strapped Pants with deep pockets! | Amazing! Strappy riches!
+3982 | superamazed | STRAPPED PANTS?! PANTS OF POWER! | STARS! Legendary legwear!
+3983 | sad | Strapped Shoulderpads. A strappy shrug. | Sniff. Slumped.
+3983 | thumbsdown | Strapped Shoulderpads. Thumbs down. | Not worth shouldering.
+3983 | meh | Strapped Shoulderpads. Shouldery. | Meh. *shrug*
+3983 | thumbsup | Strapped Shoulderpads! Strong shoulders! | Thumbs up! Nice pads!
+3983 | amazed | WOW! Strapped Shoulderpads carrying riches! | Amazing! Broad value!
+3983 | superamazed | STRAPPED SHOULDERPADS?! TITAN SHOULDERS! | STARS! Strapped to glory!
+3984 | sad | Strapped Armor. Strapped for value. | Aww. Sad armor.
+3984 | thumbsdown | Strapped Armor. Thumbs down. | Strappy flop.
+3984 | meh | Strapped Armor. Strappy chest. | Meh. Armor.
+3984 | thumbsup | Strapped Armor! Strapped for success! | Thumbs up! Solid!
+3984 | amazed | WOW! Strapped Armor of real worth! | Amazing! Armored riches!
+3984 | superamazed | STRAPPED ARMOR?! ARMOR OF LEGEND! | STARS! Strapped to glory!
+3986 | sad | Protective Pavise. Protects everything but its price. | Sniff. Big shield, small value.
+3986 | thumbsdown | Protective Pavise. Thumbs down. | It blocked the profit.
+3986 | meh | Protective Pavise. Protective. Fine. | Meh. A big shield.
+3986 | thumbsup | Protective Pavise! Protecting our profits! | Thumbs up! Sturdy!
+3986 | amazed | WOW! A Protective Pavise of real worth! | Amazing! A wall of value!
+3986 | superamazed | PROTECTIVE PAVISE?! A FORTRESS OF FORTUNE! | STARS! Shield of legend!
+3987 | sad | Deflecting Tower. Deflected all the value. | Aww. A tower of meh.
+3987 | thumbsdown | Deflecting Tower. Thumbs down. | Deflected disappointment.
+3987 | meh | Deflecting Tower. Tall shield. | Meh. Deflecty.
+3987 | thumbsup | Deflecting Tower! Towering value! | Thumbs up! Deflects bad luck!
+3987 | amazed | WOW! A Deflecting Tower of towering worth! | Amazing! Sky-high!
+3987 | superamazed | DEFLECTING TOWER?! A TOWER OF TREASURE! | STARS! Reaching the sky!
+3988 | sad | Plate Wall Shield. A wall of sadness. | Sniff. Heavy, humble.
+3988 | thumbsdown | Plate Wall Shield. Thumbs down. | Hit a wall.
+3988 | meh | Plate Wall Shield. Sturdy wall. | Meh. Big shield.
+3988 | thumbsup | Plate Wall Shield! Wall of value! | Thumbs up! Solid wall!
+3988 | amazed | WOW! A Plate Wall Shield of real worth! | Amazing! Fortified riches!
+3988 | superamazed | PLATE WALL SHIELD?! THE GREAT WALL OF GOLD! | STARS! Unbreakable treasure!
+3989 | sad | Blocking Targe. Blocked the value. | Aww. Off target.
+3989 | thumbsdown | Blocking Targe. Thumbs down. | Blocked profits.
+3989 | meh | Blocking Targe. Blocks fine. | Meh. Shield.
+3989 | thumbsup | Blocking Targe! On target! | Thumbs up! Good block!
+3989 | amazed | WOW! A Blocking Targe of real worth! | Amazing! Bullseye!
+3989 | superamazed | BLOCKING TARGE?! BLOCKBUSTER JACKPOT! | STARS! Shield of legend!
+3990 | sad | Crested Buckler. Crest-fallen. | Sniff. Not much here.
+3990 | thumbsdown | Crested Buckler. Thumbs down. | Crestfallen value.
+3990 | meh | Crested Buckler. Crest-ish. | Meh. Buckler.
+3990 | thumbsup | Crested Buckler! At the crest! | Thumbs up! Proud shield!
+3990 | amazed | WOW! A Crested Buckler of noble worth! | Amazing! Royal crest!
+3990 | superamazed | CRESTED BUCKLER?! THE CREST OF A KING! | STARS! Noble jackpot!
+3991 | sad | Plated Buckler. Plated sadness. | Aww. Thin plating, thin value.
+3991 | thumbsdown | Plated Buckler. Thumbs down. | Not much on the plate.
+3991 | meh | Plated Buckler. Plated, fine. | Meh. Buckler.
+3991 | thumbsup | Plated Buckler! Plate-tastic! | Thumbs up! Sturdy!
+3991 | amazed | WOW! A Plated Buckler of real worth! | Amazing! Plated riches!
+3991 | superamazed | PLATED BUCKLER?! GOLD-PLATED JACKPOT! | STARS! Shield of legend!
+3992 | sad | Laminated Scale Belt. Laminated sadness. | Sniff. Not much.
+3992 | thumbsdown | Laminated Scale Belt. Thumbs down. | Scaled down.
+3992 | meh | Laminated Scale Belt. Scaly. | Meh. Belt.
+3992 | thumbsup | Laminated Scale Belt! Scaling up! | Thumbs up! Buckle up!
+3992 | amazed | WOW! A Laminated Belt of real worth! | Amazing! Scaly riches!
+3992 | superamazed | LAMINATED SCALE BELT?! OFF THE SCALE! | STARS! Champion belt!
+3993 | sad | Laminated Scale Boots. Scaled-down value. | Aww. Sad boots.
+3993 | thumbsdown | Laminated Scale Boots. Thumbs down. | Scaly flop.
+3993 | meh | Laminated Scale Boots. Scaly steps. | Meh. Boots.
+3993 | thumbsup | Laminated Scale Boots! Scaling heights! | Thumbs up! Solid!
+3993 | amazed | WOW! Laminated Boots of real value! | Amazing! Stomping riches!
+3993 | superamazed | LAMINATED SCALE BOOTS?! OFF THE SCALE! | STARS! Boots of legend!
+3994 | sad | Laminated Scale Bracers. Scaled-down wrists. | Sniff. Not much.
+3994 | thumbsdown | Laminated Scale Bracers. Thumbs down. | Scaly sadness.
+3994 | meh | Laminated Scale Bracers. Scaly wrists. | Meh. Bracers.
+3994 | thumbsup | Laminated Scale Bracers! Scaling up! | Thumbs up! Wrist-worthy!
+3994 | amazed | WOW! Laminated Bracers of real worth! | Amazing! Scaly riches!
+3994 | superamazed | LAMINATED SCALE BRACERS?! OFF THE SCALE! | STARS! Wrists of wealth!
+3995 | sad | Laminated Scale Cloak. A scaly sad cape. | Aww. Not much.
+3995 | thumbsdown | Laminated Scale Cloak. Thumbs down. | Scaly flop.
+3995 | meh | Laminated Scale Cloak. Scaly drape. | Meh. Cloak.
+3995 | thumbsup | Laminated Scale Cloak! Scaly style! | Thumbs up! Swish!
+3995 | amazed | WOW! A Laminated Cloak of real value! | Amazing! Cape of coin!
+3995 | superamazed | LAMINATED SCALE CLOAK?! THE DRAGON'S CAPE! | STARS! Off the scale!
+3996 | sad | Laminated Scale Gloves. Scaly fingers, sad price. | Sniff. No grip.
+3996 | thumbsdown | Laminated Scale Gloves. Thumbs down. | Scaly thumbs.
+3996 | meh | Laminated Scale Gloves. Grippy. | Meh. Gloves.
+3996 | thumbsup | Laminated Scale Gloves! Scaly grip! | Thumbs up! Handy!
+3996 | amazed | WOW! Laminated Gloves grabbing gold! | Amazing! Golden grip!
+3996 | superamazed | LAMINATED SCALE GLOVES?! GAUNTLETS OF GLORY! | STARS! Off the scale!
+3997 | sad | Laminated Scale Pants. Scaled-down value. | Aww. Sad pants.
+3997 | thumbsdown | Laminated Scale Pants. Thumbs down. | Scaly flop.
+3997 | meh | Laminated Scale Pants. Scaly legs. | Meh. Pants.
+3997 | thumbsup | Laminated Scale Pants! Scaling up! | Thumbs up! Nice trousers!
+3997 | amazed | WOW! Laminated Pants of real worth! | Amazing! Scaly riches!
+3997 | superamazed | LAMINATED SCALE PANTS?! OFF THE SCALE! | STARS! Legendary legwear!
+3998 | sad | Laminated Scale Shoulderpads. A scaly shrug. | Sniff. Slumped.
+3998 | thumbsdown | Laminated Scale Shoulderpads. Thumbs down. | Not worth shouldering.
+3998 | meh | Laminated Scale Shoulderpads. Scaly. | Meh. *shrug*
+3998 | thumbsup | Laminated Scale Shoulderpads! Strong shoulders! | Thumbs up! Nice pads!
+3998 | amazed | WOW! Laminated Shoulderpads carrying riches! | Amazing! Broad value!
+3998 | superamazed | LAMINATED SCALE SHOULDERPADS?! OFF THE SCALE! | STARS! Titan shoulders!
+3999 | sad | Laminated Scale Armor. Laminated sadness. | Aww. Scaled-down value.
+3999 | thumbsdown | Laminated Scale Armor. Thumbs down. | Scaly flop.
+3999 | meh | Laminated Scale Armor. Scaly chest. | Meh. Armor.
+3999 | thumbsup | Laminated Scale Armor! Scaling up! | Thumbs up! Solid!
+3999 | amazed | WOW! Laminated Armor of real worth! | Amazing! Armored riches!
+3999 | superamazed | LAMINATED SCALE ARMOR?! OFF THE SCALE! | STARS! Armor of legend!
+4000 | sad | Overlinked Chain Belt. Over-linked, under-valued. | Sniff. Not much.
+4000 | thumbsdown | Overlinked Chain Belt. Thumbs down. | Overdone.
+4000 | meh | Overlinked Chain Belt. Linky. | Meh. Belt.
+4000 | thumbsup | Overlinked Chain Belt! Over the top! | Thumbs up! Linked to luck!
+4000 | amazed | WOW! An Overlinked Belt of real worth! | Amazing! Over-the-top value!
+4000 | superamazed | OVERLINKED CHAIN BELT?! OVER THE MOON! | STARS! Champion belt!
+4001 | sad | Overlinked Chain Boots. Over-linked, under-whelming. | Aww. Sad boots.
+4001 | thumbsdown | Overlinked Chain Boots. Thumbs down. | Too many links, too little cash.
+4001 | meh | Overlinked Chain Boots. Clanky. | Meh. Boots.
+4001 | thumbsup | Overlinked Chain Boots! Over the top! | Thumbs up! Solid steps!
+4001 | amazed | WOW! Overlinked Boots of real value! | Amazing! Marching to riches!
+4001 | superamazed | OVERLINKED CHAIN BOOTS?! OVER THE MOON! | STARS! Boots of legend!
+4002 | sad | Overlinked Chain Bracers. Overdone, underpaid. | Sniff. Not much.
+4002 | thumbsdown | Overlinked Chain Bracers. Thumbs down. | Overlinked letdown.
+4002 | meh | Overlinked Chain Bracers. Linky wrists. | Meh. Bracers.
+4002 | thumbsup | Overlinked Chain Bracers! Linked to luck! | Thumbs up! Wrist-worthy!
+4002 | amazed | WOW! Overlinked Bracers of real worth! | Amazing! Wrist riches!
+4002 | superamazed | OVERLINKED CHAIN BRACERS?! OVER THE MOON! | STARS! Wrists of wealth!
+4003 | sad | Overlinked Chain Cloak. A clanky sad cape. | Aww. Overdone.
+4003 | thumbsdown | Overlinked Chain Cloak. Thumbs down. | Too heavy to swish.
+4003 | meh | Overlinked Chain Cloak. Clanky drape. | Meh. Cloak.
+4003 | thumbsup | Overlinked Chain Cloak! Chain chic! | Thumbs up! Nice cape!
+4003 | amazed | WOW! An Overlinked Cloak of real value! | Amazing! Cape of coin!
+4003 | superamazed | OVERLINKED CHAIN CLOAK?! THE CAPE OF CHAMPIONS! | STARS! Over the moon!
+4004 | sad | Overlinked Chain Gloves. Overlinked fingers. | Sniff. No grip.
+4004 | thumbsdown | Overlinked Chain Gloves. Thumbs down. | Clanky thumbs.
+4004 | meh | Overlinked Chain Gloves. Grippy. | Meh. Gloves.
+4004 | thumbsup | Overlinked Chain Gloves! Strong grip! | Thumbs up! Handy!
+4004 | amazed | WOW! Overlinked Gloves grabbing gold! | Amazing! Golden grip!
+4004 | superamazed | OVERLINKED CHAIN GLOVES?! GAUNTLETS OF GLORY! | STARS! Over the moon!
+4005 | sad | Overlinked Chain Pants. Overdone pants. | Aww. Sad and clanky.
+4005 | thumbsdown | Overlinked Chain Pants. Thumbs down. | Clank. Sigh.
+4005 | meh | Overlinked Chain Pants. Linky legs. | Meh. Pants.
+4005 | thumbsup | Overlinked Chain Pants! Over the top! | Thumbs up! Solid trousers!
+4005 | amazed | WOW! Overlinked Pants of real worth! | Amazing! Linked riches!
+4005 | superamazed | OVERLINKED CHAIN PANTS?! PANTS OF POWER! | STARS! Over the moon!
+4006 | sad | Overlinked Chain Shoulderpads. Overdone shrug. | Sniff. Slumped.
+4006 | thumbsdown | Overlinked Chain Shoulderpads. Thumbs down. | Too heavy to shoulder.
+4006 | meh | Overlinked Chain Shoulderpads. Shouldery. | Meh. *shrug*
+4006 | thumbsup | Overlinked Chain Shoulderpads! Strong shoulders! | Thumbs up! Nice pads!
+4006 | amazed | WOW! Overlinked Shoulderpads carrying riches! | Amazing! Broad value!
+4006 | superamazed | OVERLINKED CHAIN SHOULDERPADS?! TITAN SHOULDERS! | STARS! Over the moon!
+4007 | sad | Overlinked Chain Armor. Overdone, underpaid. | Aww. Sad armor.
+4007 | thumbsdown | Overlinked Chain Armor. Thumbs down. | Too many links.
+4007 | meh | Overlinked Chain Armor. Linky chest. | Meh. Armor.
+4007 | thumbsup | Overlinked Chain Armor! Over the top! | Thumbs up! Solid!
+4007 | amazed | WOW! Overlinked Armor of real worth! | Amazing! Armored riches!
+4007 | superamazed | OVERLINKED CHAIN ARMOR?! ARMOR OF LEGEND! | STARS! Over the moon!
+4008 | sad | Sterling Chain Belt. Sterling? More like sad-ling. | Sniff. Not much.
+4008 | thumbsdown | Sterling Chain Belt. Thumbs down. | Not so sterling.
+4008 | meh | Sterling Chain Belt. Sterling-ish. | Meh. Belt.
+4008 | thumbsup | Sterling Chain Belt! Sterling find! | Thumbs up! Buckle up!
+4008 | amazed | WOW! A Sterling Belt of sterling worth! | Amazing! Silver riches!
+4008 | superamazed | STERLING CHAIN BELT?! A STERLING JACKPOT! | STARS! Champion belt!
+4009 | sad | Sterling Chain Boots. Not so sterling. | Aww. Sad boots.
+4009 | thumbsdown | Sterling Chain Boots. Thumbs down. | Tarnished.
+4009 | meh | Sterling Chain Boots. Sterling-ish. | Meh. Boots.
+4009 | thumbsup | Sterling Chain Boots! Sterling steps! | Thumbs up! Solid!
+4009 | amazed | WOW! Sterling Boots of sterling value! | Amazing! Silver strides!
+4009 | superamazed | STERLING CHAIN BOOTS?! STERLING SUCCESS! | STARS! Boots of legend!
+4010 | sad | Sterling Chain Bracers. Tarnished value. | Sniff. Not much.
+4010 | thumbsdown | Sterling Chain Bracers. Thumbs down. | Tarnished wrists.
+4010 | meh | Sterling Chain Bracers. Sterling-ish wrists. | Meh. Bracers.
+4010 | thumbsup | Sterling Chain Bracers! Sterling wrists! | Thumbs up! Wrist-worthy!
+4010 | amazed | WOW! Sterling Bracers of real worth! | Amazing! Silver riches!
+4010 | superamazed | STERLING CHAIN BRACERS?! STERLING JACKPOT! | STARS! Wrists of wealth!
+4011 | sad | Sterling Chain Cloak. Tarnished cape. | Aww. Not much.
+4011 | thumbsdown | Sterling Chain Cloak. Thumbs down. | Not so sterling.
+4011 | meh | Sterling Chain Cloak. Clanky drape. | Meh. Cloak.
+4011 | thumbsup | Sterling Chain Cloak! Sterling style! | Thumbs up! Nice cape!
+4011 | amazed | WOW! A Sterling Cloak of sterling worth! | Amazing! Silver cape!
+4011 | superamazed | STERLING CHAIN CLOAK?! THE CAPE OF CHAMPIONS! | STARS! Sterling glory!
+4012 | sad | Sterling Chain Gloves. Tarnished fingers. | Sniff. No grip.
+4012 | thumbsdown | Sterling Chain Gloves. Thumbs down. | Tarnished thumbs.
+4012 | meh | Sterling Chain Gloves. Grippy. | Meh. Gloves.
+4012 | thumbsup | Sterling Chain Gloves! Sterling grip! | Thumbs up! Handy!
+4012 | amazed | WOW! Sterling Gloves grabbing gold! | Amazing! Silver grip!
+4012 | superamazed | STERLING CHAIN GLOVES?! GAUNTLETS OF GLORY! | STARS! Sterling jackpot!
+4013 | sad | Sterling Chain Pants. Tarnished trousers. | Aww. Sad pants.
+4013 | thumbsdown | Sterling Chain Pants. Thumbs down. | Not so sterling.
+4013 | meh | Sterling Chain Pants. Sterling-ish legs. | Meh. Pants.
+4013 | thumbsup | Sterling Chain Pants! Sterling trousers! | Thumbs up! Solid!
+4013 | amazed | WOW! Sterling Pants of sterling worth! | Amazing! Silver riches!
+4013 | superamazed | STERLING CHAIN PANTS?! PANTS OF POWER! | STARS! Sterling success!
+4014 | sad | Sterling Chain Shoulderpads. Tarnished shrug. | Sniff. Slumped.
+4014 | thumbsdown | Sterling Chain Shoulderpads. Thumbs down. | Not worth shouldering.
+4014 | meh | Sterling Chain Shoulderpads. Sterling-ish. | Meh. *shrug*
+4014 | thumbsup | Sterling Chain Shoulderpads! Sterling shoulders! | Thumbs up! Nice pads!
+4014 | amazed | WOW! Sterling Shoulderpads carrying riches! | Amazing! Silver shoulders!
+4014 | superamazed | STERLING CHAIN SHOULDERPADS?! TITAN SHOULDERS! | STARS! Sterling glory!
+4015 | sad | Sterling Chain Armor. Tarnished armor. | Aww. Not much.
+4015 | thumbsdown | Sterling Chain Armor. Thumbs down. | Not so sterling.
+4015 | meh | Sterling Chain Armor. Sterling-ish. | Meh. Armor.
+4015 | thumbsup | Sterling Chain Armor! Sterling stuff! | Thumbs up! Solid!
+4015 | amazed | WOW! Sterling Armor of sterling worth! | Amazing! Silver riches!
+4015 | superamazed | STERLING CHAIN ARMOR?! ARMOR OF LEGEND! | STARS! A sterling jackpot!
+4017 | sad | Sharp Shortsword. Sharp blade, dull price. | Sniff. Short on value.
+4017 | thumbsdown | Sharp Shortsword. Thumbs down. | Not sharp enough.
+4017 | meh | Sharp Shortsword. Sharp-ish. | Meh. Sword.
+4017 | thumbsup | Sharp Shortsword! Sharp find! | Thumbs up! Cutting edge!
+4017 | amazed | WOW! A Sharp Shortsword with sharp value! | Amazing! Razor riches!
+4017 | superamazed | SHARP SHORTSWORD?! RAZOR-SHARP JACKPOT! | STARS! The sharpest find ever!
+4018 | sad | Whetted Claymore. Whetted, but wasted. | Aww. Dull deal.
+4018 | thumbsdown | Whetted Claymore. Thumbs down. | Not whetting my appetite.
+4018 | meh | Whetted Claymore. Sharp enough. | Meh. Big sword.
+4018 | thumbsup | Whetted Claymore! Whets my appetite! | Thumbs up! Sharp!
+4018 | amazed | WOW! A Whetted Claymore of real worth! | Amazing! Big sharp riches!
+4018 | superamazed | WHETTED CLAYMORE?! RAZOR-SHARP FORTUNE! | STARS! The mightiest blade!
+4019 | sad | Heavy Flint Axe. Heavy, flinty, futile. | Sniff. Stone age price.
+4019 | thumbsdown | Heavy Flint Axe. Thumbs down. | No spark.
+4019 | meh | Heavy Flint Axe. Heavy, fine. | Meh. Chop.
+4019 | thumbsup | Heavy Flint Axe! Sparks of value! | Thumbs up! Chop chop!
+4019 | amazed | WOW! A Flint Axe sparking riches! | Amazing! Heavy value!
+4019 | superamazed | HEAVY FLINT AXE?! IT SPARKED A FORTUNE! | STARS! The mightiest axe!
+4020 | sad | Splintering Battle Axe. Splintered hopes. | Aww. Falling apart.
+4020 | thumbsdown | Splintering Battle Axe. Thumbs down. | Splinters, not silver.
+4020 | meh | Splintering Battle Axe. Holds together. Mostly. | Meh. Axe.
+4020 | thumbsup | Splintering Battle Axe! Splintering good! | Thumbs up! Chop!
+4020 | amazed | WOW! A Splintering Axe of real worth! | Amazing! Smashing riches!
+4020 | superamazed | SPLINTERING BATTLE AXE?! IT SPLINTERED THE RECORDS! | STARS! Axe of legend!
+4021 | sad | Blunting Mace. Blunt truth: cheap. | Sniff. Dull.
+4021 | thumbsdown | Blunting Mace. Thumbs down. | Bluntly bad.
+4021 | meh | Blunting Mace. Bonks fine. | Meh. Mace.
+4021 | thumbsup | Blunting Mace! Bluntly good! | Thumbs up! Bonk!
+4021 | amazed | WOW! A Blunting Mace of real worth! | Amazing! Smashing riches!
+4021 | superamazed | BLUNTING MACE?! BLUNTLY, A JACKPOT! | STARS! Mace of legend!
+4022 | sad | Crushing Maul. Crushed hopes. | Aww. Crushing disappointment.
+4022 | thumbsdown | Crushing Maul. Thumbs down. | Crushed.
+4022 | meh | Crushing Maul. Crushes fine. | Meh. Maul.
+4022 | thumbsup | Crushing Maul! Crushing it! | Thumbs up! Smash!
+4022 | amazed | WOW! A Crushing Maul crushing the charts! | Amazing! Heavy hitter!
+4022 | superamazed | CRUSHING MAUL?! CRUSHING THE COMPETITION! | STARS! The mightiest maul!
+4023 | sad | Fine Pointed Dagger. Fine point, poor price. | Sniff. Pointless.
+4023 | thumbsdown | Fine Pointed Dagger. Thumbs down. | Missing the point.
+4023 | meh | Fine Pointed Dagger. Fine. Pointy. | Meh. Dagger.
+4023 | thumbsup | Fine Pointed Dagger! Fine indeed! | Thumbs up! Sharp!
+4023 | amazed | WOW! A Fine Dagger of fine worth! | Amazing! Pointed riches!
+4023 | superamazed | FINE POINTED DAGGER?! THAT'S THE POINT! JACKPOT! | STARS! Finest dagger ever!
+4024 | sad | Heavy War Staff. Heavy stick, light value. | Aww. Sad staff.
+4024 | thumbsdown | Heavy War Staff. Thumbs down. | Too heavy for too little.
+4024 | meh | Heavy War Staff. Heavy, fine. | Meh. Staff.
+4024 | thumbsup | Heavy War Staff! Heavy hitter! | Thumbs up! Solid staff!
+4024 | amazed | WOW! A Heavy War Staff of heavy worth! | Amazing! Staff of riches!
+4024 | superamazed | HEAVY WAR STAFF?! STAFF OF LEGEND! | STARS! Heavyweight jackpot!
+4025 | sad | Balanced Long Bow. Balanced... towards cheap. | Sniff. Not the Balanced I love.
+4025 | thumbsdown | Balanced Long Bow. Thumbs down. | Off balance.
+4025 | meh | Balanced Long Bow. Nicely balanced. Meh. | Meh. Bow.
+4025 | thumbsup | Balanced Long Bow! Perfectly balanced! | Thumbs up! Nice shot!
+4025 | amazed | WOW! A Balanced Long Bow of real worth! | Amazing! Balanced and beautiful!
+4025 | superamazed | BALANCED LONG BOW?! PERFECTLY BALANCED JACKPOT! | STARS! Almost as balanced as the War Axe!
+4026 | sad | Sentinel Musket. Standing guard over nothing. | Aww. Misfire.
+4026 | thumbsdown | Sentinel Musket. Thumbs down. | Off duty.
+4026 | meh | Sentinel Musket. Bang. Fine. | Meh. Musket.
+4026 | thumbsup | Sentinel Musket! On guard for profit! | Thumbs up! Bang on!
+4026 | amazed | WOW! A Sentinel Musket of real worth! | Amazing! Sharpshooter!
+4026 | superamazed | SENTINEL MUSKET?! GUARDING A JACKPOT! | STARS! Bang bang, gold gold!
+4092 | sad | Prismatic Basilisk Scale. Prismatic, but poor. | Sniff. All colors, no coin.
+4092 | thumbsdown | Prismatic Basilisk Scale. Thumbs down. | Rainbow of regret.
+4092 | meh | Prismatic Basilisk Scale. Pretty-ish. | Meh. Shiny scale.
+4092 | thumbsup | Prismatic Basilisk Scale! Rainbow riches! | Thumbs up! So colorful!
+4092 | amazed | WOW! A Prismatic Scale shining with value! | Amazing! Every color of profit!
+4092 | superamazed | PRISMATIC BASILISK SCALE?! A RAINBOW OF RICHES! | STARS! All the colors of the jackpot!
+4093 | sad | Large Basilisk Tail. Large tail, small value. | Aww. Tails, we lose.
+4093 | thumbsdown | Large Basilisk Tail. Thumbs down. | A sad tale.
+4093 | meh | Large Basilisk Tail. Big tail. Meh. | Meh. Tail.
+4093 | thumbsup | Large Basilisk Tail! A tail of triumph! | Thumbs up! Big tail!
+4093 | amazed | WOW! A Large Tail of large worth! | Amazing! Tail-tastic!
+4093 | superamazed | LARGE BASILISK TAIL?! A TALE FOR THE AGES! | STARS! Legendary tail!
+4097 | sad | Chipped Gorilla Tooth. Chipped value. | Sniff. Bananas, how cheap.
+4097 | thumbsdown | Chipped Gorilla Tooth. Thumbs down. | Going ape over nothing.
+4097 | meh | Chipped Gorilla Tooth. Toothy. | Meh. Gorilla stuff.
+4097 | thumbsup | Chipped Gorilla Tooth! Going ape! | Thumbs up! Bananas!
+4097 | amazed | WOW! A Gorilla Tooth of real worth! | Amazing! Going bananas!
+4097 | superamazed | CHIPPED GORILLA TOOTH?! I'M GOING BANANAS! | STARS! King Kong jackpot!
+4099 | sad | Tuft of Gorilla Hair. Hairy and humble. | Aww. Not much.
+4099 | thumbsdown | Tuft of Gorilla Hair. Thumbs down. | Hairy flop.
+4099 | meh | Tuft of Gorilla Hair. Fuzzy. Fine. | Meh. Hair.
+4099 | thumbsup | Tuft of Gorilla Hair! Hairy riches! | Thumbs up! Going ape!
+4099 | amazed | WOW! Gorilla Hair worth a fortune! | Amazing! Hair-raising!
+4099 | superamazed | TUFT OF GORILLA HAIR?! HAIR-RAISING JACKPOT! | STARS! Going bananas!
+4100 | sad | Crumpled Note. Crumpled hopes. | Sniff. Throw it away. Wait, sell it.
+4100 | thumbsdown | Crumpled Note. Thumbs down. | Crumpled and cheap.
+4100 | meh | Crumpled Note. Readable-ish. | Meh. Paper.
+4100 | thumbsup | Crumpled Note! A noteworthy find! | Thumbs up! Paper profit!
+4100 | amazed | WOW! A Crumpled Note worth noting! | Amazing! Noteworthy riches!
+4100 | superamazed | CRUMPLED NOTE?! A NOTE OF FORTUNE! | STARS! Take note: JACKPOT!
+4101 | sad | Ripped Note. Ripped value. | Aww. Torn hopes.
+4101 | thumbsdown | Ripped Note. Thumbs down. | Ripped off.
+4101 | meh | Ripped Note. Half a note. | Meh. Paper.
+4101 | thumbsup | Ripped Note! Noteworthy! | Thumbs up! Paper profit!
+4101 | amazed | WOW! A Ripped Note of real worth! | Amazing! Ripped riches!
+4101 | superamazed | RIPPED NOTE?! A RIPPING GOOD JACKPOT! | STARS! Note-ably amazing!
+4102 | sad | Torn Note. Torn hopes. | Sniff. Not much.
+4102 | thumbsdown | Torn Note. Thumbs down. | Torn and tiny.
+4102 | meh | Torn Note. Torn, fine. | Meh. Paper.
+4102 | thumbsup | Torn Note! Noteworthy find! | Thumbs up! Paper profit!
+4102 | amazed | WOW! A Torn Note of real worth! | Amazing! Torn treasure!
+4102 | superamazed | TORN NOTE?! TORN BETWEEN JOY AND MORE JOY! | STARS! Note-ably legendary!
+4428 | sad | Spider Palp. Palpably poor. | Aww. Creepy and cheap.
+4428 | thumbsdown | Spider Palp. Thumbs down. | Palpable disappointment.
+4428 | meh | Spider Palp. Palp-able. | Meh. Spider bit.
+4428 | thumbsup | Spider Palp! Palpably good! | Thumbs up! Creepy profit!
+4428 | amazed | WOW! A Spider Palp of real worth! | Amazing! Palpable riches!
+4428 | superamazed | SPIDER PALP?! PALPABLE JACKPOT! | STARS! Crawling with value!
+4459 | sad | Brittle Dragon Bone. Brittle value. | Sniff. Crumbling hopes.
+4459 | thumbsdown | Brittle Dragon Bone. Thumbs down. | Bad to the bone.
+4459 | meh | Brittle Dragon Bone. Dragony. Fine. | Meh. Bone.
+4459 | thumbsup | Brittle Dragon Bone! Dragon loot! | Thumbs up! Bone-anza!
+4459 | amazed | WOW! A Dragon Bone of dragon value! | Amazing! Hoard-worthy!
+4459 | superamazed | BRITTLE DRAGON BONE?! A DRAGON'S HOARD! | STARS! Bone-anza jackpot!
+4460 | sad | Ripped Wing Webbing. Ripped value. | Aww. Grounded.
+4460 | thumbsdown | Ripped Wing Webbing. Thumbs down. | Won't fly.
+4460 | meh | Ripped Wing Webbing. Flappy. | Meh. Wing bits.
+4460 | thumbsup | Ripped Wing Webbing! Taking flight! | Thumbs up! Soaring!
+4460 | amazed | WOW! Wing Webbing with soaring value! | Amazing! Flying high!
+4460 | superamazed | RIPPED WING WEBBING?! SKY-HIGH JACKPOT! | STARS! Flying to the stars!
+4552 | sad | Smooth Stone Chip. Chip off the old nothing. | Sniff. Just a pebble.
+4552 | thumbsdown | Smooth Stone Chip. Thumbs down. | Rock bottom.
+4552 | meh | Smooth Stone Chip. Smooth. Stony. | Meh. Pebble.
+4552 | thumbsup | Smooth Stone Chip! Smooth find! | Thumbs up! Rock on!
+4552 | amazed | WOW! A Stone Chip of real worth! | Amazing! Rock star!
+4552 | superamazed | SMOOTH STONE CHIP?! A CHIP OFF THE GOLDEN BLOCK! | STARS! We rock!
+4553 | sad | Jagged Piece of Stone. Jagged and junky. | Aww. Ouch.
+4553 | thumbsdown | Jagged Piece of Stone. Thumbs down. | Rocky road.
+4553 | meh | Jagged Piece of Stone. Pointy rock. | Meh. Stone.
+4553 | thumbsup | Jagged Piece of Stone! Rock solid! | Thumbs up! Sharp rock!
+4553 | amazed | WOW! A Jagged Stone of real worth! | Amazing! Rocky riches!
+4553 | superamazed | JAGGED PIECE OF STONE?! ROCK STAR JACKPOT! | STARS! We rock!
