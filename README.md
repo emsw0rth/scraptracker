@@ -1,6 +1,6 @@
 # ScrapTracker
 
-A World of Warcraft: Forever addon that tracks every junk (grey / Poor quality) item you loot, with counts and vendor value. Scrappie, a little scrap robot, lives on your screen and reacts to each find.
+A World of Warcraft: Forever addon that tracks every junk (grey / Poor quality) item you loot, with counts and vendor value. **Scrappie**, a little scrap robot, lives on your screen and reacts to each find.
 
 ## Install
 
@@ -22,56 +22,62 @@ After deploying:
 - **Code or text changes:** `/reload` in game.
 - **New or changed images:** fully restart the game. WoW only loads new texture files on a restart.
 
-## Use
+## Junk list
+- Lists every grey item you've looted, with its count, vendor price each and total value.
+- Sort by any column, and click again to reverse the order.
+- Item tooltips on hover, and shift-click to link an item in chat.
+- Running totals of items looted and their vendor value.
+- A minimap button that opens the list and shows a quick summary on hover. Drag it around the minimap edge to move it.
+- **Reset** clears the list after asking.
 
-### Junk list
-- **Minimap button:** left-click opens the window, and you can drag it around the minimap edge. Hover to see how much junk you've looted and its total vendor value.
-- **Window:** lists each junk item with its count, vendor price each, and total value. Click a column header to sort, and click it again to reverse the order. Shift-click a row to link the item in chat. **Reset** clears the list after asking.
+## Scrappie
+Scrappie changes face and says a line about the item in a speech bubble every time you loot junk. He judges each find against the most valuable junk your character has looted so far, so a few silver thrills him at level 5 but not at level 60.
 
-### Scrappie
-- **Moving:** drag him to move him, and drag his bottom-right corner to resize him (64–320 px). Lock him with `/scrap bot lock`, and mirror him with `/scrap bot flip`. A locked Scrappie lets clicks pass through to the game world.
-- **Reactions:** when you loot junk, he changes face for about 3 seconds and says a line about the item in a speech bubble. He judges each find against the most valuable junk (vendor price per item) this character has looted so far, so a few silver thrills a level 5 but not a level 60:
+| Face | Best item so far under 1.5g | Best item so far 1.5g or more |
+|---|---|---|
+| Sad | under 16% of your best | under 5% |
+| Thumbs down | 16–35% | 5–9% |
+| Meh | 36–50% | 10–32% |
+| Thumbs up | 51–65% | 33–45% |
+| Amazed | 66–90% | 46–75% |
+| Super amazed | 91% and up | 76% and up |
+| In love | a new best item | a new best item |
 
-  | Face | Best item so far under 1.5 gold | Best item so far 1.5 gold or more |
-  |---|---|---|
-  | sad | under 16% of the best, or can't be sold | under 5% of the best, or can't be sold |
-  | thumbs down | 16–35% | 5–9% |
-  | meh | 36–50% | 10–32% |
-  | thumbs up | 51–65% | 33–45% |
-  | amazed | 66–90% | 46–75% |
-  | super amazed (starry eyes) | 91% and up | 76% and up |
-  | in love (heart eyes) | a new best item | a new best item |
+For example, if your best item so far sells for 10 silver, a 5 silver item is 50% and gets meh. Items that can't be sold always get the sad face.
 
-  For example, if your best item so far sells for 10 silver, a 5 silver item is 50% and gets meh. Each face starts at its threshold. A **new best item** (worth more than anything looted before, including your very first sellable junk) gets the in-love face and a line like "Wow, that Fine Longsword is the most valuable item we've found so far!" The Balanced War Axe and Bulky Maul always get the in-love face. Resetting the junk list also resets Scrappie's scale.
+- Beat your best item and he falls in love and announces the new record. Your very first sellable junk always counts as a new best.
+- He's always in love with the Balanced War Axe and the Bulky Maul.
+- Almost 10,000 hand-written lines, with at least two for every face for each of the 825 lootable junk items. He never says the same line twice in a row.
+- Loot several items at once and he reacts to the most valuable one.
+- He blinks while idle, and you can move, resize (64–320 px), lock and mirror him. A locked Scrappie lets clicks pass through.
+- The speech bubble resizes to fit each line, and longer lines stay up longer. The thinking face is only used in the rare case where an item's price is unknown.
 
-  Every item has at least two lines for each face, and Scrappie picks one at random each time, never the same one twice in a row. If you loot several items at once, he reacts to the most valuable one. The thinking face is only used in the rare case where an item's price is unknown.
-- **Speech bubble:** it resizes to fit each line, wrapping long lines onto more rows, and stays on screen. Longer lines stay up longer.
-- **Idle:** he blinks every few seconds, sometimes twice in a row. He never blinks during a reaction.
-
-### Slash commands
-
+## Slash commands
 | Command | What it does |
 |---|---|
 | `/scrap` | open or close the junk list |
 | `/scrap minimap` | show or hide the minimap button |
-| `/scrap reset` | clear the tracked items |
+| `/scrap reset` | clear the tracked items (also resets Scrappie's scale) |
 | `/scrap bot` | show or hide Scrappie |
 | `/scrap bot lock` | lock or unlock Scrappie's position and size |
 | `/scrap bot quiet` | turn speech bubbles off or on |
-| `/scrap bot flip` | mirror Scrappie so he faces the other way (handy when he sits on the left side of the screen) |
+| `/scrap bot flip` | mirror Scrappie so he faces the other way |
 | `/scrap bot reset` | move Scrappie back to his default spot and size |
-| `/scrap bot test <itemID> [best]` | make Scrappie react as if you looted that item (defaults to Balanced War Axe, 13819). Add `[best]` in copper to pretend your best item so far is worth that much, for example `/scrap bot test 1417 1000` |
+| `/scrap bot test <itemID> [best]` | make Scrappie react as if you looted that item, optionally against a pretend best price in copper (for example `/scrap bot test 1417 1000`; the item defaults to the Balanced War Axe, 13819) |
 | `/scrap help` | list the commands in game |
 
-Everything is saved per character (`ScrapTrackerDB`): the junk list, the minimap button position, and Scrappie's position, size and settings.
+## Good to know
+- Counts items looted from corpses, chests and containers. Vendor purchases, quest rewards and trades are not counted.
+- Vendor prices for 907 junk items are bundled, so values show up the moment you loot, even before the game has the item cached.
+- Everything is saved per character (`ScrapTrackerDB`): the junk list, the minimap button position, and Scrappie's position, size and settings.
 
 ## How it works
 
-The addon reads your own loot messages (`CHAT_MSG_LOOT`, "You receive loot: ..."), so it counts items looted from corpses, chests and containers. Items bought from vendors, quest rewards and items traded to you are not counted. Junk is detected by the grey item-link colour.
+The addon reads your own loot messages (`CHAT_MSG_LOOT`, "You receive loot: ..."), and detects junk by the grey item-link colour.
 
 Addons can't go online, so the wowhead data is bundled with the addon:
 
-- **`ScrapData.lua`:** maps each item ID to its vendor price, so the price is known the moment you loot something, even before the game has the item cached. The game's own price replaces it once available.
+- **`ScrapData.lua`:** maps each item ID to its vendor price. The game's own price replaces it once available.
 - **`Lines.lua`:** Scrappie's lines for each of the 825 lootable junk items, at least two per face. Items not in the list (for example, ones added to the game later) get a generic line for their face.
 
 ## Customizing
